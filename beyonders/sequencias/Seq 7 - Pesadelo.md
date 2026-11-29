@@ -16,3 +16,4 @@ Uma sequência Beyonder associada à [[Igreja da Deusa da Noite Eterna]]. É a S
 - **Corpo Preso ao Sonho:** Ao arrastar um alvo para um sonho, o Beyonder desta sequência não pode mover o próprio corpo — restrição que não se aplica ao estado Pesadelo obtido por itens mágicos que replicam a habilidade, cujo portador age livremente enquanto o alvo permanece preso na ilusão.
 - **Indução Onírica à Distância:** Consegue arrastar alvos para o sono em um raio de até cem metros. O processo é gradual e requer minutos de concentração estática contínua, mantendo o corpo do usuário em transe imóvel.
 - **Sonho Compartilhado Tático:** Capacidade de puxar aliados momentaneamente para um sonho compartilhado sob a visão de uma lua carmesim gigante, transmitindo instruções operacionais em silêncio.
+- **Percepção do Estado de Sono:** Identifica com clareza se um indivíduo está dormindo, sem depender da leitura de aura pela [[Visão Espiritual]].

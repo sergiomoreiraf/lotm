@@ -31,3 +31,8 @@ Retorna em segredo à [[Cidade Tingen]] após receber uma carta de [[Dunn Smith]
 Revela que a cúpula da [[Igreja da Deusa da Noite Eterna]] domina o [[Método de Atuação]] sob o conceito de "digerir" e impõe juramentos sagrados de silêncio aos promovidos, orientando Klein a esclarecer o método a [[Dunn Smith]]. Ensina-lhe a [[Magia Ritualística]] de prece a si mesmo para invocar seu espírito mensageiro do [[Mundo Espiritual]] e confirma ter avançado para a [[Seq 6 - Guia Espiritual|Sequência 6: Guia Espiritual]] antes de regressar a [[Backlund]].
 
 Responde por meio de seu mensageiro à consulta de Klein sobre a mediunidade em seres vivos. Explica que o ritual exige enfraquecer ou sobrepujar a vontade do alvo — seja por força espiritual ou por sedativos como a essência Amanta e o Olho do Espírito —, adverte sobre os riscos de contágio de pensamentos caóticos ao canalizar Beyonders insanos e sugere o uso de um Agente Sedativo para preservar a lucidez racional durante o contato psíquico.
+
+### O Pedido de Ajuda de Klein
+
+É destinatária de uma carta de [[Klein Moretti]] sobre o sangue na boca de [[Dunn Smith]], entregue ao seu mensageiro — uma boca sem olhos ou nariz, de língua vermelha entrelaçada a dentes afiados irregulares e cinco dedos pálidos na ponta. A carta pede uma resposta sobre o estado do capitão.
+

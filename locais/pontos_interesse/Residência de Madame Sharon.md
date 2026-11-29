@@ -8,7 +8,7 @@ aliases:
 
 # Residência de Madame Sharon
 
-A residência de [[Madame Sharon]] fica na Rua Osna, no Burgo Leste da [[Cidade Tingen]], no [[Reino Loen]]. É uma casa de dois andares com jardim na frente, muro externo e uma varanda no segundo andar alcançável por um cano de água.
+A residência de [[Madame Sharon]] fica no nº 15 da Rua Osna, no Burgo Leste da [[Cidade Tingen]], no [[Reino Loen]]. É uma casa de dois andares com jardim na frente, muro externo e uma varanda no segundo andar alcançável por um cano de água.
 
 ## Eventos no Local
 
@@ -21,6 +21,7 @@ A residência de [[Madame Sharon]] fica na Rua Osna, no Burgo Leste da [[Cidade 
 - Ao voltar, [[Madame Sharon]] dispensa as servas e encontra os fios quase transparentes da parede de espiritualidade rasgados no chão do quarto, voltando o olhar para o cofre.
 - Cerca de vinte minutos depois, [[Dunn Smith]], [[Klein Moretti]] e [[Kenley]] chegam à rua e encontram a casa em silêncio; a adivinhação de pêndulo de Klein indica perigo de nível médio no interior.
 - É invadida pelos [[Falcões Noturnos]]: enquanto [[Dunn Smith]] induz sono à distância, [[Klein Moretti]] e [[Kenley]] alcançam a sacada e caem em uma emboscada no quarto, onde [[Madame Sharon]] usa um espelho de corpo inteiro como ilusão e imobiliza Klein com fios invisíveis.
+- É palco da limpeza da cena pelos [[Falcões Noturnos]]: [[Klein Moretti]] aciona a delegacia mais próxima informando um assassinato no nº 15 da Rua Osna, e os corpos de [[Kenley]] e [[Madame Sharon]] são recolhidos já perto da madrugada.
 
 ## Proprietários e Frequentadores
 

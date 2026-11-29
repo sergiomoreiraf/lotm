@@ -23,6 +23,8 @@ Participa da verificação de segurança no porão da [[Companhia de Segurança 
 
 Ao ser rendida por [[Klein Moretti]] no plantão do [[Portão Chanis]], recebe com choque a notícia de que o colega decifrou sua poção e compartilhou suas conclusões empíricas com o restante da equipe, concordando em procurá-los para se inteirar das diretrizes de atuação.
 
+É notificada da operação que requisitou um Artefato Selado e exigiu a entrada noturna no Portão Chanis; é avisada por [[Klein Moretti]] e [[Frye]] no porão da [[Companhia de Segurança Espinho Negro]] antes de eles partirem para recolher os corpos.
+
 ### A Crise do Velho Neil
 
 É chamada por [[Klein Moretti]] na sala de recreação para a visita ao [[Velho Neil]] e reage com alarme à suspeita de que o colega esteja à beira da [[Perda de Controle]], integrando a equipe que segue com [[Dunn Smith]] e o motorista [[Cesare Francis]] até a [[Residência do Velho Neil]].

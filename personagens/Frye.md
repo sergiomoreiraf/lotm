@@ -55,3 +55,10 @@ Apresenta-se com antecedência para render [[Klein Moretti]] no turno de custód
 
 Na sala de recreação da [[Companhia de Segurança Espinho Negro]], interrompe a partida de cartas com [[Kenley]] e [[Seeka Tron]] diante do anúncio enfático de [[Leonard Mitchell]], indagando com sobriedade se [[Klein Moretti]] tinha certeza da digestão de sua poção de [[Seq 9 - Vidente|Vidente]]; escuta com atenção concentrada a explanação sobre princípios de conduta e o exemplo de [[Daly|Daly Simone]], mergulha em reflexão e concorda em consultá-lo em particular sobre o método.
 
+### A Morte de Kenley e o Recolhimento dos Corpos
+
+É informado por [[Klein Moretti]] de que [[Kenley]] morreu nas mãos de [[Madame Sharon]] e de que o capitão precisa de ajuda na cena. Desenha a lua carmesim no peito, veste o casaco e o chapéu e diz a Klein que erros são inevitáveis e que os parceiros devem confiar uns nos outros.
+
+Acompanha Klein até o porão para notificar [[Royale Reideen|Royale]] e, com ele, recolhe o cadáver de Kenley e o corpo semidecapitado de Sharon já perto da madrugada.
+
+

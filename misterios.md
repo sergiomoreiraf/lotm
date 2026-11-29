@@ -84,4 +84,4 @@ tags:
 - Quem é o [[Senhor Z|Sr. Z]], destinatário das cartas de Sirius Arapis a quem foi prometido o massacre ritualístico dos habitantes de Tingen?
 - O líder da Reunião Secreta de Backlund, [[Sr. A]], é de fato um Oráculo da [[Ordem Aurora]]?
 - Qual a extensão das atividades e da rede de membros infiltrados dos [[Alquimistas da Psicologia]] em Backlund e Tingen?
-- Por que [[Dunn Smith]] apresentava sangue carmesim nos cantos da boca ao ser visto no espelho rachado ao lado do corpo de [[Kenley]]?
+- O que [[Dunn Smith]] fazia ajoelhado ao lado do corpo de [[Kenley]] e por que sua boca estava coberta de sangue carmesim — seria um sinal de [[Perda de Controle]]?

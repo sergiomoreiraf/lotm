@@ -5,5 +5,5 @@ tags:
 
 # Progresso de Leitura: Lord of the Mysteries
 
-- **Último Capítulo Processado:** Capítulo 200 - A Demônia do Prazer
+- **Último Capítulo Processado:** Capítulo 201 - Inquérito
 
