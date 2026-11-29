@@ -49,3 +49,11 @@ Encurralada por cartas de tarô que bloqueiam sua fuga e paralisada pelo reflexo
 
 Seu espírito é canalizado por [[Klein Moretti]] através de adivinhação por sonhos, revelando que entregou o tomo de bronze com a poção de [[Seq 7 - Bruxa|Bruxa]] a [[Trissy]] e que recebia instruções de uma sacerdotisa de manto branco, segundo a qual o sexo feminino busca alcançar a santidade e a salvação da [[Demônia Primordial]] frente ao fim dos dias, enquanto os homens representam um caminho correlato de guerra.
 
+### A Corretora dos Círculos Superiores
+
+Suas memórias revelam que atuava como corretora entre membros do Parlamento, empresários e funcionários públicos de [[Cidade Tingen|Tingen]], intermediando doações, subornos a eleitores contornando a Lei de Campanha e promessas de proteção, inclusive junto ao prefeito em busca de reeleição pelo [[Partido Conservador]]. Nenhum desses homens conhecia sua verdadeira identidade nem conspirou com ela para assassinar [[John Maynard|Maynard]].
+
+### A Decisão Própria e a Iniciação
+
+A adivinhação sobre o motivo do assassinato não revela instigação externa: Sharon decide sozinha, após beber vinho em seu quarto, sem que a razão seja esclarecida. Suas lembranças também expõem a iniciação no [[Caminho do Assassino|Caminho da Demônia]]: uma mulher de manto branco, em um corredor escuro, ensina a poção de [[Seq 7 - Bruxa|Bruxa]] e apresenta [[Seq 6 - Prazer|Prazer]] como a Sequência 6 a ser alcançada, junto das fórmulas e ingredientes de ambas.
+

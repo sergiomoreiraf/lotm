@@ -29,9 +29,10 @@ tags:
 - Qual o paradeiro do golpista [[Lanevus]] e das dez mil libras roubadas, e se ele atua como um [[Seq 8 - Trapaceiro|Vigarista]] Beyonder?
 - Qual a origem e causa da anomalia mística na gravidez de [[Megose]], cujo feto cantarola no ventre?
 - Qual o verdadeiro propósito de [[Lanevus]] ao articular um altar com a cruz do [[O Criador|Verdadeiro Criador]] e qual a sua ligação com a conspiração apocalíptica da [[Ordem Aurora]] em [[Cidade Tingen]]?
-- Quem causou sobrenaturalmente a morte do parlamentar [[John Maynard|Maynard]] — a própria [[Madame Sharon]], uma Beyonder da [[Seita Demoníaca]], ou alguém que a apoia?
+- Qual o verdadeiro motivo que levou [[Madame Sharon]] a assassinar o parlamentar [[John Maynard|Maynard]] por decisão própria, sem instigação de terceiros?
 - Por que a presença da [[Estátua de Deusa com Cabelos de Olhos|estátua da Demônia Primordial]] perturba adivinhações próximas?
 - Quem é o herético da [[Ordem Aurora]] infiltrado na polícia de [[Cidade Tingen]]?
+- Quem é a mulher de manto branco que supervisionava o avanço de [[Madame Sharon]] e onde se localiza o corredor escuro visto em suas memórias?
 
 ## Azik, Lamud e o Culto à Morte
 
@@ -66,7 +67,7 @@ tags:
 - Quais são os materiais substitutos para poções cujas criaturas originais foram quase extintas, como a [[Glândula Pituitária Completa de Salamandra Arco-Íris Madura|salamandra arco-íris]] do [[Caminho do Espectador]]?
 - Que horrores e perigos habitam atrás do [[Portão Chanis]] durante a noite para justificar a ordem de jamais abri-lo diante de ruídos externos?
 - Qual a verdadeira natureza do líquido dourado purificador extraído do [[Artefato Selado 3-0782|Emblema Sagrado do Sol Mutante]] e quem era o homem de túnica branca tombado em sacrifício diante do altar?
-- Qual é o caminho Beyonder correlato e semelhante ao da [[Seita Demoníaca]], descrito em seus ensinamentos como sinônimo de guerra e associado ao sexo masculino?
+- Qual dos caminhos candidatos — [[Caminho do Árbitro|Árbitro]], [[Caminho do Imperador das Trevas|Imperador das Trevas]], [[Caminho do Caçador|Caçador]], [[Caminho do Criminoso|Criminoso]] ou [[Caminho do Prisioneiro|Prisioneiro]] — é o caminho correlato ao da [[Seita Demoníaca]], descrito como sinônimo de guerra e associado ao sexo masculino?
 
 ## Conspirações Atuais e Personagens
 
@@ -83,3 +84,4 @@ tags:
 - Quem é o [[Senhor Z|Sr. Z]], destinatário das cartas de Sirius Arapis a quem foi prometido o massacre ritualístico dos habitantes de Tingen?
 - O líder da Reunião Secreta de Backlund, [[Sr. A]], é de fato um Oráculo da [[Ordem Aurora]]?
 - Qual a extensão das atividades e da rede de membros infiltrados dos [[Alquimistas da Psicologia]] em Backlund e Tingen?
+- Por que [[Dunn Smith]] apresentava sangue carmesim nos cantos da boca ao ser visto no espelho rachado ao lado do corpo de [[Kenley]]?

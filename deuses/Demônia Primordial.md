@@ -24,4 +24,5 @@ Uma existência secreta e divindade proibida adorada pela [[Seita Demoníaca]].
 - **Atributos:** É considerada o Fim definitivo que encerrará todas as coisas na realidade.
 - **Hierarquia do Culto:** Para se aproximar de sua influência mística, os altos escalões de seus adoradores são formados estritamente por mulheres.
 - **Salvação e Santidade:** Seus adoradores ensinam que avançar em direção à Primordial concede poder e salvação para escapar do fim dos dias, considerando que as mulheres encarnam destruição e calamidade.
+- **Prazer e Agonia:** O avanço de suas cultistas exige tornarem-se cada vez mais semelhantes a "Ela", incluindo a transição para o sexo feminino, e segue a máxima de que o prazer irresistível e impossível de romper é uma forma de agonia.
 

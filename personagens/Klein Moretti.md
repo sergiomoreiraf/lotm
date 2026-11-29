@@ -40,6 +40,7 @@ Zhou Mingrui transmigrou para o corpo de Klein Moretti, um cidadão do [[Reino L
 - [[O Segredo no Cofre de Sharon]] — Confirma por adivinhação que Sharon é uma Beyonder e encontra no cofre dela um compartimento oculto com um ídolo demoníaco.
 - [[A Caçada a Madame Sharon]] — Abandona a infiltração inicial, confirma a ligação da socialite com a Demônia Primordial e enfrenta Sharon em combate no quarto com Kenley.
 - [[A Morte de Madame Sharon e o Segredo da Bruxa]] — Neutraliza Sharon com o espelho e disparos certeiros, presta homenagens a Kenley e obtém segredos da Seita da Demônia em ritual mediúnico.
+- [[As Memórias de Sharon e as Fórmulas da Demônia]] — Perscruta as lembranças da socialite, sonda os caminhos candidatos a sinônimo de guerra e obtém as fórmulas de Prazer e Bruxa.
 
 ## Eventos Arquivados
 

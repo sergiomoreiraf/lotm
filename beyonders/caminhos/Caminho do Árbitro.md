@@ -13,3 +13,8 @@ Um dos vinte e dois caminhos Beyonder do divino, caracterizado pela concessão d
 
 - [[Árbitro]] — Sequência que concede charme convincente, autoridade considerável e capacidade de combate para lidar com imprevistos.
 - [[Seq 8 - Xerife|Xerife]] — Sequência 8 do caminho.
+- [[Seq 7 - Interrogador|Interrogador]] — Sequência 7 do caminho.
+
+## Relações e Simbolismo
+
+- **Candidato a Sinônimo de Guerra:** [[Klein Moretti]] considera este caminho pouco provável como correlato de guerra, já que as Sequências conhecidas aparentam inclinação para julgamento e testes.

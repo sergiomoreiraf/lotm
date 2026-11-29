@@ -5,5 +5,5 @@ tags:
 
 # Progresso de Leitura: Lord of the Mysteries
 
-- **Último Capítulo Processado:** Capítulo 199 - Uma Bala para a Morte
+- **Último Capítulo Processado:** Capítulo 200 - A Demônia do Prazer
 

@@ -23,6 +23,7 @@ Um inspetor de polícia do [[Reino Loen]] atuando na [[Cidade Tingen]]. Possui c
 - [[O Interrogatório no Asilo e a Fraude de Lanevus]] — Autoriza a requisição de sedativos no Portão Chanis e coordena a infiltração sigilosa no Asilo Mental de Greenhill.
 - [[O Encerramento da Caçada e a Missão de Sharon]] — Suspende a linha secundária da apuração sobre Lanevus, aceita o pedido de vigilância a Madame Sharon apresentado pela viúva de Maynard e transfere o caso a Klein, suspendendo seu treinamento de combate.
 - [[A Requisição do Espelho e a Caçada]] — Requisita o Artefato Selado 3-0217 contra Madame Sharon, coordena a equipe e aplica indução onírica à distância para apoiar a invasão.
+- [[O Relatório à Santa Catedral e o Sangue no Espelho]] — Ordena a investigação das origens de Sharon e o relato à Santa Catedral, cobre o artefato e é visto com sangue carmesim ao lado do corpo de Kenley.
 
 ## Eventos Arquivados
 

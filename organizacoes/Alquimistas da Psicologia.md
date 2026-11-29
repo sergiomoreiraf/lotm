@@ -25,3 +25,5 @@ Tiveram a presença de membros confirmada na [[Cidade Tingen]], onde o psiquiatr
 Realizaram uma pequena reunião de troca de itens e experiências no [[Condado de Awwa]]. Por terem sido fundados nos últimos trezentos anos, seus membros de média sequência desconhecem os princípios fundamentais do [[Método de Atuação]]. Suas teorias descrevem a consciência individual como uma ilha, o subconsciente como o mar subjacente e o subconsciente coletivo como o oceano ao redor, concepções consideradas heréticas e malignas pelos escalões da [[Igreja da Deusa da Noite Eterna]].
 
 Foram apontados por [[Lanevus]] durante sua abordagem a [[Hood Eugen]] como uma organização fraca e incapaz de fornecer apoio suficiente para o avanço a altas sequências, sendo descritos pelo golpista como vinculados, em certo sentido, à mesma presença oculta que o apoiava.
+
+Após a morte de Hood Eugen, [[Daxter Guderian]] deixou de contatar [[Klein Moretti]], que suspeita que a organização tenha enviado membros mais fortes para investigar o ocorrido.

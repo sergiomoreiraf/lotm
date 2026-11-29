@@ -16,6 +16,7 @@ Também é designado como caminho da Demônia por [[Klein Moretti]], que suspeit
 - [[Seq 9 - Assassino]] — Sequência inicial que concede agilidade, visão aguçada e ocultamento nas sombras.
 - [[Seq 8 - Instigador]] — Sequência que concede a capacidade de induzir desejos malignos e provocar conflitos e massacres.
 - [[Seq 7 - Bruxa]] — Sequência que concede poderes místicos e provoca a transição de gênero do Beyonder para o sexo feminino.
+- [[Seq 6 - Prazer]] — Sequência que intensifica a beleza e a sedução, permite produzir fios semelhantes aos de uma aranha e aprimora as habilidades de Bruxa.
 
 ## Relações e Simbolismo
 
