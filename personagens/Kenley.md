@@ -45,5 +45,7 @@ Sob a influência adversa de seu próprio reflexo no artefato, passa a estrangul
 
 Tem a morte confirmada no local após cessar a respiração sobre as cinzas do quarto. Seus olhos são fechados por [[Dunn Smith]], que desenha o símbolo da lua carmesim em seu peito ao lado de [[Klein Moretti]] em prece à [[Deusa da Noite Eterna]] por seu descanso e paz.
 
+Sua família recebe da [[Igreja da Deusa da Noite Eterna]] uma indenização de 3.000 libras, somada a 1.000 libras de auxílio-luto do departamento de polícia, e [[Dunn Smith]] planeja levar seu corpo para casa.
+
 
 

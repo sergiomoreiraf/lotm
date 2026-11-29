@@ -14,6 +14,7 @@ A catedral sagrada e sede central da [[Igreja da Deusa da Noite Eterna]], locali
 
 - Mencionada como o destino final de hereges, mutantes e cultistas capturados pelos [[Falcões Noturnos]], e o local de confinamento subterrâneo dos Artefatos Selados de Grau 0 e outros itens de alta periculosidade.
 - Mencionada por [[Dunn Smith]] como a instância central para onde é remetido o pedido especial de avanço de [[Klein Moretti]], responsável por submeter os postulantes a um rigoroso exame investigativo.
+- Recebe o relato de [[Dunn Smith]] sobre a morte de [[Kenley]] e autoriza a indenização de 3.000 libras à família do agente.
 
 ## Proprietários e Frequentadores
 

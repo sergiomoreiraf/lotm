@@ -64,6 +64,7 @@ tags:
 - Por que os deuses ortodoxos são representados apenas por símbolos, sem imagem real, enquanto os deuses malignos possuem aparências antropomórficas?
 - Quais são os outros caminhos compatíveis para [[Troca de Caminhos]] em Altas Sequências além dos já conhecidos, e quais seriam as vias vizinhas ao [[Caminho do Vidente]]?
 - Qual o segredo da [[Cidade de Prata]]: como preservaram o [[Método de Atuação]], por que seus mortos viram espíritos malignos se não forem executados por parentes e por que foram abandonados pelo [[O Criador|Senhor que criou tudo]] em quem ainda creem?
+- Há um espírito maligno de um Beyonder de Alta-Sequência entre as almas pastoreadas por [[Anciã Lovia]], e isso explica o comportamento cada vez mais estranho dela?
 - Quais são os materiais substitutos para poções cujas criaturas originais foram quase extintas, como a [[Glândula Pituitária Completa de Salamandra Arco-Íris Madura|salamandra arco-íris]] do [[Caminho do Espectador]]?
 - Que horrores e perigos habitam atrás do [[Portão Chanis]] durante a noite para justificar a ordem de jamais abri-lo diante de ruídos externos?
 - Qual a verdadeira natureza do líquido dourado purificador extraído do [[Artefato Selado 3-0782|Emblema Sagrado do Sol Mutante]] e quem era o homem de túnica branca tombado em sacrifício diante do altar?
@@ -85,3 +86,4 @@ tags:
 - O líder da Reunião Secreta de Backlund, [[Sr. A]], é de fato um Oráculo da [[Ordem Aurora]]?
 - Qual a extensão das atividades e da rede de membros infiltrados dos [[Alquimistas da Psicologia]] em Backlund e Tingen?
 - O que [[Dunn Smith]] fazia ajoelhado ao lado do corpo de [[Kenley]] e por que sua boca estava coberta de sangue carmesim — seria um sinal de [[Perda de Controle]]?
+- Por que a adivinhação sobre o motivo da anormalidade de [[Dunn Smith]] falha por falta de informações mesmo Acima da [[Névoa Cinza]]?

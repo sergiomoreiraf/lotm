@@ -33,6 +33,8 @@ Na mesma reunião, O Sol entrega a fórmula de Telepata obtida no mercado negro 
 
 Na reunião regular seguinte às três da tarde, [[Audrey Hall|Justiça]] confirma que [[Klein Moretti|O Tolo]] recebeu a transferência bancária e relata que [[Qilangos]] assassinou um informante de seus investigadores, detalhando o plano de mobilizar a polícia e forças oficiais para encurralá-lo; diante disso, [[Alger Wilson|O Enforcado]] obtém a permissão de O Tolo para realizar um ritual e recitar seu nome honorífico caso descubra o item crucial e as reais intenções do pirata em [[Backlund]].
 
+Após a morte de [[Qilangos]], [[Audrey Hall|Justiça]] e [[Alger Wilson|O Enforcado]] pedem licença da Reunião seguinte por causa das consequências do episódio, e [[Klein Moretti|O Tolo]] cancela o encontro temporariamente, comunicando a decisão também a [[Derrick Berg|O Sol]].
+
 ## Estrutura e Hierarquia
 
 - [[Klein Moretti|O Tolo]] — Fundador e testemunha dos comércios do clube.

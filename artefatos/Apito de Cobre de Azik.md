@@ -25,6 +25,7 @@ Um apito antigo e intrincado feito de cobre, portado originalmente pelo professo
 - Tem seu funcionamento demonstrado e testado por Azik e Klein na residência do professor.
 - Durante a perícia na [[Residência de John Maynard]], sua presença no bolso do uniforme de Klein provoca o despertar do cadáver de [[John Maynard|Maynard]] como zumbi, forçando Klein a neutralizar e purificar o corpo.
 - Em experimentos extracorpóreos no quarto de Klein, é empunhado por seu [[Corpo Espiritual]] para ampliar força de manipulação mística e testar feitiços de assombração.
+- É usado por [[Klein Moretti]] para enviar a [[Azik]] a carta sobre o sangue na boca de [[Dunn Smith]]; o mensageiro recolhe a missiva, e horas depois uma mão de osso branco devolve a resposta do professor, jogando-a sobre a cama.
 
 ## Portadores Conhecidos
 

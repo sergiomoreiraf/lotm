@@ -5,5 +5,5 @@ tags:
 
 # Progresso de Leitura: Lord of the Mysteries
 
-- **Último Capítulo Processado:** Capítulo 201 - Inquérito
+- **Último Capítulo Processado:** Capítulo 202 - Confirmando a Situação
 

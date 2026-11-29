@@ -18,6 +18,8 @@ Confirma-se por [[Daly|Daly Simone]] que a cúpula da Igreja domina plenamente o
 
 Está em desacordo com a [[Igreja do Deus do Combate]] do [[Feysac|Império Feysac]], conforme registrado no diário de [[Roselle Gustav]].
 
+Após a morte de [[Kenley]] em serviço, concede à família dele uma indenização de 3.000 libras, somada a 1.000 libras de auxílio-luto pagas pelo departamento de polícia de [[Cidade Tingen|Tingen]].
+
 ## Estrutura e Hierarquia
 
 - [[Falcões Noturnos]] — Divisão interna de execução e segurança composta por Beyonders.

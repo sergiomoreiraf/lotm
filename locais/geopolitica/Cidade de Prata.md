@@ -45,3 +45,5 @@ Cidade do [[Povo das Trevas]], situada em uma terra sem sol, lua ou estrelas, on
 
 Para cumprir o acordo, [[Derrick Berg]] vende os bens valiosos da herança dos pais no mercado negro local em troca da fórmula de Telepata e dos ingredientes da poção de Bardo, e entrega a fórmula na reunião seguinte do [[Clube de Tarô]].
 
+A anciã [[Anciã Lovia]] comunica aos jovens do campo de treinamento que eles passarão em breve às tropas de patrulha, encarregadas de limpar os monstros das trevas nas proximidades, sem novo período de treinamento.
+
