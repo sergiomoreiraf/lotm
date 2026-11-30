@@ -26,6 +26,7 @@ Um inspetor de polícia do [[Reino Loen]] atuando na [[Cidade Tingen]]. Possui c
 - [[O Relatório à Santa Catedral e o Sangue no Espelho]] — Ordena a investigação das origens de Sharon e o relato à Santa Catedral, cobre o artefato e é visto com sangue carmesim ao lado do corpo de Kenley.
 - [[A Confirmação dos Servos e a Limpeza da Cena]] — Embrulha o artefato, confirma pelo poder de Pesadelo que as servas dormem, ordena a limpeza e dispensa Klein sem explicar o sangue.
 - [[A Indenização e o Retorno de Kenley]] — Relata a resposta da Santa Catedral sobre a indenização à família de Kenley e organiza o envio do corpo.
+- [[O Arranjo Urgente e as Cinzas de Santa Selena]] — Assume a crise do bebê de Megose, evacua os civis, requisita as cinzas de Santa Selena e coordena os reforços.
 
 ## Eventos Arquivados
 

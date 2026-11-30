@@ -32,3 +32,7 @@ Reencontra [[Daly]] antes de sua partida para [[Backlund]] e compartilha com [[K
 Relata a [[Klein Moretti]] que a casa do [[Velho Neil]] não tinha piano na primeira metade do ano e que o colega afirmara nunca ter conhecido uma dama com quem desejasse se casar, contradizendo a lembrança de uma falecida esposa musicista. Explica que não visita a casa desde o início de junho, quando [[Kenley]] se tornou [[Seq 9 - Sem Sono|Sem Sono]] e Viola deixou o cargo de escriturária, e teme que o velho tenha perdido o controle.
 
 Comparece de vestido preto e flor branca ao funeral do [[Velho Neil]] no [[Jardim do Cemitério Raphael|Cemitério Rafael]], caindo em prantos e questionando em desespero por que pessoas precisam se tornar Beyonders e por que não existe um caminho seguro.
+
+### A Evacuação da Companhia
+
+É instruída por [[Klein Moretti]] a voltar para casa porque o local é perigoso, devendo retornar no dia seguinte. Arruma suas coisas em silêncio e, ao passar por ele, confessa que respeita os [[Falcões Noturnos]] tanto quanto odeia as outras pessoas que se tornam Beyonders.

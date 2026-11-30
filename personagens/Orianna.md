@@ -15,3 +15,5 @@ Formaliza o adiantamento salarial de doze libras de [[Klein Moretti]] e comparti
 
 Entrega a comissão de dez libras de [[Klein Moretti]] pela missão de resgate de [[Elliott]], informando-o sobre a divisão dos fundos pagos pelo cliente.
 
+É dispensada por [[Klein Moretti]] com o aviso de que o escritório estará de folga e de que o local é perigoso; sai sem fazer as malas, encarrega-se de avisar os demais funcionários da contabilidade e do arsenal e, no corredor, traça a lua carmesim junto ao peito, invocando a bênção da [[Deusa da Noite Eterna]] sobre a equipe.
+

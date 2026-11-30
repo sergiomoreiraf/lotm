@@ -14,6 +14,8 @@ A Cidade Tingen é uma cidade localizada no [[Condado de Awwa]], no [[Reino Loen
 
 O prefeito [[Dennis]] renuncia assumindo a culpa pelo agravamento da segurança pública nos últimos três meses, anuncia que não concorrerá à reeleição e passa as funções ao vice-prefeito Harry.
 
+A descoberta de que [[Megose]] abriga um ritual de [[Lanevus]] leva [[Dunn Smith]] a pedir à polícia que encontre uma justificativa para evacuar os cidadãos próximos à Rua Zouteland, enquanto os funcionários civis da [[Companhia de Segurança Espinho Negro]] são dispensados.
+
 ## Locais e Pontos de Interesse
 
 - **Rua Cruz de Ferro:** Uma das ruas da cidade, formada pelas ruas Esquerda, Direita, Superior e Inferior (chamada de Rua Intermediária por seus moradores). Abriga a [[Padaria Smyrin]] e o [[Apartamento da Família Moretti]]. Em seu cruzamento com a Rua Daffodil, localiza-se uma praça municipal que abrigava apresentações do circo itinerante e a tenda da [[Treinadora de Animais|Adivinha de Tarô]]. Também conhecida como Rua Iron Cross.

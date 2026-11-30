@@ -19,3 +19,5 @@ Nas proximidades da área portuária de [[Cidade Tingen|Tingen]], um de seus mem
 O membro descontrolado era um veterano que servira sob o comando de [[Swain]] por quase trinta anos e se transformara no [[Punidor Mandatário Descontrolado]]. Dois Punidores Mandatários o encurralaram a bordo de um cargueiro e impediram que ele alcançasse o [[Rio Tussock]] até que [[Klein Moretti]] o adormecesse com um [[Encantamentos|Encantamento do Sono]] e Swain o matasse.
 
 Após o confronto, um dos Punidores Mandatários ajuda o parceiro semiconsciente a se levantar pelo braço no cais, enquanto [[Swain]] permanece diante do cadáver do veterano.
+
+Recebe de [[Dunn Smith]] um pedido de reforço imediato diante do risco representado pelo bebê de [[Megose]] e responde por telegrama que comparecerá sem demora. [[Klein Moretti]] levanta a hipótese de que o veterano descontrolado tenha sido corrompido pelo bebê enquanto mantinha Megose sob vigilância durante a investigação de [[Lanevus]].

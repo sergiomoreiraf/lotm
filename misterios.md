@@ -20,18 +20,19 @@ tags:
 
 ## As Coincidências e os Incidentes em Tingen
 
-- Qual a identidade e os objetivos do manipulador oculto por trás da série anormal de "coincidências" em [[Cidade Tingen|Tingen]] (o caderno Antigonus, a vinda de [[Ray Bieber]], o sequestro de [[Elliott]] e a casa da chaminé vermelha escura)?
+- Qual a identidade e os objetivos do manipulador oculto por trás da série de "coincidências" em [[Cidade Tingen|Tingen]], agora exposto pela visita de [[Megose]] e prestes a agir abertamente?
 - Por que as adivinhações de Klein sobre esses eventos sofrem bloqueios e contramedidas ativas Acima da Névoa Cinza?
 - Onde se encontra o [[Caderno da Família Antigonus]] após desaparecer da casa de Welch e passar pelas mãos de [[Hanass Vincent]] e Ray Bieber?
 - Como localizar e acessar o tesouro da [[Família Antigonus]] no pico da [[Cadeia de Montanhas Hornacis]], cuja chave é a ilustração do olho vertical do [[Artefato Selado 3-0625]]?
 - Por que a [[Igreja da Deusa da Noite Eterna]] destruiu a [[Família Antigonus]] na transição da [[Quarta Época]] para a atual e como reteve apenas a fórmula de [[Seq 9 - Vidente|Vidente]], ocultando as sequências superiores?
 - O que ocorreu aos habitantes da [[Nação da Noite Eterna]] em Hornacis e qual a razão de seu sumiço simultâneo e de costumes funerários peculiares?
 - Qual o paradeiro do golpista [[Lanevus]] e das dez mil libras roubadas, e se ele atua como um [[Seq 8 - Trapaceiro|Vigarista]] Beyonder?
-- Qual a origem e a causa da anomalia mística na gravidez de [[Megose]], cujo feto cantarola no ventre e é apontado como a "bomba" deixada por [[Lanevus]]?
-- Qual o papel de [[Hood Eugen]], [[Seq 7 - Psiquiatra|Psiquiatra]] dos [[Alquimistas da Psicologia]], na gestação anômala de Megose e no plano de Lanevus?
+- Que prole de deus maligno [[Megose]] carrega como recipiente ritualístico de [[Lanevus]], e como impedir que o bebê nasça?
+- Como [[Hood Eugen]] auxiliou [[Lanevus]] a transformar [[Megose]] em recipiente ritualístico?
 - Qual o verdadeiro propósito de [[Lanevus]] ao articular um altar com a cruz do [[O Criador|Verdadeiro Criador]] e qual a sua ligação com a conspiração apocalíptica da [[Ordem Aurora]] em [[Cidade Tingen]]?
 - Qual o verdadeiro motivo que levou [[Madame Sharon]] a assassinar o parlamentar [[John Maynard|Maynard]] por decisão própria, sem instigação de terceiros?
 - Por que a presença da [[Estátua de Deusa com Cabelos de Olhos|estátua da Demônia Primordial]] perturba adivinhações próximas?
+- O membro dos [[Punidores Mandatários]] que perdeu o controle na área portuária foi corrompido pelo bebê de [[Megose]] enquanto a mantinha sob vigilância?
 - Quem é o herético da [[Ordem Aurora]] infiltrado na polícia de [[Cidade Tingen]]?
 - Quem é a mulher de manto branco que supervisionava o avanço de [[Madame Sharon]] e onde se localiza o corredor escuro visto em suas memórias?
 
@@ -87,5 +88,4 @@ tags:
 - O líder da Reunião Secreta de Backlund, [[Sr. A]], é de fato um Oráculo da [[Ordem Aurora]]?
 - Qual a extensão das atividades e da rede de membros infiltrados dos [[Alquimistas da Psicologia]] em Backlund e Tingen?
 - O que causou o sangue na boca de [[Dunn Smith]] ao lado de [[Kenley]] — seria um sinal de [[Perda de Controle]], consumo de poção de vampiro ou uma natureza latente de Mutante?
-- Onde está e como desarmar a "bomba" que [[Lanevus]] afirma ter plantado em [[Cidade Tingen|Tingen]], alimentada pelo ressentimento dos operários fabris?
 - Por que a adivinhação sobre o motivo da anormalidade de [[Dunn Smith]] falha por falta de informações mesmo Acima da [[Névoa Cinza]]?

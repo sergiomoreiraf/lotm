@@ -21,6 +21,7 @@ A Companhia de Segurança Espinho Negro é uma empresa de segurança privada loc
 - A [[Viúva de Maynard]] contrata a companhia, na área da recepção, para rastrear e vigiar [[Madame Sharon]] e reunir provas de seus crimes, sendo atendida por [[Dunn Smith]] na presença de [[Klein Moretti]] e [[Rozanne]].
 - O contrato de vigilância de Madame Sharon é redigido por [[Rozanne]] e assinado mediante depósito de vinte libras, cabendo a [[Klein Moretti]] executar o serviço.
 - A [[Viúva de Maynard|Sra. Maynard]] retorna com a irmã de Maynard e entrega a [[Klein Moretti]] a recompensa de 230 libras pela vigilância, valor repassado à Sra. Orianna.
+- Tem os funcionários civis evacuados por ordem de [[Dunn Smith]] diante da ameaça do bebê de [[Megose]]: [[Orianna]] avisa a contabilidade e o arsenal, [[Rozanne]] é dispensada e a recepção fica entregue a [[Leonard Mitchell]], que mantém a visitante ocupada.
 
 ## Proprietários e Frequentadores
 
