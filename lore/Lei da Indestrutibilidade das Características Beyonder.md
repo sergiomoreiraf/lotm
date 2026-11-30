@@ -1,0 +1,22 @@
+---
+tags:
+  - lore
+---
+
+# Lei da Indestrutibilidade das Características Beyonder
+
+Uma lei do misticismo segundo a qual as **características Beyonder** nunca são destruídas nem reduzidas, apenas transmitidas de um portador a outro.
+
+## Funcionamento
+
+- Vale tanto para Beyonders que perderam o controle quanto para Beyonders que morreram de forma normal.
+- Um Beyonder que perde o controle deixa para trás restos, objetos misteriosos ou ingredientes principais de poção.
+- Um Beyonder que morre normalmente não deixa ingredientes ou objetos: seus restos equivalem a uma poção correspondente à sua sequência, à qual faltam certos ingredientes suplementares.
+- Por isso os Caminhos não se rompem quando as criaturas usadas como ingredientes principais se extinguem: é possível recorrer a substitutos ou aos restos mortais de Beyonders.
+- [[Klein Moretti]] conjectura que essa lei também explica por que as igrejas distribuem apenas poções prontas nas sequências superiores, evitando revelar fórmulas a adeptos de adivinhação e mediunidade.
+
+## Sigilo e Ritual de Consumo
+
+A [[Catedral da Serenidade|Santa Catedral]] mantém o assunto em segredo: o capitão que o expõe fica responsável por ele. Diante do relato de [[Dunn Smith]], ofereceu duas opções: fingir ignorância, deixando os restos de Beyonders mortos normalmente sob custódia da Igreja, ou receber um ritual único e simples que permite consumir temporariamente as características produzidas por esses restos.
+
+O ritual é adequado apenas a sequências do mesmo caminho de nível igual ou inferior ao do usuário. O consumo amplia as características e os poderes do Beyonder — no caso de Dunn, aproximando suas habilidades oníricas das de um Beyonder de Sequência 6 —, mas aumenta a dificuldade de digerir a própria poção.

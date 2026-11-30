@@ -23,6 +23,7 @@ A Companhia de Segurança Espinho Negro é uma empresa de segurança privada loc
 - A [[Viúva de Maynard|Sra. Maynard]] retorna com a irmã de Maynard e entrega a [[Klein Moretti]] a recompensa de 230 libras pela vigilância, valor repassado à Sra. Orianna.
 - Tem os funcionários civis evacuados por ordem de [[Dunn Smith]] diante da ameaça do bebê de [[Megose]]: [[Orianna]] avisa a contabilidade e o arsenal, [[Rozanne]] é dispensada e a recepção fica entregue a [[Leonard Mitchell]], que mantém a visitante ocupada.
 - Serve de cenário à espera pelos reforços, com [[Leonard Mitchell]] distraindo [[Megose]] na recepção enquanto [[Klein Moretti]] e [[Dunn Smith]] se posicionam no segundo andar com o [[Artefato Selado 2-105]] e as cinzas de [[Santa Selena]].
+- [[Dunn Smith]] parte com as cinzas de Santa Selena para enfrentar a mutação de Megose, após ordenar que Klein e Leonard saiam dez segundos depois dele e ataquem sem hesitar.
 
 ## Proprietários e Frequentadores
 

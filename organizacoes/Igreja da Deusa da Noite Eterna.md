@@ -20,6 +20,8 @@ Está em desacordo com a [[Igreja do Deus do Combate]] do [[Feysac|Império Feys
 
 Após a morte de [[Kenley]] em serviço, concede à família dele uma indenização de 3.000 libras, somada a 1.000 libras de auxílio-luto pagas pelo departamento de polícia de [[Cidade Tingen|Tingen]].
 
+A cúpula conhece a [[Lei da Indestrutibilidade das Características Beyonder]], mantém o assunto em segredo e recolhe os restos de Beyonders mortos normalmente. Diante do relato de [[Dunn Smith]], a [[Catedral da Serenidade|Santa Catedral]] ofereceu a ele a escolha entre fingir ignorância ou receber um ritual para consumir temporariamente características de mesmo caminho, deixando a responsabilidade pelo segredo a quem o expusesse.
+
 ## Estrutura e Hierarquia
 
 - [[Falcões Noturnos]] — Divisão interna de execução e segurança composta por Beyonders.

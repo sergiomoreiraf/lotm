@@ -54,6 +54,7 @@ Após [[Klein Moretti]] alertar [[Leonard Mitchell]] de que [[Trissy]] partirá 
 - **Protocolo de Emergência Urbana:** Diante de uma ameaça iminente, o capitão pode evacuar os não combatentes, requisitar as cinzas de [[Santa Selena]] e pedir reforço à [[Catedral da Serenidade|Santa Catedral]], aos [[Punidores Mandatários]] e à [[Mente Coletiva da Maquinaria]], além de solicitar à polícia a retirada dos cidadãos vizinhos.
 - **Cláusula de Emergência de Artefatos:** Em situação urgente, o capitão pode revelar a um membro o inventário e a natureza dos [[Artefatos Selados]] de Grau 2 sob custódia, informação que normalmente lhe seria vedada.
 - **Caminhos Intercambiáveis:** A organização detém o [[Caminho do Sem Sono]] completo e um caminho relativamente completo de [[Seq 9 - Colecionador de Cadáveres|Colecionador de Cadáveres]] até a Sequência 4, além de sequências de outros caminhos das quais possui apenas as primeiras poções, combinação que possibilita a [[Troca de Caminhos]] em Altas Sequências.
+- **Destino dos Restos Mortais:** A [[Catedral da Serenidade|Santa Catedral]] mantém em segredo a [[Lei da Indestrutibilidade das Características Beyonder]] e recolhe os restos de Beyonders mortos normalmente; capitães e diáconos podem fingir ignorância ou receber um ritual que permite consumir temporariamente características de mesmo caminho e nível igual ou inferior, cabendo a quem expõe o segredo a responsabilidade por ele.
 
 ## Estrutura e Hierarquia
 

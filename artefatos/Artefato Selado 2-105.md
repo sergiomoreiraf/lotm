@@ -23,6 +23,7 @@ O Artefato Selado 2-105, denominado Ladrão de Vasos Sanguíneos, é um item de 
 - É apresentado por [[Dunn Smith]] a [[Klein Moretti]] como uma das três opções de Artefato Selado de Grau 2 de Tingen, ao lado do [[Artefato Selado 2-030]] e do [[Artefato Selado 2-078]].
 - É escolhido por Klein por não depender da intuição do inimigo e por elevar de cinco para dez por cento a probabilidade de sucesso contra o bebê de [[Megose]], servindo sobretudo para o pior cenário enquanto os reforços não chegam.
 - É retirado do [[Portão Chanis]] por [[Seeka Tron]] e entregue a [[Klein Moretti]], que o leva ao segundo andar e declara a [[Dunn Smith]] a intenção de emprestá-lo a [[Leonard Mitchell]].
+- É entregue por Klein a Leonard, que o solicita por acreditar que utilizará melhor suas habilidades.
 
 ## Nível de Periculosidade
 
@@ -32,4 +33,4 @@ O Artefato Selado 2-105, denominado Ladrão de Vasos Sanguíneos, é um item de 
 
 - [[Falcões Noturnos]] (custódia no [[Portão Chanis]])
 - [[Klein Moretti]] (porte temporário)
-- [[Leonard Mitchell]] (uso planejado por Klein)
+- [[Leonard Mitchell]] (porte temporário)

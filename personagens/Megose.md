@@ -22,3 +22,5 @@ Comparece à [[Companhia de Segurança Espinho Negro]] grávida de mais de sete 
 Pede um copo de água morna e afirma ter pensado em conversar sobre [[Lanevus]] porque foi o próprio filho quem lhe contou que os investigadores sabem muito, descrevendo a criança como muito esperta. Permanece na recepção sob a conversa de [[Leonard Mitchell]], ficando inquieta e dispersa, enquanto [[Dunn Smith]] e [[Klein Moretti]] tratam do risco de seu bebê nascer antes da chegada dos reforços.
 
 Durante a conversa sobre a casa que [[Lanevus]] alugou, responde com normalidade e franze levemente as sobrancelhas, mas em seguida arranca um punhado do próprio cabelo loiro e o joga casualmente na lata de lixo, sem demonstrar dor.
+
+Torna-se cada vez mais inquieta, bebe água repetidamente e diz sentir-se mal; então arranca do próprio rosto uma tira de carne ensanguentada, com o sorriso se estendendo até as maçãs do rosto, e afirma que o filho está inquieto.

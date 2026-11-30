@@ -28,6 +28,7 @@ Um inspetor de polícia do [[Reino Loen]] atuando na [[Cidade Tingen]]. Possui c
 - [[A Indenização e o Retorno de Kenley]] — Relata a resposta da Santa Catedral sobre a indenização à família de Kenley e organiza o envio do corpo.
 - [[O Arranjo Urgente e as Cinzas de Santa Selena]] — Assume a crise do bebê de Megose, evacua os civis, requisita as cinzas de Santa Selena e coordena os reforços.
 - [[A Explicação de Daly e a Espera pelos Reforços]] — Transmite o pedido de ganhar tempo feito pela Santa Catedral e cumpre o recado de Daly sobre seu próprio estado.
+- [[O Segredo dos Restos e a Despedida]] — Revela a lei das características, explica por que consome os restos dos companheiros e parte com as cinzas de Santa Selena.
 
 ## Eventos Arquivados
 
