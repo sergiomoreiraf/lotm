@@ -5,5 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of the Mysteries
 
-- **Último Capítulo Processado:** Capítulo 202 - Confirmando a Situação
-
+- **Último Capítulo Processado:** Capítulo 203 - Mutante

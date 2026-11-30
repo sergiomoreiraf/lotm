@@ -85,5 +85,6 @@ tags:
 - Quem é o [[Senhor Z|Sr. Z]], destinatário das cartas de Sirius Arapis a quem foi prometido o massacre ritualístico dos habitantes de Tingen?
 - O líder da Reunião Secreta de Backlund, [[Sr. A]], é de fato um Oráculo da [[Ordem Aurora]]?
 - Qual a extensão das atividades e da rede de membros infiltrados dos [[Alquimistas da Psicologia]] em Backlund e Tingen?
-- O que [[Dunn Smith]] fazia ajoelhado ao lado do corpo de [[Kenley]] e por que sua boca estava coberta de sangue carmesim — seria um sinal de [[Perda de Controle]]?
+- O que causou o sangue na boca de [[Dunn Smith]] ao lado de [[Kenley]] — seria um sinal de [[Perda de Controle]], consumo de poção de vampiro ou uma natureza latente de Mutante?
+- O que motivou a carta de desafio e escárnio deixada por [[Lanevus]] no nº 62 da Rua Howes, e qual é a dica do jogo mortal que ele planeja contra as autoridades sob o ressentimento dos operários de [[Cidade Tingen|Tingen]]?
 - Por que a adivinhação sobre o motivo da anormalidade de [[Dunn Smith]] falha por falta de informações mesmo Acima da [[Névoa Cinza]]?

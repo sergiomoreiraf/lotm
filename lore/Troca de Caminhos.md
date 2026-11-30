@@ -18,8 +18,9 @@ Mecânica fundamental do sistema Beyonder que permite a transição entre caminh
 
 ## Pares Intercambiáveis Conhecidos
 
-- [[Caminho do Sem Sono]] e o caminho de [[Seq 9 - Colecionador de Cadáveres|Colecionador de Cadáveres]].
+- [[Caminho do Sem Sono]], [[Caminho da Morte]] e [[Caminho do Gigante]] (intercambiáveis entre si a partir da [[Semideus|Sequência 4]]).
 - [[Caminho do Erudito]] e o caminho de [[Seq 9 - Espreitador de Mistérios|Espreitador de Mistérios]].
+- [[Caminho do Marinheiro]], [[Caminho do Sol]] (Bardo) e o caminho do Leitor (intercambiáveis entre si em Altas Sequências, o que fundamenta as disputas e rivalidades históricas entre a [[Igreja do Senhor das Tempestades]], a [[Igreja do Eterno Sol Ardente]] e a [[Igreja do Deus do Conhecimento e da Sabedoria]]).
 
 ## Aplicação Institucional
 

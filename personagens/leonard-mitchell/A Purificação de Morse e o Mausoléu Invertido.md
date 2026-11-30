@@ -16,3 +16,5 @@ Solicita a [[Klein Moretti]] que execute o ritual de purificação diante dos mo
 Propõe que duas pessoas vigiem o [[Artefato Selado 3-0782]] enquanto a outra descansa, mas recua diante do algoritmo matemático sugerido por Klein e aceita turnos individuais na catedral, com os outros dois de guarda externa.
 
 Durante a guarda externa, nota a intensificação anormal da luz do sol sobre a cidade e comenta com [[Kenley]] o clima estranho e o bronzeamento que [[Rozanne]] lamentaria. Ao assumir o turno, examina o [[Artefato Selado 3-0782]] com seriedade e fica confuso e desnorteado; depois, participa do retorno a [[Cidade Tingen|Tingen]] e da devolução do artefato.
+
+Rastreia os contatos de [[Sirius Arapis]] na Rua Howes e localiza o nº 62 como o imóvel alugado sob identidade falsa por [[Lanevus]], confirmando a semelhança por meio de fotografia exibida a moradores. Recebe [[Klein Moretti]] no local e, após Klein localizar por sonho um compartimento secreto na estante do escritório, abre a carta de escárnio deixada pelo fugitivo.
