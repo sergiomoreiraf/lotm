@@ -20,6 +20,7 @@ Um jovem Beyonder dos [[Falcões Noturnos]] na [[Cidade Tingen]], pertencente à
 - [[A Purificação de Morse e o Mausoléu Invertido]] — Dirige a purificação das assombrações de Morse, identifica a pirâmide invertida do Sul e aceita o revezamento individual do artefato.
 - [[A Carta de Lanevus e a Chegada de Megose]] — Analisa a carta de Lanevus, propõe um especialista da Santa Catedral e sente o aviso espiritual diante de Megose.
 - [[A Conversa com Megose e o Cabelo Arrancado]] — Mantém Megose ocupada na recepção e a vê arrancar um punhado do próprio cabelo.
+- [[O Roubo da Maldição da Blasfêmia]] — Rouba e usa a maldição de Megose para detê-la e é lançado contra a parede, ficando inconsciente.
 
 ## Eventos Arquivados
 

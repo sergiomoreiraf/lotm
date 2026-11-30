@@ -24,3 +24,11 @@ Pede um copo de água morna e afirma ter pensado em conversar sobre [[Lanevus]] 
 Durante a conversa sobre a casa que [[Lanevus]] alugou, responde com normalidade e franze levemente as sobrancelhas, mas em seguida arranca um punhado do próprio cabelo loiro e o joga casualmente na lata de lixo, sem demonstrar dor.
 
 Torna-se cada vez mais inquieta, bebe água repetidamente e diz sentir-se mal; então arranca do próprio rosto uma tira de carne ensanguentada, com o sorriso se estendendo até as maçãs do rosto, e afirma que o filho está inquieto.
+
+### A Transformação e o Confronto
+
+Levanta-se ao ver [[Dunn Smith]] com a urna das cinzas de [[Santa Selena]] e grita duas vezes que querem matar seu filho, ferindo os ouvidos dos presentes; arranca o próprio globo ocular direito, que fica pendurado por um cordão de carne, e tem a carne dos ombros projetada em duas massas de vasos sanguíneos e veias verdes semelhantes a cabeças de criança, com rachaduras que se transformam em um par de olhos acima delas.
+
+Já sem aparência humana, secreta chamas de praga e um líquido de cheiro de enxofre, mas é contida pelos fios negros das cinzas e pela [[Maldição da Blasfêmia]] roubada por [[Leonard Mitchell]]. Sobrevive ao [[Amuleto do Sol Ardente]] carbonizada, sem nariz e com chamas brancas nas órbitas vazias, e seu braço esquerdo se converte em uma lâmina de osso; fere [[Klein Moretti]] no peito, explode a própria cabeça para se libertar da maldição, atinge Leonard e volta a ser enlaçada pelos fios.
+
+Então o choro de um bebê ecoa na recepção.

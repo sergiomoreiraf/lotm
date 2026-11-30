@@ -17,6 +17,10 @@ O Artefato Selado 2-105, denominado Ladrão de Vasos Sanguíneos, é um item de 
 - Sua característica principal é conceder ao usuário a chance de roubar uma habilidade de um alvo dentro de um alcance específico; até Beyonders de alta sequência podem ser roubados, com probabilidade menor.
 - Durante dez minutos, o alvo roubado perde a habilidade correspondente, enquanto o usuário a emprega com maestria; passado o prazo, a habilidade desaparece e o alvo precisa de alguns dias para se recuperar.
 - O contato com o item provoca uma leve corrente no corpo do usuário.
+- Pode roubar até uma habilidade de nível alto: [[Leonard Mitchell]] rouba a [[Maldição da Blasfêmia]] de [[Megose]] quando ela abre a boca para lançá-la, deixando-a incapaz de falar e de evocar maldições.
+- A habilidade roubada pode ser usada para dominar o próprio alvo: sob o comando "Renda-se!", Megose se dobra e tem os movimentos cessados.
+- Durante o uso, o vaso sanguíneo se transforma em um intestino carmesim que se expande a ponto de parecer prestes a explodir.
+- Se a habilidade roubada for interrompida à força, o usuário fica temporariamente congelado no lugar.
 
 ## Histórico e Aparições
 
@@ -24,6 +28,7 @@ O Artefato Selado 2-105, denominado Ladrão de Vasos Sanguíneos, é um item de 
 - É escolhido por Klein por não depender da intuição do inimigo e por elevar de cinco para dez por cento a probabilidade de sucesso contra o bebê de [[Megose]], servindo sobretudo para o pior cenário enquanto os reforços não chegam.
 - É retirado do [[Portão Chanis]] por [[Seeka Tron]] e entregue a [[Klein Moretti]], que o leva ao segundo andar e declara a [[Dunn Smith]] a intenção de emprestá-lo a [[Leonard Mitchell]].
 - É entregue por Klein a Leonard, que o solicita por acreditar que utilizará melhor suas habilidades.
+- É usado por [[Leonard Mitchell]] contra [[Megose]]: o roubo da [[Maldição da Blasfêmia]] impede a maldição dela e a detém, mas a interrupção forçada o congela no lugar e ele é atingido pelo corpo da monstruosidade, ficando inconsciente.
 
 ## Nível de Periculosidade
 

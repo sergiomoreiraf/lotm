@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of the Mysteries
 
-- **Último Capítulo Processado:** Capítulo 207 - Guardião
+- **Último Capítulo Processado:** Capítulo 208 - Choro

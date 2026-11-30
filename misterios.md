@@ -27,7 +27,7 @@ tags:
 - Por que a [[Igreja da Deusa da Noite Eterna]] destruiu a [[Família Antigonus]] na transição da [[Quarta Época]] para a atual e como reteve apenas a fórmula de [[Seq 9 - Vidente|Vidente]], ocultando as sequências superiores?
 - O que ocorreu aos habitantes da [[Nação da Noite Eterna]] em Hornacis e qual a razão de seu sumiço simultâneo e de costumes funerários peculiares?
 - Qual o paradeiro do golpista [[Lanevus]] e das dez mil libras roubadas, e se ele atua como um [[Seq 8 - Trapaceiro|Vigarista]] Beyonder?
-- Que prole de deus maligno [[Megose]] carrega como recipiente ritualístico de [[Lanevus]], por que ela arranca punhados do próprio cabelo e como impedir que o bebê nasça antes da chegada dos reforços?
+- Que prole de deus maligno [[Megose]] carrega como recipiente ritualístico de [[Lanevus]], e o que anuncia o choro de bebê que ecoa na recepção durante o confronto?
 - Como [[Hood Eugen]] auxiliou [[Lanevus]] a transformar [[Megose]] em recipiente ritualístico?
 - Qual o verdadeiro propósito de [[Lanevus]] ao articular um altar com a cruz do [[O Criador|Verdadeiro Criador]] e qual a sua ligação com a conspiração apocalíptica da [[Ordem Aurora]] em [[Cidade Tingen]]?
 - Qual o verdadeiro motivo que levou [[Madame Sharon]] a assassinar o parlamentar [[John Maynard|Maynard]] por decisão própria, sem instigação de terceiros?

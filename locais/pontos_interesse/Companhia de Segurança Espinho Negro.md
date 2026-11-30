@@ -34,3 +34,7 @@ A Companhia de Segurança Espinho Negro é uma empresa de segurança privada loc
 - [[Klein Moretti]] (membro oficial e ex-funcionário civil)
 - [[Falcões Noturnos]] (frequentadores)
 - [[Portão Chanis]] (localizado no subsolo)
+
+## Destruição da Recepção
+
+- Serve de palco ao confronto contra a forma monstruosa de [[Megose]]: a mobília da recepção é destruída, o teto é perfurado até o telhado do terceiro andar, uma parede desaba com o impacto e as janelas de vidro das ruas próximas se estilhaçam.
