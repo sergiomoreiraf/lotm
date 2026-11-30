@@ -57,3 +57,6 @@ Suas memórias revelam que atuava como corretora entre membros do Parlamento, em
 
 A adivinhação sobre o motivo do assassinato não revela instigação externa: Sharon decide sozinha, após beber vinho em seu quarto, sem que a razão seja esclarecida. Suas lembranças também expõem a iniciação no [[Caminho do Assassino|Caminho da Demônia]]: uma mulher de manto branco, em um corredor escuro, ensina a poção de [[Seq 7 - Bruxa|Bruxa]] e apresenta [[Seq 6 - Prazer|Prazer]] como a Sequência 6 a ser alcançada, junto das fórmulas e ingredientes de ambas.
 
+### A Versão Oficial da Imprensa
+
+A imprensa de [[Cidade Tingen|Tingen]] noticia que a viúva do velho barão da família Khoy era suspeita de envolvimento na morte do deputado [[John Maynard|Maynard]] e que a polícia a encontrou com um cúmplice realizando uma cerimônia pagã no quarto após nocautearem os servos. Segundo a versão publicada, os dois resistiram à prisão e morreram, com a morte de um policial heroico.

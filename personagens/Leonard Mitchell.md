@@ -18,6 +18,7 @@ Um jovem Beyonder dos [[Falcões Noturnos]] na [[Cidade Tingen]], pertencente à
 - [[A Pista do Trem]] — Repassa a Klein a informação sobre a partida de Trissy em uma locomotiva a vapor e viabiliza o envio da equipe à estação.
 - [[O Compartilhamento da Atuação e a Urgência]] — Descobre a digestão da poção de Klein, reconhece o perigo das coincidências em Tingen e o incentiva a compartilhar a atuação com a equipe.
 - [[A Purificação de Morse e o Mausoléu Invertido]] — Dirige a purificação das assombrações de Morse, identifica a pirâmide invertida do Sul e aceita o revezamento individual do artefato.
+- [[A Carta de Lanevus e a Chegada de Megose]] — Analisa a carta de Lanevus, propõe um especialista da Santa Catedral e sente o aviso espiritual diante de Megose.
 
 ## Eventos Arquivados
 

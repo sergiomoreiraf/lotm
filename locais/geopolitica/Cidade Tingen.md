@@ -12,6 +12,8 @@ A Cidade Tingen é uma cidade localizada no [[Condado de Awwa]], no [[Reino Loen
 
 É o local onde Zhou Mingrui acorda no corpo de Klein Moretti. É revelado que as forças de segurança de misticismo local dividem a jurisdição da cidade: a Unidade Sete ([[Falcões Noturnos]]) controla o [[Burgo Indus Dourado]], o Burgo Norte e o Burgo Oeste; a Unidade Seis ([[Punidores Mandatários]]) responde pelo Burgo Leste, Burgo Sul e área do porto; e a Unidade Cinco ([[Mente Coletiva da Maquinaria]]) é responsável pela [[Universidade Khoy|Universidade]] e zonas suburbanas.
 
+O prefeito [[Dennis]] renuncia assumindo a culpa pelo agravamento da segurança pública nos últimos três meses, anuncia que não concorrerá à reeleição e passa as funções ao vice-prefeito Harry.
+
 ## Locais e Pontos de Interesse
 
 - **Rua Cruz de Ferro:** Uma das ruas da cidade, formada pelas ruas Esquerda, Direita, Superior e Inferior (chamada de Rua Intermediária por seus moradores). Abriga a [[Padaria Smyrin]] e o [[Apartamento da Família Moretti]]. Em seu cruzamento com a Rua Daffodil, localiza-se uma praça municipal que abrigava apresentações do circo itinerante e a tenda da [[Treinadora de Animais|Adivinha de Tarô]]. Também conhecida como Rua Iron Cross.
@@ -43,4 +45,3 @@ A Cidade Tingen é uma cidade localizada no [[Condado de Awwa]], no [[Reino Loen
 - [[Associação de Assistência aos Servidores Familiares de Tingen]]: Associação dedicada à intermediação de criados e empregados domésticos.
 - **Armazém do Porto de Tingen:** Armazém branco-acinzentado na área interna do porto de Tingen sob jurisdição dos Punidores Mandatários, utilizado como esconderijo por [[Ray Bieber]] e local de confronto com a [[Ordem Secreta]].
 - **Rios de Tingen:** A cidade é cortada pelo [[Rio Tussock]] e pelo [[Rio Khoy]], os dois únicos rios largos da região, que banham o Burgo Oeste, o Burgo Sul-Oeste, a área do porto e a área da universidade. O [[Rio Khoy]] nasce no norte da montanha de York, passa pelo distrito universitário no Burgo Leste e se funde localmente ao Tussock.
-

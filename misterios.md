@@ -27,7 +27,8 @@ tags:
 - Por que a [[Igreja da Deusa da Noite Eterna]] destruiu a [[Família Antigonus]] na transição da [[Quarta Época]] para a atual e como reteve apenas a fórmula de [[Seq 9 - Vidente|Vidente]], ocultando as sequências superiores?
 - O que ocorreu aos habitantes da [[Nação da Noite Eterna]] em Hornacis e qual a razão de seu sumiço simultâneo e de costumes funerários peculiares?
 - Qual o paradeiro do golpista [[Lanevus]] e das dez mil libras roubadas, e se ele atua como um [[Seq 8 - Trapaceiro|Vigarista]] Beyonder?
-- Qual a origem e causa da anomalia mística na gravidez de [[Megose]], cujo feto cantarola no ventre?
+- Qual a origem e a causa da anomalia mística na gravidez de [[Megose]], cujo feto cantarola no ventre e é apontado como a "bomba" deixada por [[Lanevus]]?
+- Qual o papel de [[Hood Eugen]], [[Seq 7 - Psiquiatra|Psiquiatra]] dos [[Alquimistas da Psicologia]], na gestação anômala de Megose e no plano de Lanevus?
 - Qual o verdadeiro propósito de [[Lanevus]] ao articular um altar com a cruz do [[O Criador|Verdadeiro Criador]] e qual a sua ligação com a conspiração apocalíptica da [[Ordem Aurora]] em [[Cidade Tingen]]?
 - Qual o verdadeiro motivo que levou [[Madame Sharon]] a assassinar o parlamentar [[John Maynard|Maynard]] por decisão própria, sem instigação de terceiros?
 - Por que a presença da [[Estátua de Deusa com Cabelos de Olhos|estátua da Demônia Primordial]] perturba adivinhações próximas?
@@ -44,7 +45,7 @@ tags:
 
 ## Segredos de Roselle Gustav e Eras Antigas
 
-- Quais condições propícias para a descida de um Deus Maligno o Imperador [[Roselle Gustav]] teme ter criado ao iniciar a Revolução Industrial?
+- Quais condições propícias para a descida de um Deus Maligno o Imperador [[Roselle Gustav]] teme ter criado ao iniciar a Revolução Industrial e inaugurar a [[Era do Vapor e da Maquinaria]]?
 - Qual o paradeiro e o segredo das 22 cartas criadas por Roselle a partir da segunda [[Ardósia da Blasfêmia]], e qual a ligação com as cartas de Tarô?
 - Por que Roselle se arrependeu profundamente de não ter escolhido os caminhos de [[Caminho do Aprendiz|Aprendiz]], [[Caminho do Saqueador|Saqueador]] ou [[Caminho do Vidente|Vidente]] após os avisos de [[Zaratul]]?
 - Qual a identidade do ser "patético preso na escuridão entre tempestades" descoberto por Roselle, que só se aproxima da realidade nas luas cheias?
@@ -86,5 +87,5 @@ tags:
 - O líder da Reunião Secreta de Backlund, [[Sr. A]], é de fato um Oráculo da [[Ordem Aurora]]?
 - Qual a extensão das atividades e da rede de membros infiltrados dos [[Alquimistas da Psicologia]] em Backlund e Tingen?
 - O que causou o sangue na boca de [[Dunn Smith]] ao lado de [[Kenley]] — seria um sinal de [[Perda de Controle]], consumo de poção de vampiro ou uma natureza latente de Mutante?
-- O que motivou a carta de desafio e escárnio deixada por [[Lanevus]] no nº 62 da Rua Howes, e qual é a dica do jogo mortal que ele planeja contra as autoridades sob o ressentimento dos operários de [[Cidade Tingen|Tingen]]?
+- Onde está e como desarmar a "bomba" que [[Lanevus]] afirma ter plantado em [[Cidade Tingen|Tingen]], alimentada pelo ressentimento dos operários fabris?
 - Por que a adivinhação sobre o motivo da anormalidade de [[Dunn Smith]] falha por falta de informações mesmo Acima da [[Névoa Cinza]]?

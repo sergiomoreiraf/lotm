@@ -47,5 +47,4 @@ Tem a morte confirmada no local após cessar a respiração sobre as cinzas do q
 
 Sua família recebe da [[Igreja da Deusa da Noite Eterna]] uma indenização de 3.000 libras, somada a 1.000 libras de auxílio-luto do departamento de polícia, e [[Dunn Smith]] planeja levar seu corpo para casa.
 
-
-
+A imprensa noticia sua morte como a de um "policial heroico" tombado durante o cumprimento do dever, sem divulgar seu nome, em respeito à regra dos [[Falcões Noturnos]] de proteger as famílias de represálias.

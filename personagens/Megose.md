@@ -12,3 +12,5 @@ Jovem loira, bonita, de testa brilhante e olhos grandes, sobrinha de [[Christina
 Acompanha a tia [[Christina]] ao [[Clube de Adivinhação]] para consultar [[Klein Moretti]] sobre a possibilidade de localizar [[Lanevus]]. Recusa a sugestão de procurar uma clínica médica para interromper a gestação, demonstrando forte apego ao bebê.
 
 Manifesta comportamentos atípicos e possíveis delírios ao descrever o feto, alegando que a criança chuta, cantarola, assobia e canta para ajudá-la a dormir, afastando-se do clube convicta de que [[Lanevus]] retornará em segredo após o nascimento do filho.
+
+Comparece à [[Companhia de Segurança Espinho Negro]] grávida de mais de sete meses e com a saúde mental agravada, alegando ter pensado de repente em subir até lá. Diante dela, os avisos espirituais de [[Klein Moretti]] e [[Leonard Mitchell]] indicam que olhar diretamente para o que carrega no ventre significaria morte, levando Klein a suspeitar que o bebê de [[Lanevus]] seja a "bomba" que ameaça [[Cidade Tingen|Tingen]].

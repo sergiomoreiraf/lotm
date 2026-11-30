@@ -28,7 +28,7 @@ tags:
   - **2 de agosto:** Conclui que a história é algo que pode ser facilmente manipulado.
   - **5 de agosto:** Testemunha as habilidades de um Beyonder de alta sequência e descreve uma mudança qualitativa que o faz parecer uma divindade, julgando seres lendários um termo mais adequado que [[Semideus|semideuses]].
   - **6 de agosto:** Estranha a [[Política de Poções das Igrejas|política de poções]] das Sete Igrejas Maiores, que fornece ingredientes, fórmulas e demonstrações nas Sequências baixas e médias mas apenas poções prontas nas superiores, e suspeita de um segredo oculto.
-  - **9 de agosto:** Registra ter iniciado a Revolução Industrial e inaugurado a [[Era do Vapor e da Maquinaria]], temendo ter criado as condições necessárias para a descida de um Deus Maligno.
+  - **9 de agosto:** Registra ter iniciado a Revolução Industrial e inaugurado a [[Era do Vapor e da Maquinaria]], indagando se isso se tornaria o foco para a descida de um Deus Maligno a este mundo.
 - **9 de setembro a 24 de setembro (Ano desconhecido):**
   - **9 de setembro:** Registra a criação de uma aliança de coalizão militar entre [[Feysac]] (norte), [[Reino Loen|Loen]] (leste) e [[Feynapotter]] (sul) contra seu governo. Ele confia em sua superioridade bélica e tecnológica para resistir.
   - **23 de setembro:** Perda de comunicação com as expedições que viajavam em busca da [[Terra Esquecida pelos Deuses]].
