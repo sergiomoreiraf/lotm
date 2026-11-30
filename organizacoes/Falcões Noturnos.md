@@ -52,6 +52,7 @@ Após [[Klein Moretti]] alertar [[Leonard Mitchell]] de que [[Trissy]] partirá 
 - **Abertura Noturna do Portão Chanis:** Um capitão pode autorizar a abertura do [[Portão Chanis]] à noite; estando o capitão presente, somente ele pode entrar.
 - **Protocolo de Não Retorno:** Em missão com prazo, o capitão pode instruir que, caso a equipe não retorne em duas horas, seja enviado um telégrafo à [[Catedral da Serenidade|Santa Catedral]].
 - **Protocolo de Emergência Urbana:** Diante de uma ameaça iminente, o capitão pode evacuar os não combatentes, requisitar as cinzas de [[Santa Selena]] e pedir reforço à [[Catedral da Serenidade|Santa Catedral]], aos [[Punidores Mandatários]] e à [[Mente Coletiva da Maquinaria]], além de solicitar à polícia a retirada dos cidadãos vizinhos.
+- **Cláusula de Emergência de Artefatos:** Em situação urgente, o capitão pode revelar a um membro o inventário e a natureza dos [[Artefatos Selados]] de Grau 2 sob custódia, informação que normalmente lhe seria vedada.
 - **Caminhos Intercambiáveis:** A organização detém o [[Caminho do Sem Sono]] completo e um caminho relativamente completo de [[Seq 9 - Colecionador de Cadáveres|Colecionador de Cadáveres]] até a Sequência 4, além de sequências de outros caminhos das quais possui apenas as primeiras poções, combinação que possibilita a [[Troca de Caminhos]] em Altas Sequências.
 
 ## Estrutura e Hierarquia

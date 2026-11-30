@@ -27,7 +27,7 @@ tags:
 - Por que a [[Igreja da Deusa da Noite Eterna]] destruiu a [[Família Antigonus]] na transição da [[Quarta Época]] para a atual e como reteve apenas a fórmula de [[Seq 9 - Vidente|Vidente]], ocultando as sequências superiores?
 - O que ocorreu aos habitantes da [[Nação da Noite Eterna]] em Hornacis e qual a razão de seu sumiço simultâneo e de costumes funerários peculiares?
 - Qual o paradeiro do golpista [[Lanevus]] e das dez mil libras roubadas, e se ele atua como um [[Seq 8 - Trapaceiro|Vigarista]] Beyonder?
-- Que prole de deus maligno [[Megose]] carrega como recipiente ritualístico de [[Lanevus]], e como impedir que o bebê nasça?
+- Que prole de deus maligno [[Megose]] carrega como recipiente ritualístico de [[Lanevus]], por que ela arranca punhados do próprio cabelo e como impedir que o bebê nasça antes da chegada dos reforços?
 - Como [[Hood Eugen]] auxiliou [[Lanevus]] a transformar [[Megose]] em recipiente ritualístico?
 - Qual o verdadeiro propósito de [[Lanevus]] ao articular um altar com a cruz do [[O Criador|Verdadeiro Criador]] e qual a sua ligação com a conspiração apocalíptica da [[Ordem Aurora]] em [[Cidade Tingen]]?
 - Qual o verdadeiro motivo que levou [[Madame Sharon]] a assassinar o parlamentar [[John Maynard|Maynard]] por decisão própria, sem instigação de terceiros?
@@ -87,5 +87,5 @@ tags:
 - Quem é o [[Senhor Z|Sr. Z]], destinatário das cartas de Sirius Arapis a quem foi prometido o massacre ritualístico dos habitantes de Tingen?
 - O líder da Reunião Secreta de Backlund, [[Sr. A]], é de fato um Oráculo da [[Ordem Aurora]]?
 - Qual a extensão das atividades e da rede de membros infiltrados dos [[Alquimistas da Psicologia]] em Backlund e Tingen?
-- O que causou o sangue na boca de [[Dunn Smith]] ao lado de [[Kenley]] — seria um sinal de [[Perda de Controle]], consumo de poção de vampiro ou uma natureza latente de Mutante?
+- O que causou o sangue na boca de [[Dunn Smith]] ao lado de [[Kenley]], se a orientação de [[Daly]] indica que não há nada sério com o capitão?
 - Por que a adivinhação sobre o motivo da anormalidade de [[Dunn Smith]] falha por falta de informações mesmo Acima da [[Névoa Cinza]]?

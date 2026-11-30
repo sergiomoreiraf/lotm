@@ -18,7 +18,7 @@ A sede dos [[Falcões Noturnos]] divide os Artefatos Selados em quatro graus:
 - **Grau 2 (Perigoso):** Uso restrito e cuidadoso. Acesso permitido a bispos, capitães dos Falcões Noturnos e superiores. As catedrais centrais das cidades podem abrigar de três a cinco desses artefatos, com o restante enviado à sede diocesana ou à [[Catedral da Serenidade]].
 - **Grau 3 (Consideravelmente Perigoso):** Devem ser usados com cuidado. Apenas aplicados em operações que envolvam três ou mais pessoas. Acesso permitido a membros formais dos Falcões Noturnos.
 
-Na [[Cidade Tingen]], a maior parte do acervo atrás do [[Portão Chanis]] é de Grau 3 e tem pouco efeito contra criaturas lendárias; a cidade possui apenas três itens de Grau 2, cujo poder, na estimativa de [[Klein Moretti]], equivale ao do [[Amuleto do Sol Ardente]] e é perigoso o bastante para matar o próprio usuário.
+Na [[Cidade Tingen]], a maior parte do acervo atrás do [[Portão Chanis]] é de Grau 3 e tem pouco efeito contra criaturas lendárias; a cidade possui apenas três itens de Grau 2 — o [[Artefato Selado 2-030]], o [[Artefato Selado 2-078]] e o [[Artefato Selado 2-105]] —, cujo poder, na estimativa de [[Klein Moretti]], equivale ao do [[Amuleto do Sol Ardente]] e é perigoso o bastante para matar o próprio usuário.
 
 ## Convenção de Nomenclatura
 

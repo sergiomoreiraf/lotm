@@ -17,3 +17,4 @@ Informa na reunião de rotina dos [[Falcões Noturnos]] que não foram encontrad
 
 Enquanto joga cartas na sala de recreação com [[Frye]] e [[Kenley]], demonstra espanto com o anúncio de [[Leonard Mitchell]] e indaga a [[Klein Moretti]] com vivo interesse como conseguiu digerir a poção em tão pouco tempo, ouvindo com profunda atenção a exposição sobre os princípios de conduta e o exemplo de [[Daly|Daly Simone]].
 
+Em posição na sala de plantão do [[Portão Chanis]], contesta a permanência de [[Klein Moretti]] ali, alegando ser mais forte e experiente que ele. Ao saber que o colega já é um Sequência 8, adverte que o local também não é seguro por causa dos [[Artefatos Selados]] com traços vivos e, diante da explicação de que o objetivo é ganhar tempo, desenha uma lua carmesim no peito e pede a bênção da Deusa. Abre uma pequena fresta do portão e retorna com o [[Artefato Selado 2-105]], entregando-o a Klein.

@@ -25,6 +25,7 @@ Sua arquitetura interior é composta por uma passarela larga pavimentada com ant
 - Palco da anomalia do [[Artefato Selado 3-0625]], cujas defesas místicas e cinzas de [[Santa Selena]] arrastaram o artefato de volta para a contenção após ele forçar uma fenda incitado pela influência recente do [[Caderno da Família Antigonus]].
 - Palco da primeira entrada de [[Klein Moretti]] além do portão mediante requisição formal aprovada por [[Dunn Smith]] e registrada por [[Seeka Tron]], recolhendo Agente Sedativo, extrato de Amanta e remédio Olho do Espírito na Sala de Poções para conduzir mediunidade em [[Hood Eugen]].
 - Palco da retirada emergencial das cinzas de [[Santa Selena]] por [[Dunn Smith]], que passa a impedir [[Seeka Tron]] e os Guardiões de deixarem suas posições; o acervo local reúne três [[Artefatos Selados]] de Grau 2, além de itens de Grau 3.
+- Palco da retirada do [[Artefato Selado 2-105]] por [[Seeka Tron]], que abre uma pequena fresta do portão por não haver tempo hábil para o documento formal de [[Dunn Smith]] e entrega o item a [[Klein Moretti]].
 
 ## Proprietários e Frequentadores
 

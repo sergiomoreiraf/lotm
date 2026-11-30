@@ -19,6 +19,7 @@ Um jovem Beyonder dos [[Falcões Noturnos]] na [[Cidade Tingen]], pertencente à
 - [[O Compartilhamento da Atuação e a Urgência]] — Descobre a digestão da poção de Klein, reconhece o perigo das coincidências em Tingen e o incentiva a compartilhar a atuação com a equipe.
 - [[A Purificação de Morse e o Mausoléu Invertido]] — Dirige a purificação das assombrações de Morse, identifica a pirâmide invertida do Sul e aceita o revezamento individual do artefato.
 - [[A Carta de Lanevus e a Chegada de Megose]] — Analisa a carta de Lanevus, propõe um especialista da Santa Catedral e sente o aviso espiritual diante de Megose.
+- [[A Conversa com Megose e o Cabelo Arrancado]] — Mantém Megose ocupada na recepção e a vê arrancar um punhado do próprio cabelo.
 
 ## Eventos Arquivados
 

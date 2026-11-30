@@ -45,6 +45,7 @@ Zhou Mingrui transmigrou para o corpo de Klein Moretti, um cidadão do [[Reino L
 - [[A Confirmação do Perigo e a Resposta de Azik]] — Confirma por adivinhação o perigo de Dunn, recebe a notícia da indenização a Kenley, concede licenças no Clube de Tarô e obtém a resposta de Azik.
 - [[A Bomba de Lanevus e o Bebê de Megose]] — Decifra a "bomba" como ritual de ressentimento, recebe a recompensa da viúva e conclui que a ameaça é o bebê no ventre de Megose.
 - [[O Arranjo Urgente e o Chamado a Azik]] — Reconhece em Megose o recipiente do ritual, organiza a evacuação, avalia os artefatos do Portão Chanis e despacha um aviso a Azik pelo mensageiro.
+- [[O Ladrão de Vasos Sanguíneos e a Espera]] — Escolhe o Artefato Selado 2-105, planeja entregá-lo a Leonard e recebe o alívio de que nada sério aflige Dunn.
 
 ## Eventos Arquivados
 

@@ -16,7 +16,7 @@ A catedral sagrada e sede central da [[Igreja da Deusa da Noite Eterna]], locali
 - Mencionada por [[Dunn Smith]] como a instância central para onde é remetido o pedido especial de avanço de [[Klein Moretti]], responsável por submeter os postulantes a um rigoroso exame investigativo.
 - Recebe o relato de [[Dunn Smith]] sobre a morte de [[Kenley]] e autoriza a indenização de 3.000 libras à família do agente.
 - Recebe de [[Dunn Smith]] um telegrama solicitando o envio de um especialista em misticismo para localizar o altar de [[Lanevus]] pelo acúmulo anormal de ressentimento em [[Cidade Tingen]].
-- É acionada em caráter emergencial por [[Dunn Smith]] diante da possibilidade de o bebê de [[Megose]] nascer antes da chegada de reforços a [[Cidade Tingen]].
+- É acionada em caráter emergencial por [[Dunn Smith]] diante da possibilidade de o bebê de [[Megose]] nascer antes da chegada de reforços a [[Cidade Tingen]]; responde por telegrama que reunirá imediatamente uma equipe de Beyonders fortes e pede que a equipe local detenha a ameaça o máximo de tempo possível, sem oferecer resposta sobre as coincidências anômalas.
 
 ## Proprietários e Frequentadores
 
