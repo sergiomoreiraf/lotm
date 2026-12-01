@@ -20,14 +20,15 @@ tags:
 
 ## As Coincidências e os Incidentes em Tingen
 
-- Qual a identidade e os objetivos do manipulador oculto por trás da série de "coincidências" em [[Cidade Tingen|Tingen]], agora exposto pela visita de [[Megose]] e prestes a agir abertamente?
+- Qual a identidade e os objetivos do manipulador oculto por trás da série de "coincidências" em [[Cidade Tingen|Tingen]], exposto pela visita de [[Megose]]?
+- Quem é a figura de mão pálida e botas de couro novas que atravessou o peito de [[Klein Moretti]] e levou a urna das cinzas de [[Santa Selena]]?
 - Por que as adivinhações de Klein sobre esses eventos sofrem bloqueios e contramedidas ativas Acima da Névoa Cinza?
 - Onde se encontra o [[Caderno da Família Antigonus]] após desaparecer da casa de Welch e passar pelas mãos de [[Hanass Vincent]] e Ray Bieber?
 - Como localizar e acessar o tesouro da [[Família Antigonus]] no pico da [[Cadeia de Montanhas Hornacis]], cuja chave é a ilustração do olho vertical do [[Artefato Selado 3-0625]]?
 - Por que a [[Igreja da Deusa da Noite Eterna]] destruiu a [[Família Antigonus]] na transição da [[Quarta Época]] para a atual e como reteve apenas a fórmula de [[Seq 9 - Vidente|Vidente]], ocultando as sequências superiores?
 - O que ocorreu aos habitantes da [[Nação da Noite Eterna]] em Hornacis e qual a razão de seu sumiço simultâneo e de costumes funerários peculiares?
 - Qual o paradeiro do golpista [[Lanevus]] e das dez mil libras roubadas, e se ele atua como um [[Seq 8 - Trapaceiro|Vigarista]] Beyonder?
-- Que prole de deus maligno [[Megose]] carrega como recipiente ritualístico de [[Lanevus]], e o que anuncia o choro de bebê que ecoa na recepção durante o confronto?
+- Qual era a natureza da criatura que [[Megose]] carregava como recipiente ritualístico de [[Lanevus]], cujo choro suprimia até os fios negros das cinzas de [[Santa Selena]]?
 - Como [[Hood Eugen]] auxiliou [[Lanevus]] a transformar [[Megose]] em recipiente ritualístico?
 - Qual o verdadeiro propósito de [[Lanevus]] ao articular um altar com a cruz do [[O Criador|Verdadeiro Criador]] e qual a sua ligação com a conspiração apocalíptica da [[Ordem Aurora]] em [[Cidade Tingen]]?
 - Qual o verdadeiro motivo que levou [[Madame Sharon]] a assassinar o parlamentar [[John Maynard|Maynard]] por decisão própria, sem instigação de terceiros?

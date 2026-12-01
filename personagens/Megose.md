@@ -32,3 +32,5 @@ Levanta-se ao ver [[Dunn Smith]] com a urna das cinzas de [[Santa Selena]] e gri
 Já sem aparência humana, secreta chamas de praga e um líquido de cheiro de enxofre, mas é contida pelos fios negros das cinzas e pela [[Maldição da Blasfêmia]] roubada por [[Leonard Mitchell]]. Sobrevive ao [[Amuleto do Sol Ardente]] carbonizada, sem nariz e com chamas brancas nas órbitas vazias, e seu braço esquerdo se converte em uma lâmina de osso; fere [[Klein Moretti]] no peito, explode a própria cabeça para se libertar da maldição, atinge Leonard e volta a ser enlaçada pelos fios.
 
 Então o choro de um bebê ecoa na recepção.
+
+Tem o corpo sem cabeça enlaçado outra vez pelos fios negros, que agora selam o som do choro, e é atingida pelo segundo [[Amuleto do Sol Ardente]]: perde o braço esquerdo, a cabeça e vários pedaços de carne, e o corpo carbonizado desmorona. A criatura meio ilusória que carregava, sem suporte físico, não conclui a última etapa da transformação e se dissolve em uma bola de gás preto entre luz e chamas, deixando no chão apenas uma placenta queimada e ensanguentada.

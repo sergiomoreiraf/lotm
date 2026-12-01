@@ -38,3 +38,6 @@ A Companhia de Segurança Espinho Negro é uma empresa de segurança privada loc
 ## Destruição da Recepção
 
 - Serve de palco ao confronto contra a forma monstruosa de [[Megose]]: a mobília da recepção é destruída, o teto é perfurado até o telhado do terceiro andar, uma parede desaba com o impacto e as janelas de vidro das ruas próximas se estilhaçam.
+- O confronto termina com o local em ruínas e um círculo carbonizado no lugar de Megose; restam no chão o corpo de [[Dunn Smith]], o de [[Klein Moretti]] e uma placenta queimada.
+- A urna das cinzas de [[Santa Selena]] rola até os pés de Klein e é levada por uma [[Figura de Mão Pálida|figura de mão pálida]] que o atravessa pelas costas.
+- [[Leonard Mitchell]] desperta entre os corpos e é encontrado pelos membros dos [[Punidores Mandatários]] e da [[Mente Coletiva da Maquinaria]] que chegam ao local.

@@ -30,6 +30,8 @@ Após o confronto, a equipe de [[Cidade Tingen|Tingen]] conclui, pelo retrato es
 
 Após [[Klein Moretti]] alertar [[Leonard Mitchell]] de que [[Trissy]] partirá em uma locomotiva a vapor, [[Dunn Smith]] reúne a equipe e a envia à estação de locomotivas a vapor, mantendo alertas telegráficos a [[Backlund]], ao [[Porto de Enmat|Enmat Harbor]] e às demais paradas ferroviárias para a inclusão da fugitiva na lista de procurados nacional.
 
+No confronto contra a criatura carregada por [[Megose]], a equipe de [[Cidade Tingen|Tingen]] perde o capitão [[Dunn Smith]] e o membro [[Klein Moretti]], ambos com ferimentos no lado esquerdo do peito, e tem a sede na [[Companhia de Segurança Espinho Negro]] reduzida a ruínas; [[Leonard Mitchell]] é o único sobrevivente do local e é encontrado pelos reforços dos [[Punidores Mandatários]] e da [[Mente Coletiva da Maquinaria]].
+
 ## Dinâmicas e Operações
 
 - **Controle de Membros:** O ingresso na organização acarreta a perda de liberdade pessoal significativa.

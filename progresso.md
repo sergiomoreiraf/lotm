@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of the Mysteries
 
-- **Último Capítulo Processado:** Capítulo 208 - Choro
+- **Último Capítulo Processado:** Capítulo 209 - Luz

@@ -48,6 +48,7 @@ Zhou Mingrui transmigrou para o corpo de Klein Moretti, um cidadão do [[Reino L
 - [[O Ladrão de Vasos Sanguíneos e a Espera]] — Escolhe o Artefato Selado 2-105, planeja entregá-lo a Leonard e recebe o alívio de que nada sério aflige Dunn.
 - [[A Lei das Características e o Adeus ao Capitão]] — Compreende o segredo de Dunn, entrega o Artefato 2-105 a Leonard e presencia a partida do capitão.
 - [[A Batalha contra Megose]] — Enfrenta a mutação de Megose com o Amuleto do Sol Ardente, é ferido pela lâmina de osso e se prepara para o golpe final quando um bebê chora.
+- [[O Sacrifício do Capitão e a Mão Pálida]] — Presencia o sacrifício de Dunn Smith, destrói Megose com o último amuleto e é atravessado por uma mão pálida que rouba a urna das cinzas de Santa Selena.
 
 ## Eventos Arquivados
 
