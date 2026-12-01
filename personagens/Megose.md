@@ -34,3 +34,9 @@ Já sem aparência humana, secreta chamas de praga e um líquido de cheiro de en
 Então o choro de um bebê ecoa na recepção.
 
 Tem o corpo sem cabeça enlaçado outra vez pelos fios negros, que agora selam o som do choro, e é atingida pelo segundo [[Amuleto do Sol Ardente]]: perde o braço esquerdo, a cabeça e vários pedaços de carne, e o corpo carbonizado desmorona. A criatura meio ilusória que carregava, sem suporte físico, não conclui a última etapa da transformação e se dissolve em uma bola de gás preto entre luz e chamas, deixando no chão apenas uma placenta queimada e ensanguentada.
+
+### A Origem do Filho
+
+Revela-se que o filho que carregava não era de [[Lanevus]]: [[Hood Eugen]] a fez entrar em estado semi-inconsciente e a convenceu de que a projeção ilusória do [[O Criador|Verdadeiro Criador]] era o próprio Lanevus, tornando-a recipiente do [[Ritual da Prole do Verdadeiro Criador]].
+
+[[Ince Zangwill]] plantou em seu corpo metade da característica Beyonder de um descendente da Morte para viabilizar a gestação, e seu estado semi-insano a levou a abandonar a mãe morta sem deixar a cidade.

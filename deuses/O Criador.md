@@ -19,6 +19,7 @@ A divindade primordial do [[Mito da Criação]], do qual toda a existência e as
 - **Título de Onisciência e Onipotência:** [[Derrick Berg]] relata que o [[Povo das Trevas]] se dirige a um "Deus onipotente e onisciente, o Senhor que criou tudo"; [[Klein Moretti]] cogita que seja o título dado ao Criador pelos vivos dos tempos antigos, pois nem a [[Deusa da Noite Eterna]], nem o [[Senhor das Tempestades]], nem o [[Deus do Vapor e da Maquinaria]] se afirmam oniscientes ou onipotentes.
 - **Invocação em Rituais Clandestinos:** É considerado por entusiastas do misticismo como uma antiga entidade reverenciada por organizações secretas, tendo surgido há cerca de 1000 anos na [[Quinta Época]]. O encantamento em [[Hermes]] associado ao seu culto clandestino evoca: "Espírito que revolve este mundo, a graça do Verdadeiro Criador, os olhos que olham para o destino."
 - **Iconografia do Homem Crucificado:** No sonho de [[Hanass Vincent]], [[Dunn Smith]] presencia uma cruz gigantesca cobrindo o céu com um homem nu pregado de cabeça para baixo por pregos pretos e coberto de manchas de sangue, uma representação associada por [[Klein Moretti]] ao culto do Verdadeiro Criador por seitas secretas como a [[Ordem Aurora]] e a [[Ordem da Cruz de Ferro e Sangue]].
+- **Algemas Divinas:** Segundo o relato de [[Ince Zangwill]], o Verdadeiro Criador percebeu as coincidências do ritual que geraria sua prole, mas não o recusou porque desejava romper as algemas que as sete divindades lhe impuseram.
 
 ## Referências na Narrativa
 

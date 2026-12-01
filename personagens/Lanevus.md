@@ -32,3 +32,9 @@ Mantém um esconderijo alugado sob nome falso no nº 62 da Rua Howes, fingindo v
 Anuncia na carta uma "bomba" plantada em [[Cidade Tingen|Tingen]], que ficaria mais forte com o tempo e reduziria a cidade a ruínas se não fosse encontrada e desativada, assinando como alguém que gosta de dar surpresas agradáveis aos amigos. [[Dunn Smith]] o avalia como um lunático de Sequência 8, no máximo 7, enquanto [[Klein Moretti]] suspeita que a "bomba" seja um ritual alimentado pelo ressentimento dos operários fabris e, depois, o próprio bebê que ele deixou no ventre de [[Megose]].
 
 [[Klein Moretti]] consolida a hipótese de que obteve de um membro da [[Ordem Aurora]] uma magia ritualística ligada ao [[O Criador|Verdadeiro Criador]] e, com o auxílio de [[Hood Eugen]], transformou [[Megose]] em recipiente para gerar um poder que se alimenta do ressentimento, da opressão e da melancolia ao redor das fábricas até alcançar a maturidade.
+
+### O Recrutamento e a Fuga
+
+Revela-se que foi recrutado por [[Sirius Arapis]] na [[Biblioteca de Deweyville]]: informado do ritual maligno de orar ao Verdadeiro Criador para entregar Sua prole ao mundo, interessou-se pela aprovação de uma divindade e planejou concluí-lo ao mesmo tempo em que estabelecia sua siderúrgica, sem expor as suspeitas que nutria sobre Sirius.
+
+Após o sucesso do ritual, recuperou a racionalidade, percebeu que seria uma das oferendas de sacrifício e deixou [[Cidade Tingen|Tingen]] antes do tempo, plantando de propósito pistas para os [[Falcões Noturnos]], os [[Punidores Mandatários]] e a [[Mente Coletiva da Maquinaria]].

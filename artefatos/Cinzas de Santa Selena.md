@@ -23,7 +23,8 @@ Relíquia guardada no subsolo do [[Portão Chanis]], formada pelas cinzas e rest
 - É retirada do subsolo por [[Dunn Smith]] para enfrentar a mutação de [[Megose]], que reconhece o objeto e grita que querem matar seu filho.
 - Os fios negros prendem Megose e resistem às chamas de praga e ao líquido sulfuroso dela, mesmo depois de Dunn ser arremessado contra a parede.
 - Dunn deposita o próprio coração na urna para selar o choro do bebê, e a caixa cai no chão quando ele morre.
-- Rola até os pés de [[Klein Moretti]] e é apanhada por uma [[Figura de Mão Pálida|figura de mão pálida]] que o atravessa pelas costas.
+- Rola até os pés de [[Klein Moretti]] e é apanhada por uma [[Ince Zangwill|figura de mão pálida]] que o atravessa pelas costas.
+- É consumida por [[Ince Zangwill]] em um ritual de avanço para [[Seq 4 - Observador Noturno|Observador Noturno]], deixando seu poder severamente danificado.
 
 ## Nível de Periculosidade
 
@@ -33,4 +34,4 @@ Relíquia guardada no subsolo do [[Portão Chanis]], formada pelas cinzas e rest
 
 - [[Santa Selena]] — origem das cinzas.
 - [[Dunn Smith]] — retira e porta a urna durante o confronto.
-- [[Figura de Mão Pálida]] — leva a urna ao fim do confronto.
+- [[Ince Zangwill]] — toma a urna ao fim do confronto e consome as cinzas.

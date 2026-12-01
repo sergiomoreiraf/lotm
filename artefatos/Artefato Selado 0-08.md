@@ -17,6 +17,7 @@ Um artefato de nível extremamente perigoso (Grau 0) pertencente à [[Igreja da 
 ## Histórico e Aparições
 
 - Há três anos, foi roubado da Igreja pelo ex-arcebispo corrompido [[Ince Zangwill]], permanecendo desaparecido desde então.
+- É a pena clássica com que [[Ince Zangwill]] registra a história de [[Cidade Tingen|Tingen]] em um caderno comum de capa marrom, riscando e reescrevendo os trechos divergentes sem mergulhar a pena na tinta.
 
 ## Nível de Periculosidade
 

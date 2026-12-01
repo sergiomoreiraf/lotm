@@ -20,18 +20,11 @@ tags:
 
 ## As Coincidências e os Incidentes em Tingen
 
-- Qual a identidade e os objetivos do manipulador oculto por trás da série de "coincidências" em [[Cidade Tingen|Tingen]], exposto pela visita de [[Megose]]?
-- Quem é a figura de mão pálida e botas de couro novas que atravessou o peito de [[Klein Moretti]] e levou a urna das cinzas de [[Santa Selena]]?
 - Por que as adivinhações de Klein sobre esses eventos sofrem bloqueios e contramedidas ativas Acima da Névoa Cinza?
-- Onde se encontra o [[Caderno da Família Antigonus]] após desaparecer da casa de Welch e passar pelas mãos de [[Hanass Vincent]] e Ray Bieber?
 - Como localizar e acessar o tesouro da [[Família Antigonus]] no pico da [[Cadeia de Montanhas Hornacis]], cuja chave é a ilustração do olho vertical do [[Artefato Selado 3-0625]]?
 - Por que a [[Igreja da Deusa da Noite Eterna]] destruiu a [[Família Antigonus]] na transição da [[Quarta Época]] para a atual e como reteve apenas a fórmula de [[Seq 9 - Vidente|Vidente]], ocultando as sequências superiores?
 - O que ocorreu aos habitantes da [[Nação da Noite Eterna]] em Hornacis e qual a razão de seu sumiço simultâneo e de costumes funerários peculiares?
 - Qual o paradeiro do golpista [[Lanevus]] e das dez mil libras roubadas, e se ele atua como um [[Seq 8 - Trapaceiro|Vigarista]] Beyonder?
-- Qual era a natureza da criatura que [[Megose]] carregava como recipiente ritualístico de [[Lanevus]], cujo choro suprimia até os fios negros das cinzas de [[Santa Selena]]?
-- Como [[Hood Eugen]] auxiliou [[Lanevus]] a transformar [[Megose]] em recipiente ritualístico?
-- Qual o verdadeiro propósito de [[Lanevus]] ao articular um altar com a cruz do [[O Criador|Verdadeiro Criador]] e qual a sua ligação com a conspiração apocalíptica da [[Ordem Aurora]] em [[Cidade Tingen]]?
-- Qual o verdadeiro motivo que levou [[Madame Sharon]] a assassinar o parlamentar [[John Maynard|Maynard]] por decisão própria, sem instigação de terceiros?
 - Por que a presença da [[Estátua de Deusa com Cabelos de Olhos|estátua da Demônia Primordial]] perturba adivinhações próximas?
 - O membro dos [[Punidores Mandatários]] que perdeu o controle na área portuária foi corrompido pelo bebê de [[Megose]] enquanto a mantinha sob vigilância?
 - Quem é o herético da [[Ordem Aurora]] infiltrado na polícia de [[Cidade Tingen]]?
@@ -61,6 +54,7 @@ tags:
 ## Cosmologia, Seitas e Sistema Beyonder
 
 - Qual a verdadeira natureza dos Sete Deuses Ortodoxos e por que não atuam diretamente no mundo desde a [[Quinta Época]], manifestando-se apenas por oráculos?
+- Quais são as algemas que as sete divindades impuseram ao [[O Criador|Verdadeiro Criador]] e por que Ele busca rompê-las?
 - Por que o [[Eterno Sol Ardente]] demonstra extrema hostilidade ao [[Senhor das Tempestades]] e ao [[Deus do Conhecimento e da Sabedoria]], e o que significa a revelação "anjo branco puro"?
 - A lenda de que o [[Sábio Oculto]] era uma lei de numerologia espiritual que ganhou vida e se corrompeu em deus maligno é verdadeira?
 - Por que a cúpula da [[Igreja da Deusa da Noite Eterna]] mantém sigilo estrito e impõe juramentos sobre as razões do [[Método de Atuação]]?
@@ -75,7 +69,8 @@ tags:
 
 ## Conspirações Atuais e Personagens
 
-- Qual a verdadeira natureza e poderes do [[Artefato Selado 0-08]], e quais as razões da corrupção e fuga de [[Ince Zangwill]]?
+- Qual a extensão dos poderes do [[Artefato Selado 0-08]] e como o caderno em que [[Ince Zangwill]] registra e reescreve a história de Tingen se relaciona com os acontecimentos reais?
+- Para onde seguiu [[Ince Zangwill]] depois de encerrar a história de Tingen e consumir as [[Cinzas de Santa Selena]]?
 - Qual a entidade ou presença secreta com quem [[Leonard Mitchell]] conversa, e qual a natureza de sua singularidade pessoal que o faz se equiparar a Klein?
 - O que representam os delírios misteriosos ouvidos por [[Fors Wall]] durante as noites de lua cheia e que perigos acarretam à sua sanidade?
 - O que contém a carta com o mistério de Deus criado pelo Imperador [[Roselle Gustav]] prometida como paga a [[Qilangos]]?
@@ -88,4 +83,3 @@ tags:
 - Quem é o [[Senhor Z|Sr. Z]], destinatário das cartas de Sirius Arapis a quem foi prometido o massacre ritualístico dos habitantes de Tingen?
 - O líder da Reunião Secreta de Backlund, [[Sr. A]], é de fato um Oráculo da [[Ordem Aurora]]?
 - Qual a extensão das atividades e da rede de membros infiltrados dos [[Alquimistas da Psicologia]] em Backlund e Tingen?
-- O que Dunn Smith fazia ao lado do corpo de [[Kenley]] quando foi visto com sangue na boca, e se o episódio envolveu o consumo dos restos mortais do companheiro?
