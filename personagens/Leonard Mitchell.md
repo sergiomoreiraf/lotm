@@ -22,6 +22,7 @@ Um jovem Beyonder dos [[Falcões Noturnos]] na [[Cidade Tingen]], pertencente à
 - [[A Conversa com Megose e o Cabelo Arrancado]] — Mantém Megose ocupada na recepção e a vê arrancar um punhado do próprio cabelo.
 - [[O Roubo da Maldição da Blasfêmia]] — Rouba e usa a maldição de Megose para detê-la e é lançado contra a parede, ficando inconsciente.
 - [[O Despertar entre os Mortos]] — Desperta entre os corpos de Dunn e Klein, chora sobre eles e vê chegar os Punidores Mandatários e a Mente Coletiva da Maquinaria.
+- [[A Vingança e as Luvas Vermelhas]] — Descobre sobre Ince Zangwill e o Artefato 0-08, decide entrar nas Luvas Vermelhas, informa a família Moretti e participa do funeral de Klein.
 
 ## Eventos Arquivados
 

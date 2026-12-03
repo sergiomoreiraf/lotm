@@ -54,3 +54,7 @@ Escolhe com Melissa a criada [[Bela]], de salário semanal de cinco soli, por su
 Recebe de [[Klein Moretti]] a dica confidencial sobre os planos de reforma do governo do [[Reino Loen]] para seleção por concurso público e decide manter sigilo e focar seus estudos noturnos em literatura clássica, matemática, lógica e leis básicas.
 
 Reafirma diante dos irmãos que está à beira de uma virada na vida e que só pensará em casamento depois de um emprego satisfatório e de uma economia razoável, negando ter alguém em vista.
+
+### Luto e Despedida
+
+Recebe de [[Leonard Mitchell]] a notícia da morte de [[Klein Moretti]] e da indenização de cerca de 6.000 libras, trancando-se no banheiro para chorar em silêncio. Participa do funeral do irmão no [[Jardim do Cemitério Raphael|Cemitério Rafael]], ajudando a carregar o caixão.
