@@ -11,7 +11,7 @@ tags:
 ## Klein, Transmigração e o Palácio da Névoa Cinza
 
 - Qual a causa da morte física original de Klein e por que ele sobreviveu ao ritual com o ferimento cicatrizado na têmpora, ao contrário de Welch e Naya?
-- Por que [[Klein Moretti]] ressuscitou dentro do caixão no [[Jardim do Cemitério Raphael|Cemitério Rafael]] após ter o coração arrancado, curando-se lentamente de forma semelhante ao ferimento de bala na têmpora?
+- Por que [[Klein Moretti]] ressuscitou dentro do caixão no [[Jardim do Cemitério Raphael|Cemitério Rafael]] após ter o coração arrancado, curando-se lentamente de forma semelhante ao ferimento de bala na têmpora, e quais segredos por trás de sua transmigração explicam por que ele estima poder ressuscitar no máximo mais duas vezes?
 - Qual a conexão entre o [[Ritual de Aumento de Sorte]] na Terra e a transmigração de Zhou Mingrui?
 - Qual a origem da [[Névoa Cinza]], das estrelas carmesins e do palácio de bronze com o trono gigante e as mesas divinas?
 - Qual o significado do símbolo de Olho Sem Pupila e linhas contorcidas atrás da cadeira d'[[Klein Moretti|O Tolo]] e das constelações que se alteram sozinhas atrás dos membros do [[Clube de Tarô]]?
@@ -71,7 +71,6 @@ tags:
 ## Conspirações Atuais e Personagens
 
 - Qual a extensão dos poderes do [[Artefato Selado 0-08]] e como o caderno em que [[Ince Zangwill]] registra e reescreve a história de Tingen se relaciona com os acontecimentos reais?
-- Para onde seguiu [[Ince Zangwill]] depois de encerrar a história de Tingen e consumir as [[Cinzas de Santa Selena]]?
 - Qual a entidade ou presença secreta com quem [[Leonard Mitchell]] conversa, e qual a natureza de sua singularidade pessoal que o faz se equiparar a Klein?
 - O que representam os delírios misteriosos ouvidos por [[Fors Wall]] durante as noites de lua cheia e que perigos acarretam à sua sanidade?
 - O que contém a carta com o mistério de Deus criado pelo Imperador [[Roselle Gustav]] prometida como paga a [[Qilangos]]?

@@ -28,3 +28,5 @@ Auxilia [[Lanevus]] em segredo: separa metade da característica Beyonder de um 
 Mata [[Klein Moretti]] e leva embora as [[Cinzas de Santa Selena]]. Com a metade restante da característica do descendente da Morte e as cinzas consumidas em um ritual, avança da Sequência 5 [[Seq 5 - Porteiro|Porteiro]] do [[Caminho da Morte]] para a Sequência 4 [[Seq 4 - Observador Noturno|Observador Noturno]] do [[Caminho da Meia Noite]], obtendo características divinas e se tornando um [[Semideus|semideus]].
 
 Encerra o caderno com a frase "A história de Tingen termina aqui" e o fecha, deixando apenas uma capa marrom.
+
+Posteriormente, [[Klein Moretti]] confirma por adivinhação acima da [[Névoa Cinza]] que Ince Zangwill foi seu assassino e o mentor por trás de toda a sequência de eventos em Tingen, e localiza seu paradeiro atual em [[Backlund]].

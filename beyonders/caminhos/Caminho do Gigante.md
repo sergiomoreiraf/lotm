@@ -3,6 +3,7 @@ tags:
   - caminho
 aliases:
   - Caminho da Sequência do Guerreiro do Sangue Divino
+  - Caminho do Deus do Combate
 ---
 
 # Caminho do Gigante

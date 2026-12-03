@@ -6,7 +6,7 @@ tags:
 
 # Backlund
 
-Backlund é a capital do [[Reino Loen]], localizada no [[Continente Norte]]. É uma das maiores e mais importantes metrópoles da região.
+Backlund é a capital do [[Reino Loen]], localizada no [[Continente Norte]]. É uma das maiores e mais importantes metrópoles da região, conhecida como a Terra da Esperança e a Cidade das Cidades.
 
 ## Evolução narrativa
 
@@ -17,6 +17,8 @@ Recebe o [[Artefato Selado 2-049]] e o [[Caderno da Família Antigonus]], escolt
 É descrita por [[Dunn Smith]] como a diocese mais movimentada e populosa do mundo, com a maior concentração de Beyonders e oportunidades, para onde [[Daly]] foi transferida.
 
 É apelidada de Capital da Poeira pela poluição de seu ar. [[Isengard Stanton]] considera que um alvo com obsessão pelo vento não permaneceria muito tempo nas áreas poluídas da cidade, o que restringe suas opções de moradia ao Burgo Imperatriz, ao Burgo Oeste, ao Burgo Hillston, ao Burgo Cherwood e aos subúrbios do Burgo Norte.
+
+Na visão de adivinhação de [[Klein Moretti]] acima da [[Névoa Cinza]], a cidade se estende ao redor de um rio largo e ligeiramente turvo cortado por uma grande ponte com portos alinhados em ambas as margens. A nordeste predominam fileiras de casas no estilo arquitetônico atual do [[Reino Loen]] e construções góticas, com ruas movimentadas por carruagens e máquinas estranhas; a leste multiplicam-se chaminés e fumaça densa, enquanto a oeste o terreno se eleva com residências em tons de azul-acinzentado, bege e amarelo-claro culminando em castelos opulentos e torres de relógio góticas.
 
 ## Locais e Pontos de Interesse
 

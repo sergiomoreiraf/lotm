@@ -49,7 +49,7 @@ Zhou Mingrui transmigrou para o corpo de Klein Moretti, um cidadão do [[Reino L
 - [[A Lei das Características e o Adeus ao Capitão]] — Compreende o segredo de Dunn, entrega o Artefato 2-105 a Leonard e presencia a partida do capitão.
 - [[A Batalha contra Megose]] — Enfrenta a mutação de Megose com o Amuleto do Sol Ardente, é ferido pela lâmina de osso e se prepara para o golpe final quando um bebê chora.
 - [[O Sacrifício do Capitão e a Mão Pálida]] — Presencia o sacrifício de Dunn Smith, destrói Megose com o último amuleto e é atravessado por uma mão pálida que rouba a urna das cinzas de Santa Selena.
-- [[A Ressurreição no Cemitério]] — Desperta no caixão à noite no Cemitério Rafael, empurra a laje e observa seu peito ferido e coração ausente se curando lentamente.
+- [[A Ressurreição no Cemitério]] — Desperta no caixão no Cemitério Rafael, oculta sua ressurreição, recupera o apito de Azik, despede-se do túmulo de Dunn e adivinha acima da névoa cinza que Ince Zangwill foi seu assassino e está em Backlund.
 
 ## Eventos Arquivados
 
