@@ -58,3 +58,5 @@ Reafirma diante dos irmãos que está à beira de uma virada na vida e que só p
 ### Luto e Despedida
 
 Recebe de [[Leonard Mitchell]] a notícia da morte de [[Klein Moretti]] e da indenização de cerca de 6.000 libras, trancando-se no banheiro para chorar em silêncio. Participa do funeral do irmão no [[Jardim do Cemitério Raphael|Cemitério Rafael]], ajudando a carregar o caixão.
+
+Abatido e vestido de preto pelo luto, leva [[Melissa Moretti|Melissa]] a uma apresentação de circo na praça municipal de [[Cidade Tingen|Tingen]] para tentar animá-la, onde ambos recebem de um palhaço um Crisântemo de Sevilha dourado.

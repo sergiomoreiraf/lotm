@@ -23,6 +23,8 @@ O boticário [[Lawson Darkwade]] mantém uma conta anônima na instituição fin
 
 [[Klein Moretti]] planeja abrir uma conta anônima disfarçada na instituição para intermediar pagamentos de [[Audrey Hall|Justiça]] direcionados a um suposto adorador de [[Klein Moretti|O Tolo]] e, numa quarta-feira, executa o plano na filial de Tingen, escolhendo como senha uma frase em [[Hermes]] antigo que contém o nome honorífico do Tolo. Os dados da conta são entregues a Justiça na reunião do [[Clube de Tarô]], e ela os anota em casa ao recitar o nome do Tolo.
 
+Após sua ressurreição, [[Klein Moretti]] saca duzentas libras da conta anônima na filial de [[Cidade Tingen|Tingen]] utilizando a senha em [[Hermes]] antigo, deixando cem libras de reserva.
+
 ## Estrutura e Hierarquia
 
 - Pai de [[Selena Wood]] — Funcionário sênior da filial de Tingen.

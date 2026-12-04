@@ -23,3 +23,5 @@ Pesquisas adicionais de [[Klein Moretti]] confirmam a existência de um reino an
 Pesquisas adicionais de [[Klein Moretti]] na monografia de [[John Joseph]] revelam que os habitantes do pico principal reverenciavam a [[Deusa da Noite Eterna|Governante da Noite Eterna]] e mantinham mortos em casa por três dias acreditando em sua proteção noturna. A fotografia do palácio nas ruínas apresenta estilo idêntico ao palácio com o assento gigante dos sonhos de Klein.
 
 Cartas de [[Sirius Arapis]] indicam que a [[Família Antigonus]] escondeu um tesouro secreto nas ruínas de seu pico principal para viabilizar seu renascimento. [[Klein Moretti]] deduz que ter contato prévio com o caderno e consumir a poção de [[Seq 9 - Vidente|Vidente]] são condições necessárias para ouvir os murmúrios "Hornacis".
+
+Em nova adivinhação acima da [[Névoa Cinza]] sobre oportunidades de poder, [[Klein Moretti]] vê no pico principal um palácio antigo e majestoso com um trono gigante de pedra adornado com ouro e pedras preciosas, além da estranha pupila vertical formada por símbolos misteriosos associada ao [[Artefato Selado 3-0625|Boneco de Pano do Infortúnio]].

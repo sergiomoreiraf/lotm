@@ -38,3 +38,5 @@ Anuncia na carta uma "bomba" plantada em [[Cidade Tingen|Tingen]], que ficaria m
 Revela-se que foi recrutado por [[Sirius Arapis]] na [[Biblioteca de Deweyville]]: informado do ritual maligno de orar ao Verdadeiro Criador para entregar Sua prole ao mundo, interessou-se pela aprovação de uma divindade e planejou concluí-lo ao mesmo tempo em que estabelecia sua siderúrgica, sem expor as suspeitas que nutria sobre Sirius.
 
 Após o sucesso do ritual, recuperou a racionalidade, percebeu que seria uma das oferendas de sacrifício e deixou [[Cidade Tingen|Tingen]] antes do tempo, plantando de propósito pistas para os [[Falcões Noturnos]], os [[Punidores Mandatários]] e a [[Mente Coletiva da Maquinaria]].
+
+Adivinhação de [[Klein Moretti]] acima da [[Névoa Cinza]] revela que se encontra em [[Backlund]], mas retorna apenas uma região vaga, sugerindo que sua Sequência aumentou ou que recebeu grande benefício por auxiliar a descida do filho do [[O Criador|Verdadeiro Criador]].

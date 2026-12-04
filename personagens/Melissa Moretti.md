@@ -64,3 +64,5 @@ Cede à contratação após ter sua oposição vencida e redige uma lista rigoro
 ### Luto e Despedida
 
 Recebe de [[Leonard Mitchell]] a notícia da morte de [[Klein Moretti]] e permanece silenciosa e entorpecida. Durante o funeral no [[Jardim do Cemitério Raphael|Cemitério Rafael]], joga o [[Apito de Cobre de Azik]] na cova do irmão e chora silenciosamente após a saída dos presentes.
+
+Em luto, vestida de preto e abatida, vai com [[Benson Moretti|Benson]] a uma apresentação de circo na praça municipal de [[Cidade Tingen|Tingen]], onde um palhaço lhe entrega um Crisântemo de Sevilha dourado com um sorriso exagerado.

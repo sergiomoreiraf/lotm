@@ -20,6 +20,8 @@ Recebe o [[Artefato Selado 2-049]] e o [[Caderno da Família Antigonus]], escolt
 
 Na visão de adivinhação de [[Klein Moretti]] acima da [[Névoa Cinza]], a cidade se estende ao redor de um rio largo e ligeiramente turvo cortado por uma grande ponte com portos alinhados em ambas as margens. A nordeste predominam fileiras de casas no estilo arquitetônico atual do [[Reino Loen]] e construções góticas, com ruas movimentadas por carruagens e máquinas estranhas; a leste multiplicam-se chaminés e fumaça densa, enquanto a oeste o terreno se eleva com residências em tons de azul-acinzentado, bege e amarelo-claro culminando em castelos opulentos e torres de relógio góticas.
 
+É também o paradeiro de [[Lanevus]] e o primeiro destino escolhido por [[Klein Moretti]] após adivinhações apontarem oportunidades de poder na capital.
+
 ## Locais e Pontos de Interesse
 
 - **Burgo Imperatriz:** Um distrito luxuoso que abriga residências de famílias nobres e de alta classe, como a [[Vila da Família Hall]] e a [[Mansão do Duque Negan]], além de jardins municipais públicos patrocinados pela nobreza.

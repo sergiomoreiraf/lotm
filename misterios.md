@@ -22,10 +22,10 @@ tags:
 ## As Coincidências e os Incidentes em Tingen
 
 - Por que as adivinhações de Klein sobre esses eventos sofrem bloqueios e contramedidas ativas Acima da Névoa Cinza?
-- Como localizar e acessar o tesouro da [[Família Antigonus]] no pico da [[Cadeia de Montanhas Hornacis]], cuja chave é a ilustração do olho vertical do [[Artefato Selado 3-0625]]?
+- Como localizar e acessar o palácio antigo com trono de pedra do tesouro da [[Família Antigonus]] no pico principal da [[Cadeia de Montanhas Hornacis|Cordilheira Hornacis]], cuja chave é a ilustração do olho vertical do [[Artefato Selado 3-0625]]?
 - Por que a [[Igreja da Deusa da Noite Eterna]] destruiu a [[Família Antigonus]] na transição da [[Quarta Época]] para a atual e como reteve apenas a fórmula de [[Seq 9 - Vidente|Vidente]], ocultando as sequências superiores?
 - O que ocorreu aos habitantes da [[Nação da Noite Eterna]] em Hornacis e qual a razão de seu sumiço simultâneo e de costumes funerários peculiares?
-- Qual o paradeiro do golpista [[Lanevus]] e das dez mil libras roubadas, e se ele atua como um [[Seq 8 - Trapaceiro|Vigarista]] Beyonder?
+- Qual o destino das dez mil libras roubadas por [[Lanevus]] e que benefício místico ou avanço de Sequência ele obteve ao ajudar o filho do [[O Criador|Verdadeiro Criador]] para que sua localização em [[Backlund]] apareça obscurecida em adivinhações?
 - Por que a presença da [[Estátua de Deusa com Cabelos de Olhos|estátua da Demônia Primordial]] perturba adivinhações próximas?
 - O membro dos [[Punidores Mandatários]] que perdeu o controle na área portuária foi corrompido pelo bebê de [[Megose]] enquanto a mantinha sob vigilância?
 - Quem é o herético da [[Ordem Aurora]] infiltrado na polícia de [[Cidade Tingen]]?
