@@ -11,6 +11,6 @@ Caminho Beyonder controlado pela [[Escola de Pensamento Rosa]], organização co
 
 - [[Prisioneiro]] — Classe de Sequência do caminho.
 
-## Relações e Simbolismo
+## Observações
 
 - **Candidato a Sinônimo de Guerra:** [[Klein Moretti]] considera este caminho uma das possibilidades pelo próprio título da Sequência.

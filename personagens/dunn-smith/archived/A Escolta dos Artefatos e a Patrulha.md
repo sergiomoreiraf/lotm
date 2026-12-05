@@ -17,4 +17,3 @@ Comparece com [[Leonard Mitchell]] e [[Kenley]] à [[Biblioteca de Deweyville]] 
 
 Lidera a reunião de rotina de quinta-feira dos [[Falcões Noturnos]], ouve o relatório de [[Kenley]] sobre o esconderijo de [[Sirius Arapis]], esclarece que a fórmula de [[Seq 8 - Palhaço|Palhaço]] necessita de validação da Catedral Sagrada e adverte [[Klein Moretti]] a conter o desejo de avanço rápido para evitar a perda de controle.
 
-

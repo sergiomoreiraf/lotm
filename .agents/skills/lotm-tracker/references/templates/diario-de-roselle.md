@@ -5,4 +5,4 @@ tags:
 
 # Diário de Roselle
 
-- <!-- Resumo da revelação da página do diário. -->
+- **DD de mês (ano):** <!-- Resumo de uma linha da revelação da página, com links para as entidades citadas. -->

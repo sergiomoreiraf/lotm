@@ -10,4 +10,4 @@ Período correspondente ao final da [[Quarta Época]], marcado pela catástrofe 
 ## Marcos Históricos da Era
 
 - Catástrofe no [[Continente Norte]] provocada pela [[Morte]], classificada como deus maligno.
-- Queda da [[Morte]] pelos esforços combinados dos Sete Deuses.
+- Queda da [[Morte]] pelos esforços combinados dos [[Sete Deuses]].

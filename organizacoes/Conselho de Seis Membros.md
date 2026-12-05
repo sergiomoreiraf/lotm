@@ -14,7 +14,7 @@ O órgão que governa a [[Cidade de Prata]] desde a superação das dificuldades
 - **Dois Guardiões** — Ocupantes atuais das demais vagas, escolhidos entre os de maior potencial.
 - [[Anciã Lovia]] — [[Seq 5 - Pastor|Pastora]] admitida por exceção, apesar de pertencer a outro caminho.
 
-## Dinâmicas e Operações
+## Funcionamento e Regras
 
 - **Tropas de Elite:** Com o crescimento populacional e o aumento do número de Beyonders, o conselho passou a formar tropas de elite para explorar a escuridão.
 - **Expansão Territorial:** As tropas já exploraram todo o território original e as cidades próximas da [[Cidade de Prata]], avançando rumo às profundezas mais escuras e aterrorizantes.

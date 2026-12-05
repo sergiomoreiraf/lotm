@@ -7,11 +7,10 @@ aliases:
 
 # Quarta Época
 
-O período histórico que antecede a atual era, conhecido também como a Era dos Deuses.
+O período histórico que antecede a atual era, conhecido também como a Era dos Deuses. Foi palco do [[Império Solomon]], do período do [[Dinastia Tudor|Império Tudor]] — de que restou o [[Vingador Azul|Navio Fantasma da Era Tudor]] — e da ascensão e queda da [[Família Antigonus]].
 
 ## Marcos Históricos da Era
 
-- [[Família Antigonus]] — Família de alta relevância que ocupou posições de destaque e prestígio no [[Império Solomon]].
-- [[Dinastia Tudor]] — Dinastia que realizou transações secretas com a [[Família Antigonus]] durante este período.
-- [[Caderno da Família Antigonus]] — Registro ou manuscrito antigo elaborado durante este período.
-- [[Era Pálida]] — Catástrofe causada pela [[Morte]] no [[Continente Norte]] ao final da época, seguida da queda da divindade pelos esforços combinados dos Sete Deuses.
+- [[Guerra dos Quatro Imperadores]] — conflito que resultou na morte do Imperador de Sangue do [[Dinastia Tudor|Império Tudor]] e no declínio da [[Família Antigonus]].
+- [[Lei de Sepultamento Obrigatório]] — instituída no final da época pelas sete igrejas ortodoxas e pelas famílias imperiais.
+- [[Era Pálida]] — catástrofe causada pela [[Morte]] no [[Continente Norte]] ao final da época, seguida da queda da divindade pelos esforços combinados dos [[Sete Deuses]].

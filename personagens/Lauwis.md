@@ -7,7 +7,7 @@ aliases:
 
 # Lauwis
 
-Um homem morador em condições de extrema pobreza na [[Cidade Tingen|Rua Inferior da Rua Cruz de Ferro]], viúvo de [[Sra. Lauwis]].
+Um homem morador em condições de extrema pobreza na Rua Inferior da Rua Cruz de Ferro, viúvo de [[Sra. Lauwis]].
 
 ## Evolução narrativa
 

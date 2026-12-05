@@ -21,7 +21,7 @@ Teve a localização de sua Residência Sagrada do [[O Criador|Verdadeiro Criado
 
 [[Derrick Berg]] revela que o caminho cuja Sequência 9 é o [[Seq 9 - Suplicante de Segredos|Suplicante de Segredos]] segue com [[Seq 8 - Ouvinte|Sussurro]], [[Seq 7 - Asceta das Sombras]], [[Seq 6 - Bispo Vermelho]] e [[Seq 5 - Pastor]], nomes preservados na [[Cidade de Prata]]; [[Klein Moretti]] reconhece na Sequência 8 a classe [[Seq 8 - Ouvinte|Ouvinte]] que conhece e nota no [[Seq 5 - Pastor|Pastor]] uma reminiscência do estilo da organização.
 
-[[Alger Wilson|O Enforcado]] revela no [[Clube de Tarô]] que a organização mantém cinco Cavaleiros e vinte e dois Oráculos, e que é grande a possibilidade de o [[Sr. A]] pertencer a seus quadros; sua hostilidade com a [[Igreja do Senhor das Tempestades]], a [[Igreja do Eterno Sol Ardente]] e a [[Igreja do Deus do Conhecimento e da Sabedoria]] faz com que membros dessas igrejas conheçam a Ordem melhor que qualquer outra instituição.
+[[Alger Wilson|O Enforcado]] revela no [[Clube de Tarô]] que é grande a possibilidade de o [[Sr. A]] pertencer a seus quadros; sua hostilidade com a [[Igreja do Senhor das Tempestades]], a [[Igreja do Eterno Sol Ardente]] e a [[Igreja do Deus do Conhecimento e da Sabedoria]] faz com que membros dessas igrejas conheçam a Ordem melhor que qualquer outra instituição.
 
 [[Derrick Berg|O Sol]] descreve ao [[Clube de Tarô]] os poderes do [[Seq 5 - Pastor|Pastor]] — a Sequência 5 do caminho controlado pela Ordem —, revelando que a classe engole almas em seu corpo e as controla para empregar as habilidades delas, o que explica a extensão dos poderes exibidos por [[Qilangos]] por meio do item [[Fome Rastejante]].
 

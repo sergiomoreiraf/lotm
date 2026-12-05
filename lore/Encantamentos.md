@@ -9,7 +9,7 @@ aliases:
 
 Amuletos de baixo grau produzidos com o auxílio de magia ritualística, distintos dos [[Amuletos Místicos|amuletos protetores]] de uso cotidiano por possuírem habilidades únicas que podem ser usadas em batalha.
 
-## Regras e Limitações
+## Funcionamento
 
 - **Espiritualidade Decadente:** A espiritualidade contida em um encantamento diminui com o tempo, exigindo renovação a cada duas semanas para manter o efeito.
 - **Ativação Condicionada:** Não podem ser usados à vontade; cada um exige um encantamento específico para ser ativado.

@@ -1,7 +1,7 @@
 ---
 tags:
-  - organizacao/familia
-  - regiao/imperio-solomon
+  - organizacao/secreta
+  - regiao/continente-norte
 ---
 
 # Família Zaratul

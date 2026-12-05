@@ -2,7 +2,6 @@
 tags:
   - historia/era
 aliases:
-  - Segunda Época
   - Época das Trevas
   - Era das Trevas
 ---

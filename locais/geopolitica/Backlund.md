@@ -33,4 +33,4 @@ Na visão de adivinhação de [[Klein Moretti]] acima da [[Névoa Cinza]], a cid
 - **Burgo Oeste:** Distrito da capital às margens do [[Rio Tussock]], também referido como Oeste de Backlund e distinto do homônimo de [[Cidade Tingen]].
 - **Ponte de Backlund:** Área da capital com a maior concentração de vagabundos, apontada por [[Isengard Stanton]] como centro do provável raio de atividade de [[Qilangos]].
 - **Oeste de Backlund:** Distrito onde fica a [[Loja de Departamentos Philip]], loja de departamentos restrita a nobres e ricos qualificados como membros.
-- [[Residência do Visconde Glaint]]: Mansão do visconde no Burgo Imperatriz, palco de um sarau literário e ponto de partida de [[Audrey Hall]] para a reunião secreta de Beyonders.
+- [[Residência do Visconde Glaint]]

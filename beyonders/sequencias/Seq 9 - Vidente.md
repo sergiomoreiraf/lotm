@@ -7,19 +7,12 @@ aliases:
 
 # Seq 9 - Vidente
 
-A sequência inicial do [[Caminho do Vidente]]. A Igreja possui apenas esta fórmula inicial deste caminho Beyonder, sem as sequências subsequentes confirmadas na divisão local.
+A sequência inicial do [[Caminho do Vidente]]. A [[Igreja da Deusa da Noite Eterna]] possui apenas esta fórmula inicial do caminho, sem as sequências subsequentes confirmadas na divisão local.
 
 ## Ingredientes da Poção
 
-- **Principais:**
-  - 10 mililitros de [[Sangue de Lula Lavos]]
-  - 50 gramas de [[Cristal Aqua Estelar]]
-- **Complementares:**
-  - 100 mililitros de água pura (destilada)
-  - 13 gotas de baunilha noturna líquida
-  - 7 folhas de hortelã dourada
-  - 3 gotas de cicuta venenosa
-  - 9 gramas de pó de grama de sangue de dragão
+- **Principais:** 10 mililitros de [[Sangue de Lula Lavos]], 50 gramas de [[Cristal Aqua Estelar]]
+- **Suplementares:** 100 mililitros de água pura (destilada), 13 gotas de baunilha noturna líquida, 7 folhas de hortelã dourada, 3 gotas de cicuta venenosa, 9 gramas de pó de grama de sangue de dragão
 
 ## Poderes Conhecidos
 

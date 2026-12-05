@@ -5,7 +5,7 @@ tags:
 
 # Caminho do Espectador
 
-Um dos vinte e dois caminhos Beyonder do divino, focado em habilidades da mente, observação e análise comportamental. Originou-se da raça dos Dragões, razão pela qual o símbolo astral do Dragão Gigante manifesta-se no espaldar da cadeira de [[Audrey Hall|Justiça]] no [[Clube de Tarô]].
+Um dos caminhos Beyonder do divino, focado em habilidades da mente, observação e análise comportamental. Originou-se da raça dos Dragões, razão pela qual o símbolo astral do Dragão Gigante manifesta-se no espaldar da cadeira de [[Audrey Hall|Justiça]] no [[Clube de Tarô]].
 
 ## Sequências Descobertas
 

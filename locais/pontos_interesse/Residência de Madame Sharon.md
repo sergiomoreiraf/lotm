@@ -26,7 +26,7 @@ A residência de [[Madame Sharon]] fica no nº 15 da Rua Osna, no Burgo Leste da
 ## Proprietários e Frequentadores
 
 - [[Madame Sharon]] (moradora).
-- Criada de Madame Sharon (funcionária).
+- Criada de [[Madame Sharon]] (funcionária).
 - [[Klein Moretti]] (invasor).
 - [[Kenley]] (invasor).
 - [[Dunn Smith]] (atacante externo).

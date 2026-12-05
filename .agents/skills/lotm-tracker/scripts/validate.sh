@@ -4,6 +4,7 @@
 # Uso:
 #   scripts/validate.sh            # apenas reporta
 #   scripts/validate.sh --fix-tmp  # reporta e remove buffers temporários órfãos
+#   scripts/validate.sh --brief    # só falhas e resultado (menos contexto)
 #
 # Código de saída: 0 = limpo, 1 = problemas encontrados, 2 = erro de uso.
 set -uo pipefail
@@ -12,9 +13,11 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 VAULT="${LOTM_VAULT:-$(cd "$SCRIPT_DIR/../../../.." && pwd)}"
 
 FIX_TMP=0
+BRIEF=0
 for arg in "$@"; do
   case "$arg" in
     --fix-tmp) FIX_TMP=1 ;;
+    --brief) BRIEF=1 ;;
     -h|--help)
       echo "uso: validate.sh [--fix-tmp]"
       exit 0
@@ -31,7 +34,7 @@ if [ ! -d "$VAULT" ]; then
   exit 2
 fi
 
-python3 - "$VAULT" "$FIX_TMP" <<'PY'
+python3 - "$VAULT" "$FIX_TMP" "$BRIEF" <<'PY'
 import os
 import re
 import sys
@@ -39,6 +42,7 @@ import unicodedata
 
 VAULT = sys.argv[1]
 FIX_TMP = sys.argv[2] == "1"
+BRIEF = sys.argv[3] == "1"
 
 SKIP_DIRS = {".git", ".obsidian", ".agents"}
 # Notas de controle cujo H1 difere legitimamente do nome do arquivo.
@@ -53,6 +57,9 @@ H1_EXEMPT = {
 }
 # Onde marcadores de capítulo são legítimos (fora de resumos/, são proibidos).
 CHAPTER_MARKER_ALLOWED = {"progresso.md"}
+# Arquivos de documentação na raiz dispensados do campo `tags` (arquivos ocultos
+# já ficam fora do índice).
+TAG_EXEMPT = {"README.md"}
 
 
 def norm(text):
@@ -67,9 +74,13 @@ def read(path):
 
 
 def strip_code(text):
-    """Remove blocos e trechos de código, onde [[links]] são exemplos."""
-    text = re.sub(r"```.*?```", "", text, flags=re.S)
-    text = re.sub(r"`[^`\n]*`", "", text)
+    """Remove blocos e trechos de código, onde [[links]] são exemplos.
+
+    Substitui por um marcador (e não por vazio) para não criar sequências de
+    linhas em branco artificiais que disparariam o check de \n\n\n.
+    """
+    text = re.sub(r"```.*?```", " [codigo] ", text, flags=re.S)
+    text = re.sub(r"`[^`\n]*`", " [codigo] ", text)
     return text
 
 
@@ -104,27 +115,69 @@ def parse_aliases(front):
     return aliases
 
 
+def parse_tags(front):
+    tags = set()
+    match = re.search(r"^tags:[ \t]*(.*)$", front, re.M)
+    if not match:
+        return tags
+    inline = match.group(1).strip()
+    if inline.startswith("[") and inline.endswith("]"):
+        for item in inline.strip("[]").split(","):
+            item = item.strip().strip("\"'")
+            if item:
+                tags.add(item)
+        return tags
+    for line in front[match.end():].split("\n"):
+        item = re.match(r"^\s+-\s+(.+)$", line)
+        if item:
+            tags.add(item.group(1).strip().strip("\"'").split(" #")[0].strip())
+        elif line.strip() and not line.startswith((" ", "\t")):
+            break
+    return tags
+
+
 # ---------------------------------------------------------------- inventário
 files = []
 for dirpath, dirnames, filenames in os.walk(VAULT):
     dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
     for name in filenames:
-        if name.endswith(".md"):
-            files.append(os.path.join(dirpath, name))
+        if not name.endswith(".md") or name.startswith("."):
+            # arquivos ocultos (.prompt_llm.md etc.) são controle, não notas
+            continue
+        files.append(os.path.join(dirpath, name))
 files.sort()
 
 by_name = {}
+used_tags = {}
 for path in files:
     text = read(path)
     front = parse_frontmatter(text)
     base = os.path.splitext(os.path.basename(path))[0]
     by_name.setdefault(norm(base), []).append((path, parse_aliases(front)))
+    for tag in parse_tags(front):
+        used_tags.setdefault(tag, []).append(os.path.relpath(path, VAULT))
 
-alias_owner = {}
+by_base = {}
+for path in files:
+    base = os.path.splitext(os.path.basename(path))[0]
+    by_base.setdefault(norm(base), []).append(os.path.relpath(path, VAULT))
+dup_names = sorted((v for v in by_base.values() if len(v) > 1), key=lambda v: v[0])
+
+alias_owners = {}
 for name, entries in by_name.items():
     for path, aliases in entries:
         for alias in aliases:
-            alias_owner.setdefault(alias, (path, name))
+            alias_owners.setdefault(alias, []).append(os.path.relpath(path, VAULT))
+alias_owner = {alias: (paths[0], alias) for alias, paths in alias_owners.items()}
+dup_aliases = sorted((alias, paths) for alias, paths in alias_owners.items() if len(paths) > 1)
+
+tags_doc_path = os.path.join(VAULT, ".agents", "skills", "lotm-tracker", "references", "tags.md")
+doc_tags = set(re.findall(r"`#([^`]+)`", read(tags_doc_path))) if os.path.exists(tags_doc_path) else set()
+unknown_tags = []
+for tag, paths in used_tags.items():
+    if tag in doc_tags or re.match(r"personagem/(?!moc)", tag):
+        continue
+    unknown_tags.append((tag, paths[0]))
 
 
 def rel(path):
@@ -142,12 +195,39 @@ alias_links = []
 markers = []
 headings = []
 comments = []
+double_blanks = []
+missing_tags = []
 
 for path in files:
     raw = read(path)
     text = strip_code(raw)
     body_start = raw.find("\n---", 3)
     body = raw[body_start + 4:] if body_start != -1 else raw
+    front = parse_frontmatter(raw)
+
+    if rel(path) not in TAG_EXEMPT:
+        if not raw.startswith("---"):
+            missing_tags.append((rel(path), "sem frontmatter"))
+        else:
+            match = re.search(r"^tags:[ \t]*(.*)$", front, re.M)
+            if not match:
+                missing_tags.append((rel(path), "sem campo tags"))
+            else:
+                inline = match.group(1).strip()
+                if inline.startswith("["):
+                    has_item = bool(inline.strip("[]").strip())
+                elif inline:
+                    has_item = True
+                else:
+                    block = []
+                    for line in front[match.end():].split("\n"):
+                        if re.match(r"^\s+-\s+", line):
+                            block.append(line)
+                        elif line.strip() and not line.startswith((" ", "\t")):
+                            break
+                    has_item = any(re.match(r"^\s+-\s+\S", line) for line in block)
+                if not has_item:
+                    missing_tags.append((rel(path), "campo tags vazio"))
 
     for target in re.findall(r"\[\[([^\]\|#]+)(?:\|[^\]]*)?\]\]", text):
         target = target.strip()
@@ -184,6 +264,9 @@ for path in files:
         if "<!--" in line:
             comments.append((rel(path), line_no, line.strip()[:90]))
 
+    if "\n\n\n" in text:
+        double_blanks.append(rel(path))
+
 
 # cobertura de resumos
 missing_resumos = []
@@ -214,27 +297,97 @@ if FIX_TMP:
     for path in stale_tmp:
         os.remove(path)
 
+
+# pastas de personagem (a pasta é o slug do título da MOC, nunca o handle da tag)
+def slugify(text):
+    text = unicodedata.normalize("NFKD", text)
+    text = "".join(c for c in text if not unicodedata.combining(c)).casefold()
+    return re.sub(r"[^a-z0-9]+", "-", text).strip("-")
+
+
+char_root = os.path.join(VAULT, "personagens")
+orphan_char_dirs = []
+subnotes_without_tag = []
+if os.path.isdir(char_root):
+    moc_slugs = {
+        slugify(os.path.splitext(name)[0])
+        for name in os.listdir(char_root)
+        if name.endswith(".md")
+    }
+    for entry in sorted(os.listdir(char_root)):
+        full = os.path.join(char_root, entry)
+        if not os.path.isdir(full):
+            continue
+        if slugify(entry) not in moc_slugs:
+            orphan_char_dirs.append(rel(full))
+        for name in sorted(os.listdir(full)):
+            path = os.path.join(full, name)
+            if not name.endswith(".md") or not os.path.isfile(path):
+                continue
+            if not re.search(
+                r"^\s+-\s+personagem/", parse_frontmatter(read(path)), re.M
+            ):
+                subnotes_without_tag.append(rel(path))
+
 # ---------------------------------------------------------------- relatório
 problems = 0
+
+
+def warn(title, rows, render):
+    """Aviso informativo: aparece no relatório mas não reprova o vault."""
+    if not rows:
+        if not BRIEF:
+            print(f"  ok   {title}")
+        return
+    print(f"  AVISO {title}: {len(rows)} (não bloqueia)")
+    for row in rows[:5]:
+        print(f"         {render(row)}")
+    if len(rows) > 5:
+        print(f"         ... e mais {len(rows) - 5}")
+
+
+def evo_paragraphs(text):
+    match = re.search(r"^## Evolução narrativa\s*$(.*?)(?=^## |\Z)", text, re.S | re.M)
+    if not match:
+        return 0
+    corpo = [p.strip() for p in re.split(r"\n\s*\n", match.group(1)) if p.strip()]
+    return len([p for p in corpo if not p.startswith("###")])
 
 
 def section(title, rows, render, fixable=False):
     global problems
     if not rows:
-        print(f"  ok   {title}")
+        if not BRIEF:
+            print(f"  ok   {title}")
         return
     problems += len(rows)
     suffix = " (removidos com --fix-tmp)" if fixable else ""
     print(f"  ERRO {title}: {len(rows)}{suffix}")
-    for row in rows[:25]:
+    limite = 3 if BRIEF else 25
+    for row in rows[:limite]:
         print(f"         {render(row)}")
-    if len(rows) > 25:
-        print(f"         ... e mais {len(rows) - 25}")
+    if len(rows) > limite:
+        print(f"         ... e mais {len(rows) - limite}")
 
 
 print(f"validate.sh — vault: {VAULT}")
 print(f"notas indexadas: {len(files)}\n")
 
+section(
+    "Nomes de nota duplicados (links ambíguos)",
+    dup_names,
+    lambda r: " | ".join(r),
+)
+section(
+    "Aliases repetidos em mais de uma nota",
+    dup_aliases,
+    lambda r: f"{r[0]}  ->  " + " | ".join(r[1]),
+)
+section(
+    "Tags fora da taxonomia documentada",
+    unknown_tags,
+    lambda r: f"#{r[0]}  em  {r[1]}",
+)
 section("Links fantasmas ([[Nota]] sem arquivo)", ghosts, lambda r: f"{r[1]}  em  {r[0]}")
 section(
     "Links via alias direto (use [[Real|Alias]])",
@@ -255,6 +408,54 @@ section(
     "Comentários HTML residuais (<!-- -->)",
     comments,
     lambda r: f"{r[0]}:{r[1]}  {r[2]}",
+)
+section(
+    "Linhas em branco consecutivas (\\n\\n\\n)",
+    double_blanks,
+    lambda r: r,
+)
+section(
+    "Notas sem `tags` no frontmatter",
+    missing_tags,
+    lambda r: f"{r[1]}  em  {r[0]}",
+)
+section(
+    "Pastas de personagem sem MOC correspondente (use o slug do título)",
+    orphan_char_dirs,
+    lambda r: r,
+)
+timeline_path = os.path.join(VAULT, "historia", "linha_do_tempo.md")
+timeline = read(timeline_path) if os.path.exists(timeline_path) else ""
+hist_fora = []
+for path in files:
+    r = rel(path)
+    partes = r.split(os.sep)
+    if len(partes) == 3 and partes[0] == "historia" and partes[1] in ("eras", "eventos"):
+        nome = os.path.splitext(partes[2])[0]
+        if f"[[{nome}]]" not in timeline and f"[[{nome}|" not in timeline:
+            hist_fora.append(r)
+section(
+    "Eras/eventos fora da linha do tempo",
+    hist_fora,
+    lambda r: r,
+)
+section(
+    "Subnotas de MOC sem tag #personagem/...",
+    subnotes_without_tag,
+    lambda r: r,
+)
+subnotes_over = []
+for path in files:
+    r = rel(path)
+    partes = r.split(os.sep)
+    if len(partes) == 3 and partes[0] == "personagens" and "archived" not in partes:
+        n = evo_paragraphs(read(path))
+        if n >= 5:
+            subnotes_over.append((n, r))
+warn(
+    "Subnotas ativas com 5+ parágrafos (dividir antes de arquivar)",
+    sorted(subnotes_over, reverse=True),
+    lambda r: f"{r[0]:2} parágrafos  {r[1]}",
 )
 section(
     "Resumos ausentes até o capítulo processado",

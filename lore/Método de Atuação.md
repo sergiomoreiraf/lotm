@@ -12,7 +12,7 @@ aliases:
 
 O cerne da assimilação de poções Beyonder no sistema místico do mundo. Revelado por [[Roselle Gustav]] em seu diário, o método estabelece que o principal sobre as poções não é entendê-las, mas sim digeri-las.
 
-## Regras e Princípios
+## Funcionamento
 
 - **Digerir vs. Entender:** O Beyonder deve digerir a poção em sua alma em vez de simplesmente tentar compreender as suas propriedades intelectualmente.
 - **Atuação:** A digestão é alcançada através da atuação. O Beyonder deve se comportar e desempenhar um papel social e prático que corresponda à poção.

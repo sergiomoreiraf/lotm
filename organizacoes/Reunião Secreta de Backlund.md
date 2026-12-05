@@ -12,7 +12,7 @@ Um encontro clandestino de Beyonders independentes realizado em [[Backlund]], re
 
 [[Audrey Hall]] comparece ao encontro acompanhada pelo [[Visconde Glaint]], por [[Fors Wall]] e por [[Xio Derecha]], após deixar uma festa na residência do visconde disfarçada com um manto preto de capuz. No local, ela observa convidados sentados de forma dispersa, alguns escondendo o rosto e outros exibindo-o abertamente, além de [[Sr. A]] em posição de comando.
 
-Durante a sessão de trocas, são negociadas fórmulas e ingredientes místicos por meio de anúncios anônimos em quadros-negros; Audrey compra três páginas do diário de [[Roselle Gustav]] por vinte libras e busca as fórmulas de [[Seq 9 - Espectador|Espectador]] e [[Seq 8 - Telepata|Telepata]], enquanto Glaint pede a de [[Boticário|Sequência 9: Boticário]] e [[Xio Derecha]] almeja a de [[Seq 8 - Xerife|Xerife]].
+Durante a sessão de trocas, são negociadas fórmulas e ingredientes místicos por meio de anúncios anônimos em quadros-negros; Audrey compra três páginas do diário de [[Roselle Gustav]] por vinte libras e busca as fórmulas de [[Seq 9 - Espectador|Espectador]] e [[Seq 8 - Telepata|Telepata]], enquanto Glaint pede a de [[Seq 9 - Boticário|Sequência 9: Boticário]] e [[Xio Derecha]] almeja a de [[Seq 8 - Xerife|Xerife]].
 
 ## Funcionamento e Regras
 

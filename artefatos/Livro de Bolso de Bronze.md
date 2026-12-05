@@ -18,7 +18,7 @@ Item de bronze em formato de livro de bolso aberto, com um olho vertical no meio
 
 ## Nível de Periculosidade
 
-- Desconhecido; nenhum efeito místico foi observado em uso.
+- Desconhecido; nenhuma propriedade mística foi revelada até o momento, e o item permanece sob observação.
 
 ## Portadores Conhecidos
 

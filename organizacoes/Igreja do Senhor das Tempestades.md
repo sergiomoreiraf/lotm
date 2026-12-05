@@ -10,8 +10,6 @@ Uma das grandes igrejas ortodoxas do [[Reino Loen]], dedicada à adoração do [
 
 ## Evolução narrativa
 
-Mencionada como uma das igrejas oficiais onde ingressantes podem se tornar Beyonders.
-
 Mantém relações ruins com a [[Igreja do Eterno Sol Ardente]] e a [[Igreja do Deus do Conhecimento e da Sabedoria]], considerando-se mutuamente inimigas, e está em desacordo com a [[Ordem Aurora]].
 
 Exerce influência direta na política do [[Reino Loen]] por meio de figuras como o [[Duque Negan]], fiel seguidor do [[Senhor das Tempestades]], cuja proteção é confiada a Beyonders da Igreja; após a tentativa de assassinato do duque, o cardeal [[Ace Snake]] acorre ao local à frente de [[Punidores Mandatários]], sem tempo de cercar o responsável.

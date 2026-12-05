@@ -27,20 +27,29 @@ existentes.
 | `#historia/linha-tempo` | Marcação para a nota mestra de cronologia | **Sim** — apenas `historia/linha_do_tempo.md` |
 | `#historia/marco` | Invenções, tratados, leis e descobertas importantes | |
 | `#ingrediente` | Ingredientes Beyonder e materiais místicos | |
+| `#local/arquipelago` | Conjuntos de ilhas e colônias marítimas (ex: Rorsted) | |
 | `#local/bairro` | Subdivisões e distritos urbanos | |
 | `#local/cidade` | Cidades e municípios (ex: Tingen, Backlund) | |
+| `#local/condado` | Subdivisões administrativas de um reino (ex: Awwa, Winter) | |
 | `#local/continente` | Massas de terra globais | |
 | `#local/estabelecimento/comercial` | Lojas, empresas e escritórios | |
 | `#local/estabelecimento/ensino` | Faculdades, escolas primárias e técnicas | |
 | `#local/estabelecimento/industrial` | Oficinas, fábricas e instalações de manufatura ou vapor | |
 | `#local/estabelecimento/religioso` | Catedrais, templos e igrejas | |
 | `#local/estabelecimento/residencial` | Casas, apartamentos e moradias | |
+| `#local/estabelecimento/saude` | Hospitais, asilos e clínicas | |
+| `#local/ilha` | Ilhas isoladas (ex: Ilha Pasu) | |
+| `#local/mar` | Mares, oceanos e regiões marítimas (ex: Mar Sonia) | |
+| `#local/montanha` | Cordilheiras e picos (ex: Hornacis) | |
 | `#local/pais` | Nações governadas (ex: Reino Loen) | |
+| `#local/regiao` | Vales, baías e terras lendárias que não são país nem cidade (ex: Vale da Paz) | |
+| `#local/rio` | Rios e vias fluviais (ex: Tussock) | |
 | `#lore` | Conceitos gerais (moedas, costumes, religiões, idiomas) | |
 | `#lore/moeda` | Moedas e sistemas monetários | |
 | `#meta/moc` | Tags para notas estruturais e mapas de conteúdo (ex: MOC Geopolítico) | |
 | `#meta/progresso` | Marcação para a nota de controle de progresso de leitura | **Sim** — apenas `progresso.md` |
 | `#misterio` | Anotações sobre mistérios ativos e pistas | |
+| `#navio` | Embarcações e navios (comuns, piratas ou místicos) | |
 | `#organizacao/oficial` | Organizações governamentais, agências de segurança e igrejas ortodoxas estatais | |
 | `#organizacao/secreta` | Cabalas ocultas, seitas Beyonder e ordens clandestinas | |
 | `#personagem` | Personagens da obra (nota única com narrativa própria) | |
@@ -63,6 +72,26 @@ Não declare tags-pai quando a tag-filha já está presente:
 - ❌ Errado: `tags: [deus, deus/ortodoxo, regiao, regiao/continente-norte]`
 
 Tags de eixos **diferentes** não são redundantes entre si e devem coexistir.
+
+### História: Marco × Conflito
+
+- `#historia/conflito` cobre guerras, batalhas, atentados, assassinatos e mortes violentas (ex: `Guerra dos Quatro Imperadores`, `Morte de Qilangos`).
+- `#historia/marco` cobre leis, tratados, invenções e descobertas (ex: `Lei dos Pobres de 1336`, `Lei de Sepultamento Obrigatório`).
+
+### Organizações
+
+- **Região:** a tag `regiao/...` é opcional e reflete a base de atuação conhecida (ex: `regiao/continente-norte`). Organizações sem base geográfica definida (ex: `Clube de Tarô`, no espaço da Névoa Cinza) ou com sede desconhecida não recebem tag de região.
+- **Famílias e dinastias:** classificam-se pelo eixo de visibilidade — `#organizacao/oficial` para casas públicas e `#organizacao/secreta` para linhagens ocultas. Não existe tag própria de família.
+
+### Precedência das Tags de Divindade
+
+Uma divindade recebe **uma única** tag do eixo `deus/...`, decidida nesta ordem:
+
+1. `#deus/ortodoxo` — pertence ao panteão oficial dos Sete Deuses.
+2. `#deus/herege` — está fora do panteão e possui culto ativo, ainda que clandestino ou proscrito (ex: `Sábio Oculto`, `Demônia Primordial`, `O Criador`).
+3. `#deus/antigo` — está fora do panteão e é divindade de era passada já derrotada ou extinta; o culto remanescente, se existe, é residual ou tradicional (ex: `Morte`).
+
+Coletivos (panteões e grupos de divindades) não recebem tag `deus/...`: vão para `lore/` com `#lore` e links para cada divindade.
 
 ### Tags Exclusivas
 

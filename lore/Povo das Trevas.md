@@ -14,7 +14,7 @@ Um povo que se designa "Povo das Trevas", considera-se abandonado por Deus e dir
 - O dever é cumprido com uma espada de prata, em um necrotério, e visto como demonstração de respeito pelos pais.
 - Segundo a crença do povo, quando havia um Sol brilhando sobre a terra nenhuma maldição era encontrada.
 
-## Oração e Devoção
+## Usos e Aparições
 
 Um jovem de cabelos castanho-amarelados, vestindo meias-calças pretas diferentes das vestimentas dos países do [[Continente Norte]], foi visto por [[Klein Moretti]] ajoelhado diante de uma [[Bola de Cristal]] pura, suplicando à deidade que permitisse a libertação de seu povo. O jovem ofereceu a própria vida e o próprio sangue para agradá-la, e sua prece foi atendida por [[Klein Moretti|O Tolo]].
 

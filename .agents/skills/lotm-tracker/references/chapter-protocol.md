@@ -1,7 +1,7 @@
 # Protocolo de Processamento de Capítulo (FASE 1)
 
 > Este arquivo é carregado **apenas pelo subprocessador** da FASE 1. O loop principal não precisa lê-lo — ele só executa a FASE 2 (`SKILL.md`, seção 0).
-> As regras de conteúdo (tags, formatação, estrutura de notas, spoilers) vivem no `SKILL.md`; este documento cobre o **fluxo operacional**.
+> As regras de conteúdo (tags, formatação, estrutura de notas, pastas e tipos) vivem em `entity-rules.md`; as de spoiler, no `SKILL.md`. Este documento cobre o **fluxo operacional**.
 
 O ciclo divide-se em duas fases:
 
@@ -12,8 +12,9 @@ O ciclo divide-se em duas fases:
 
 ## 1. Carregar referências (o mínimo necessário)
 
-1. Leia `references/tags.md` — taxonomia, hierarquias e tags exclusivas.
-2. Leia `references/granularity-rules.md` — mapeamento entidade → pasta/tag.
+1. Leia `references/entity-rules.md` — tags, formato, pastas e regras por tipo de entidade.
+2. Leia `references/tags.md` — taxonomia, hierarquias e tags exclusivas.
+3. Leia `references/granularity-rules.md` — mapeamento entidade → pasta/tag.
 
 **Não leia `references/templates/` inteiro.** São 20 arquivos e o capítulo toca poucos tipos. Gere o esqueleto do tipo que for criar, no momento de criar:
 
@@ -82,9 +83,10 @@ Classifique cada entidade como NOVA ou EXISTENTE combinando a leitura do capítu
 
 Para cada entidade EXISTENTE lida:
 
-1. Incorpore as informações novas respeitando a **Perspectiva Interna** (personagens) e as regras de estilo do `SKILL.md`.
+1. Incorpore as informações novas respeitando a **Perspectiva Interna** (personagens), o estilo do `AGENTS.md` e as regras de conteúdo de `entity-rules.md`.
 2. Personagens de **nota única** (`#personagem`): se `## Evolução narrativa` acumular 5+ parágrafos, estruture obrigatoriamente em subseções H3 por fases lógicas.
 3. Subnota ativa de **personagem MOC** (`#personagem/[nome]`): se `## Evolução narrativa` acumular 5+ parágrafos, **não** use H3. Aplique a **Divisão de Subnota Ativa por Tamanho**: crie nova subnota ativa com nome de arco descritivo, adicione o link no MOC e deixe a subnota anterior intocada para arquivamento posterior via `lotm-archiver`.
+   - **Antes de anexar qualquer parágrafo**, rode `scripts/check-size.sh "<subnota>"`. Se o exit for 1, a nota já está com 4+ parágrafos: crie a nova subnota primeiro e escreva nela. O limite deixa de ser julgamento e passa a ser checagem.
 4. Verifique se a nota omitiu seção estrutural recomendada pelo template (ex: `## Estrutura e Hierarquia` para organizações, `## Proprietários e Frequentadores` para pontos de interesse). Se houver dados aplicáveis, recrie e popule.
 
 ## 8. Mistérios e hipóteses
@@ -174,6 +176,7 @@ Antes de consolidar o batch write:
 - [ ] **H1 em aliases:** se o H1 difere do nome do arquivo, ele está em `aliases`.
 - [ ] **Retenção de lore:** mecânicas místicas explicadas viraram nota em `lore/`; eras citadas viraram nota em `historia/eras/` + `linha_do_tempo.md`; conceitos não ficaram presos apenas na evolução narrativa de quem os explicou.
 - [ ] **Sem comentários HTML** `<!-- -->` residuais nas notas gravadas.
+- [ ] **Limite de parágrafos:** toda subnota atualizada passou por `scripts/check-size.sh "<nota>"` e ficou abaixo de 5 parágrafos; notas da raiz com 5+ têm H3.
 
 ---
 

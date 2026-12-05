@@ -31,7 +31,7 @@ Identificar as subseções H3 existentes (fases lógicas) na `## Evolução narr
 
 ### 3. Criar a Pasta do Personagem
 
-Criar o diretório `personagens/[nome-do-personagem]/` (normalizado sem espaços ou caracteres especiais, em minúsculas).
+Criar o diretório `personagens/[slug-do-título]/`, onde o slug vem do título da nota principal em minúsculas com hífens (ex: `Velho Neil.md` → `personagens/velho-neil/`), nunca do handle curto da tag (ex: `#personagem/neil`).
 
 ### 4. Criar Subnotas Atômicas
 
@@ -39,6 +39,7 @@ Para cada fase/subseção H3 identificada:
 
 - Criar uma subnota com o conteúdo daquela fase em `personagens/[pasta]/`.
 - O título da subnota deve ser descritivo do arco (ex: `Ingresso nos Falcões Noturnos.md`).
+- **Nome único:** antes de criar, rode `scripts/check-name.sh "<Título>"`. Se o título já existir em outro personagem, sufixe com o personagem — ex: `A Batalha do Edifício Alvo (Frye)` — e use esse título no link do MOC. Nomes de nota são únicos no cofre.
 - Adicionar frontmatter YAML com tag `#personagem/[nome]` (ex: `#personagem/klein`).
 - A descrição inicial deve ser concisa, contextualizando o arco.
 - Manter a seção `## Evolução narrativa` com o conteúdo daquela fase.
@@ -113,5 +114,7 @@ Após executar a promoção, o agente DEVE verificar mentalmente:
 - [ ] **Aliases preservados:** Aliases do frontmatter original foram mantidos no MOC.
 - [ ] **Descrição introdutória preservada:** O parágrafo inicial do personagem não foi perdido.
 - [ ] **Pasta personagem foi criada:** `personagens/[pasta]/` existe com as subnotas dentro.
+- [ ] **Nomes únicos:** cada subnota criada passou por `scripts/check-name.sh`; colisões com outros personagens receberam o sufixo do personagem.
 - [ ] **Proibição de marcadores:** Nenhuma subnota contém "Capítulo X:" no texto narrativo.
 - [ ] **Chamar lotm-archiver:** A skill `lotm-archiver` foi invocada com sucesso em seguida para arquivar e resumir as fases anteriores (se houver mais de uma).
+- [ ] **Subnotas sob o limite:** cada subnota criada tem no máximo 4 parágrafos em `## Evolução narrativa`; fases maiores foram divididas antes da gravação (`scripts/check-size.sh`).

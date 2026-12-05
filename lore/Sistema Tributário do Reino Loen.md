@@ -8,7 +8,7 @@ tags:
 
 O conjunto de impostos e tributações aplicados aos cidadãos e corporações do [[Reino Loen]], regulamentando rendas, propriedades e atividades comerciais.
 
-## Detalhes do Conceito
+## Funcionamento
 
 - **Imposto sobre Renda (Tipo E):** Aplicado a salários de funcionários públicos e corporativos sempre que a renda semanal exceder 1 libra. A alíquota é progressiva:
   - 3% para rendas entre 1 e 2 libras.

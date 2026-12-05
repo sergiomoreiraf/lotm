@@ -7,7 +7,7 @@ tags:
 
 A Porta da Invocação é uma passagem ilusória e misteriosa que surge acima da [[Névoa Cinza]] quando [[Klein Moretti]] executa o ritual de invocação direcionado a si mesmo como [[Klein Moretti|O Tolo]].
 
-## Mecânica
+## Funcionamento
 
 - A formação nasce da espiritualidade do conjurador combinada à luz ondulante emitida pelo símbolo no espaldar de sua cadeira no palácio de bronze — o Olho Sem Pupila e as linhas contorcidas.
 - Quando abastecida com espiritualidade estabilizada de [[Seq 8 - Palhaço|Palhaço]], a porta forma-se por completo, gravada com os mesmos padrões místicos da cadeira do Tolo.

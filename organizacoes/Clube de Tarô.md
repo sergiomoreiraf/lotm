@@ -42,10 +42,9 @@ Após a morte de [[Qilangos]], [[Audrey Hall|Justiça]] e [[Alger Wilson|O Enfor
 - [[Alger Wilson|O Enforcado]] — Membro fundador.
 - [[Derrick Berg|Sol]] — Membro que adotou o arcano O Sol como codinome.
 
-## Dinâmicas e Operações
+## Funcionamento e Regras
 
-- **Reuniões:** Realizadas semanalmente às segundas-feiras, às três da tarde, no espaço da [[Névoa Cinza]]. Os membros devem procurar ficar sozinhos nesse horário para serem convocados.
-- **Periodicidade Fixa:** O intervalo entre as reuniões deve permanecer sempre o mesmo, conforme a determinação de [[Klein Moretti|O Tolo]].
+- **Reuniões:** Realizadas semanalmente às segundas-feiras, às três da tarde, no espaço da [[Névoa Cinza]], mantendo sempre o mesmo intervalo conforme a determinação de [[Klein Moretti|O Tolo]]. Os membros devem procurar ficar sozinhos nesse horário para serem convocados.
 - **Comunicação Multilíngue:** O espaço da [[Névoa Cinza]] realiza a tradução mística e automática em tempo real entre idiomas distintos, como [[Reino Loen|Loen]] e [[Jotun]].
 - **Convocação Especial da Cidade de Prata:** [[Derrick Berg|O Sol]] deve orar com o encantamento do Tolo ao retornar de expedições e, ao receber a notificação mental de um encontro, isolar-se pelo intervalo de mil batimentos cardíacos.
 - **Trocas e Comércio:** Transações de fórmulas de poções e ingredientes místicos testemunhadas por [[Klein Moretti|O Tolo]] para garantir a segurança e a igualdade.

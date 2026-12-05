@@ -8,7 +8,7 @@ aliases:
 
 # Residência do Velho Neil
 
-O bangalô residencial localizado nos subúrbios do [[Cidade Tingen|Burgo Norte]] na [[Cidade Tingen]], no [[Reino Loen]]. É a residência do [[Velho Neil]], possuindo um jardim frontal com rosas, menta dourada e outros materiais de misticismo, e uma sala de estar com o piano de sua falecida esposa.
+O bangalô residencial localizado nos subúrbios do [[Burgo Norte]] na [[Cidade Tingen]], no [[Reino Loen]]. É a residência do [[Velho Neil]], possuindo um jardim frontal com rosas, menta dourada e outros materiais de misticismo, e uma sala de estar com o piano de sua falecida esposa.
 
 ## Eventos no Local
 

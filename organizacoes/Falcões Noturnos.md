@@ -10,8 +10,6 @@ A força oficial de Beyonders sob a jurisdição da [[Igreja da Deusa da Noite E
 
 ## Evolução narrativa
 
-Mencionados como um grupo de execução oficial do qual se pode fazer parte sob a condição de perda de liberdade pessoal.
-
 Falcões Noturnos como [[Dunn Smith]] possuem habilidades voltadas à manipulação e controle de sonhos. Atuam na investigação de incidentes ocultistas, cultos malignos e no rastreamento de artefatos perigosos.
 
 [[Klein Moretti]] decide aceitar o convite para ingressar como funcionário civil e é direcionado pelo contato [[Wright]] para a [[Companhia de Segurança Espinho Negro]], fachada pública da equipe na Cidade Tingen.
@@ -32,7 +30,7 @@ Após [[Klein Moretti]] alertar [[Leonard Mitchell]] de que [[Trissy]] partirá 
 
 No confronto contra a criatura carregada por [[Megose]], a equipe de [[Cidade Tingen|Tingen]] perde o capitão [[Dunn Smith]] e o membro [[Klein Moretti]], ambos com ferimentos no lado esquerdo do peito, e tem a sede na [[Companhia de Segurança Espinho Negro]] reduzida a ruínas; [[Leonard Mitchell]] é o único sobrevivente do local e é encontrado pelos reforços dos [[Punidores Mandatários]] e da [[Mente Coletiva da Maquinaria]].
 
-## Dinâmicas e Operações
+## Funcionamento e Regras
 
 - **Controle de Membros:** O ingresso na organização acarreta a perda de liberdade pessoal significativa.
 - **Riscos Ocupacionais:** Cerca de um quarto dos incidentes anuais investigados pela equipe envolvem Beyonders que sofreram [[Perda de Controle|perda de controle]], incluindo integrantes do próprio grupo.
@@ -45,7 +43,6 @@ No confronto contra a criatura carregada por [[Megose]], a equipe de [[Cidade Ti
 - **Divisão da Equipe Civil:** Composta por um contador, um motorista de carruagem (suprimentos) e três funcionários de atendimento e registro (Rozanne, Bredt e [[Velho Neil]]). Estes últimos se revezam no controle do arsenal, arquivos e limpeza, com direito a um dia de folga semanal (exceto aos domingos) e revezamento de turnos noturnos.
 - **Regras de Promoção e Avanço:** O avanço para a poção de Sequência seguinte exige um período mínimo de espera de três anos e aprovação em um exame rigoroso para evitar a [[Perda de Controle|perda de controle]].
 - **Treinamento de Combate:** Os membros passam por treinamentos diários de combate de duas horas no período da tarde.
-- **Hierarquia Superior:** Possui treze arcebispos e nove diáconos de alto escalão no topo da hierarquia da Igreja que respondem diretamente à Deusa da Noite Eterna e são ordenados apenas pelo Papa, sendo compostos por figuras de mesmo nível hierárquico e contando com Beyonders de Alta Sequência, embora parte deles permaneça abaixo da [[Semideus|Sequência 4]].
 - **Autossuficiência e Não Envolvimento de Civis:** Por tradição, a organização está acostumada a confiar em si mesma, em seus poderes Beyonder e em suas armas, evitando envolver pessoas normais em incidentes sobrenaturais; a destruição forçada de um altar exige antes a confirmação de que não produziria um resultado mais desastroso.
 - **Sigilo dos Mortos em Serviço:** Para evitar represálias às famílias, os nomes dos membros mortos em serviço não são divulgados nem em reportagens, que os tratam apenas como policiais heroicos.
 - **Anonimato Público:** Seus feitos nunca são divulgados ao público, permanecendo restritos a pastas confidenciais, enquanto o perigo e a dor enfrentados pelos membros são reais; a mesma condição vale para os [[Punidores Mandatários]] e a [[Mente Coletiva da Maquinaria]].
@@ -56,7 +53,6 @@ No confronto contra a criatura carregada por [[Megose]], a equipe de [[Cidade Ti
 - **Protocolo de Emergência Urbana:** Diante de uma ameaça iminente, o capitão pode evacuar os não combatentes, requisitar as cinzas de [[Santa Selena]] e pedir reforço à [[Catedral da Serenidade|Santa Catedral]], aos [[Punidores Mandatários]] e à [[Mente Coletiva da Maquinaria]], além de solicitar à polícia a retirada dos cidadãos vizinhos.
 - **Cláusula de Emergência de Artefatos:** Em situação urgente, o capitão pode revelar a um membro o inventário e a natureza dos [[Artefatos Selados]] de Grau 2 sob custódia, informação que normalmente lhe seria vedada.
 - **Caminhos Intercambiáveis:** A organização detém o [[Caminho do Sem Sono]] completo e um caminho relativamente completo de [[Seq 9 - Colecionador de Cadáveres|Colecionador de Cadáveres]] até a Sequência 4, além de sequências de outros caminhos das quais possui apenas as primeiras poções, combinação que possibilita a [[Troca de Caminhos]] em Altas Sequências.
-- **Destino dos Restos Mortais:** A [[Catedral da Serenidade|Santa Catedral]] mantém em segredo a [[Lei da Indestrutibilidade das Características Beyonder]] e recolhe os restos de Beyonders mortos normalmente; capitães e diáconos podem fingir ignorância ou receber um ritual que permite consumir temporariamente características de mesmo caminho e nível igual ou inferior, cabendo a quem expõe o segredo a responsabilidade por ele.
 
 ## Estrutura e Hierarquia
 

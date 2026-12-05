@@ -10,8 +10,8 @@ Um restaurante refinado de custo elevado localizado no campus da [[Universidade 
 
 ## Eventos no Local
 
-[[Klein Moretti]] almoça no estabelecimento junto com o [[Azik|Sr. Azik]] e o [[Quentin Cohen|Professor Cohen]].
+- [[Klein Moretti]] almoça no estabelecimento junto com o [[Azik|Sr. Azik]] e o [[Quentin Cohen|Professor Cohen]].
 
 ## Proprietários e Frequentadores
 
-Frequentado principalmente por professores, acadêmicos e convidados da [[Universidade Khoy]].
+- Frequentado principalmente por professores, acadêmicos e convidados da [[Universidade Khoy]].

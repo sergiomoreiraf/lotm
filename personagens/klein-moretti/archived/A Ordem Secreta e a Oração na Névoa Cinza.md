@@ -19,4 +19,3 @@ Conecta sua espiritualidade à bolha carmesim na [[Névoa Cinza]] e espiona a or
 
 Recuperado do cansaço, conversa com [[Dunn Smith]] na [[Companhia de Segurança Espinho Negro]] sobre a ascensão de [[Daly]] e as regras de avanço dos [[Falcões Noturnos]]; descobre a hipótese de que as habilidades de [[Seq 9 - Vidente|Vidente]] e [[Seq 8 - Palhaço|Palhaço]] se unem em uma mudança qualitativa na [[Semideus|Sequência 4]] ([[Semideus]]), e é lembrado por [[Velho Neil]] sobre as aulas de idiomas místicos e o treinamento diário de combate.
 
-

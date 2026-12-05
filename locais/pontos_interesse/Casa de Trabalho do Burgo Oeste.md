@@ -6,7 +6,7 @@ tags:
 
 # Casa de Trabalho do Burgo Oeste
 
-Uma casa de trabalho (asilo público para pobres e desempregados) localizada no [[Cidade Tingen|Burgo Oeste da Cidade Tingen]], no [[Reino Loen]], instalada no edifício de uma antiga igreja convertida para abrigar os indigentes.
+Uma casa de trabalho (asilo público para pobres e desempregados) localizada no [[Burgo Oeste]], no [[Reino Loen]], instalada no edifício de uma antiga igreja convertida para abrigar os indigentes.
 
 ## Estrutura e Funcionamento
 

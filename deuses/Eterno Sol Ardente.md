@@ -22,7 +22,7 @@ Uma das sete divindades ortodoxas do [[Continente Norte]].
 
 ## Relações Divinas
 
-- De acordo com registros da [[Terceira Época]], auxiliou a humanidade a sobreviver ao [[Terceira Época|Cataclismo]] junto com a [[Deusa da Noite Eterna]], a [[Mãe Terra]], o [[Deus do Combate]], o [[Senhor das Tempestades]] e o [[Deus do Conhecimento e da Sabedoria]].
+- De acordo com as lendas da [[Terceira Época]], desceu sobre o mundo durante o [[Terceira Época|Cataclismo]] e auxiliou a humanidade a sobreviver junto com a [[Deusa da Noite Eterna]], a [[Mãe Terra]], o [[Deus do Combate]], o [[Senhor das Tempestades]] e o [[Deus do Conhecimento e da Sabedoria]].
 - É extremamente hostil ao [[Senhor das Tempestades]] e ao [[Deus do Conhecimento e da Sabedoria]], conforme conhecimento obtido por [[Klein Moretti]] por adivinhação.
 
 ## Manifestações Conhecidas

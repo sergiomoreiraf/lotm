@@ -11,6 +11,6 @@ Caminho Beyonder controlado pela [[Seita Santificadora de Sangue]], antiga organ
 
 - [[Criminoso]] — Classe de Sequência do caminho.
 
-## Relações e Simbolismo
+## Observações
 
 - **Candidato a Sinônimo de Guerra:** [[Klein Moretti]] considera este caminho uma das possibilidades pelo próprio título da Sequência.

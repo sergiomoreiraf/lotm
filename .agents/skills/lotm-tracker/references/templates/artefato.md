@@ -11,8 +11,9 @@ aliases:
 
 ## Características e Poderes
 
-- <!-- Aparência física detalhada do item. -->
-- <!-- Efeitos místicos e habilidades concedidas ao portador. -->
+- **Aparência:** <!-- Descrição física do item. -->
+- **Poderes e Efeitos:** <!-- Efeitos místicos e habilidades concedidas ao portador. -->
+- **Custos e Limitações:** <!-- Efeitos colaterais, restrições ou regras de contenção (omitir se não houver). -->
 
 ## Histórico e Aparições
 

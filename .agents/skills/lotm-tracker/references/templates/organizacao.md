@@ -12,6 +12,10 @@ tags:
 
 <!-- Parágrafos cronológicos relatando mudanças na organização: novas lideranças, cisões, alianças, mudança de objetivos ou território. Sem marcadores de capítulo. -->
 
+## Funcionamento e Regras
+
+- <!-- Regras internas, requisitos de ingresso, protocolos, doutrina e caminhos Beyonder controlados. Omitir se não houver. -->
+
 ## Estrutura e Hierarquia
 
 - [[Membro]] — <!-- Cargo ou papel na organização. -->

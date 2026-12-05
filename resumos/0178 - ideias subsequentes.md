@@ -1,6 +1,6 @@
 ---
 tags:
-  - meta/resumo
+  - resumo
 ---
 
 # 0178 - Ideias Subsequentes

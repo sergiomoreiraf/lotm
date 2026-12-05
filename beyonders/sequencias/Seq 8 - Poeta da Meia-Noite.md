@@ -5,7 +5,7 @@ tags:
 
 # Seq 8 - Poeta da Meia-Noite
 
-Uma sequência Beyonder associada à [[Igreja da Deusa da Noite Eterna]]. É a Sequência 8 do caminho iniciado em [[Seq 9 - Sem Sono|Sem Sono]], antecedendo a [[Seq 7 - Pesadelo|Pesadelo]]. É a classe à qual [[Leonard Mitchell]] pertence.
+Uma sequência Beyonder associada à [[Igreja da Deusa da Noite Eterna]]. É a Sequência 8 do [[Caminho do Sem Sono]], iniciado em [[Seq 9 - Sem Sono|Sem Sono]] e antecedendo a [[Seq 7 - Pesadelo|Pesadelo]]. É a classe à qual [[Leonard Mitchell]] pertence.
 
 ## Poderes Conhecidos
 

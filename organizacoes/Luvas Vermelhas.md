@@ -17,6 +17,6 @@ Codinome do time de elite dos [[Falcões Noturnos]] da [[Igreja da Deusa da Noit
 - Alguns integrantes portam itens sagrados incompletos.
 - Enfrentam perigos muito maiores do que um esquadrão comum dos [[Falcões Noturnos]].
 
-## Membros Conhecidos
+## Estrutura e Hierarquia
 
 - [[Leonard Mitchell]] (pretende se inscrever)

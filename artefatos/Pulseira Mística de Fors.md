@@ -1,8 +1,6 @@
 ---
 tags:
   - artefato
-aliases:
-  - Pulseira Mística de Fors
 ---
 
 # Pulseira Mística de Fors

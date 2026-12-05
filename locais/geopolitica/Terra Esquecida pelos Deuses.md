@@ -1,6 +1,6 @@
 ---
 tags:
-  - local
+  - local/regiao
 aliases:
   - Terra Abandonada pelos Deuses
   - Terra Abandonada dos Deuses

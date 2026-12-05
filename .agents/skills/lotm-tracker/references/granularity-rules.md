@@ -18,16 +18,18 @@ onde criar ou rotear uma nota.
 | Crises econômicas, guerras, conflitos geopolíticos | `historia/eventos/` | `#historia/conflito` ou `#historia/marco` | Deve também registrar o evento em `historia/linha_do_tempo.md` |
 | Linha do tempo cronológica (nota mestra) | `historia/linha_do_tempo.md` | `#historia/linha-tempo` | Tag exclusiva — não usar em outras notas |
 | Impérios, reinos, nações, cidades, mares | `locais/geopolitica/` | `#local/pais`, `#local/cidade` ou `#local/continente` | Deve vincular no MOC Geopolítico (`locais/moc-geopolitica.md`) respeitando a hierarquia Continente > País > Cidade > Bairro > Rua |
-| Bairros ou ruas | `locais/geopolitica/` | `#local/bairro` | Criar nota dedicada **apenas se** houver POIs ou eventos cruciais; caso contrário, documentar textualmente na nota da cidade-mãe |
+| Bairros | `locais/geopolitica/` | `#local/bairro` | Nota curta de índice **apenas** quando concentrar 2+ POIs ou um arco relevante; lista os POIs e cita as ruas como rótulo. Caso contrário, documentar na cidade-mãe |
+| Ruas e avenidas | — | — | **Nunca** recebem nota própria: aparecem em texto simples na cidade e nas notas de POI. Não use `[[Cidade\|Rua ...]]` |
 | Pontos de interesse (escolas, igrejas, fábricas, comércios, residências) | `locais/pontos_interesse/` | `#local/estabelecimento/*` (ensino, religioso, comercial, industrial, residencial) | |
 | MOC Geopolítico (nota mestra) | `locais/moc-geopolitica.md` | `#meta/moc` | |
 | Organizações governamentais, igrejas estatais | `organizacoes/` | `#organizacao/oficial` | |
 | Cabalas ocultas, seitas, ordens clandestinas | `organizacoes/` | `#organizacao/secreta` | |
 | Famílias nobres, reais, facções ou grupos | `organizacoes/` | `#organizacao/oficial` ou `#organizacao/secreta` | |
 | Personagens (nota única) | `personagens/` | `#personagem` | |
-| Personagens MOC (pasta dedicada) | `personagens/[pasta]/` | `#personagem/moc` (MOC) / `#personagem/[nome]` (subnotas) / `#personagem/moc/arquivado` (MOC arquivado) | MOC de arquivados fica em `personagens/[pasta]/archived/` |
-| Divindades e deuses | `deuses/` | `#deus`, `#deus/ortodoxo`, `#deus/antigo` ou `#deus/herege` | |
-| Artefatos, itens mágicos, objetos selados | `artefatos/` | `#artefato` | Criar mesmo se citados indiretamente ou de forma provisória |
+| Personagens MOC (pasta dedicada) | `personagens/[pasta]/` | `#personagem/moc` (MOC) / `#personagem/[nome]` (subnotas) / `#personagem/moc/arquivado` (MOC arquivado) | Pasta = slug do título da MOC (ex: `Klein Moretti.md` → `klein-moretti`), não a tag; MOC de arquivados em `personagens/[pasta]/archived/` |
+| Divindades e deuses | `deuses/` | `#deus/ortodoxo`, `#deus/herege` ou `#deus/antigo` | Uma tag por divindade, pela precedência de `tags.md`; panteões e coletivos vão em `lore/` |
+| Artefatos, itens mágicos, objetos selados | `artefatos/` | `#artefato` | Criar apenas quando o texto revelar propriedade sobrenatural/mística ou fabricação Beyonder/ritualística (armas e objetos comuns não entram aqui). Item ainda sem propriedade revelada pode ficar sob observação se a nota declarar explicitamente a ausência de efeito |
+| Navios e embarcações | `navios/` | `#navio` | Embarcações nomeadas relevantes na narrativa (comuns, piratas ou místicas) |
 | Caminhos Beyonder | `beyonders/caminhos/` | `#caminho` | |
 | Sequências de caminhos Beyonder | `beyonders/sequencias/` | `#caminho/sequencia` | Nome do arquivo: `Seq X - Nome.md` |
 | Ingredientes de poções | `beyonders/ingredientes/` | `#ingrediente` | |
@@ -50,10 +52,11 @@ qualificadas) deve ser obrigatoriamente vinculada no MOC Geopolítico
 
 ### Limite de Granularidade para Bairros e Ruas
 
-Apenas crie notas dedicadas em `locais/geopolitica/` para bairros ou ruas que
-hospedem pontos de interesse (POIs) ou eventos cruciais da narrativa. Caso
-contrário, documente-os textualmente dentro da nota da respectiva cidade ou
-bairro-mãe.
+Bairros só recebem nota quando concentram 2+ POIs ou um arco relevante, e a
+nota é um índice curto: lista os POIs e cita as ruas como rótulo. Ruas e
+avenidas nunca recebem nota própria — são endereços, não entidades — e
+aparecem em texto simples na cidade e nos POIs. Nunca escreva
+`[[Cidade|Rua ...]]`: se a rua não tem nota, o nome fica em texto simples.
 
 ### Registro em Linha do Tempo
 
@@ -62,7 +65,7 @@ Eras e Épocas históricas criadas em `historia/eras/` e eventos históricos (cr
 ### Entidades Implícitas (Nomes Compostos)
 
 Ao mapear uma entidade cujo nome contenha uma entidade geográfica ou histórica
-(ex: `Universidade de Backlund`, `Navio Fantasma da Era Tudor`), crie
+(ex: `Universidade de Backlund`, `Caderno da Família Antigonus`), crie
 obrigatoriamente a nota da entidade-pai implícita (ex: criar `Backlund` em
 `locais/geopolitica/` ao mapear a universidade). Isso garante que a base de
 lore esteja conectada por links.

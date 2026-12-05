@@ -10,7 +10,7 @@ aliases:
 
 O sistema monetário oficial utilizado no [[Reino Loen]], caracterizado por uma estrutura de divisões não decimais que é frequentemente criticada por sua complexidade.
 
-## Detalhes do Conceito
+## Funcionamento
 
 - **Estrutura de Conversão:**
   - 1 Libra equivale a 20 Solis.

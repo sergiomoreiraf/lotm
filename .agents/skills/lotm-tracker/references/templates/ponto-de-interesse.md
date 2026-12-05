@@ -1,12 +1,16 @@
 ---
 tags:
-  - local/estabelecimento/ensino # Exemplo: /religioso, /comercial, /industrial, /residencial
+  - local/estabelecimento/ensino # Exemplo: /religioso, /comercial, /industrial, /residencial, /saude
   - regiao/continente-norte # Exemplo representativo
 ---
 
 # [Nome]
 
-<!-- Descrição do ponto de interesse: tipo de estabelecimento, localização, relevância para a história, eventos ocorridos no local. Use [[links]] para cidade e país. -->
+<!-- Descrição do ponto de interesse: tipo de estabelecimento, localização, relevância para a história. Use [[links]] para cidade e país. -->
+
+## Estrutura e Funcionamento
+
+- <!-- Layout, regras de acesso, funcionamento interno. Omitir se não houver. -->
 
 ## Eventos no Local
 

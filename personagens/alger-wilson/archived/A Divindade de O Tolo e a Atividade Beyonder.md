@@ -19,4 +19,3 @@ Navegando no [[Mar Sonia]] após deixar o [[Arquipélago de Rorsted]] na persegu
 
 Na Reunião de Tarô, desculpa-se por não obter novas páginas do diário de [[Roselle Gustav]], orienta [[Audrey Hall|Justiça]] sobre a digestão sem atuação e o prazo de três anos, revela que um [[Seq 8 - Ouvinte|Ouvinte]] da [[Ordem Aurora]] busca vestígios do [[O Criador|Verdadeiro Criador]] e sonda a visão de [[Klein Moretti|O Tolo]] sobre a divindade.
 
-

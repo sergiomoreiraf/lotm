@@ -9,7 +9,7 @@ tags:
 
 ## Origem/Obtenção
 
-- <!-- Fonte ou local de origem: extraído de [[Criatura Mágica]], encontrado em [[Local]]. -->
+- <!-- Fonte ou local de origem: extraído de [[Criatura Mágica]], encontrado em [[Local]]. Omitir a seção quando o nome já a declara (ex: "Sangue de Tubarão Fantasma"). -->
 
 ## Usos Conhecidos
 

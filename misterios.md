@@ -6,79 +6,93 @@ tags:
 # Mistérios em Aberto
 
 > [!tip] Regra de Concisão
-> Este arquivo é um índice atômico de dúvidas em aberto, não um repositório narrativo. Cada item deve conter apenas uma pergunta direta (máximo de 1 a 2 frases curtas), sem relatar investigações, combates ou desfechos de capítulos.
+> Este arquivo é um índice atômico de dúvidas em aberto, não um repositório narrativo. Cada item deve conter apenas uma pergunta direta (1 a 2 frases curtas) e uma única pergunta por marcador — sem subperguntas encadeadas por "e". Não relate investigações, combates ou desfechos de capítulos.
+>
+> **Regra de saída:** quando uma pergunta for respondida no texto, remova o item. Este arquivo lista apenas dúvidas em aberto, não histórico de perguntas.
 
 ## Klein, Transmigração e o Palácio da Névoa Cinza
 
-- Qual a causa da morte física original de Klein e por que ele sobreviveu ao ritual com o ferimento cicatrizado na têmpora, ao contrário de Welch e Naya?
-- Por que [[Klein Moretti]] ressuscitou dentro do caixão no [[Jardim do Cemitério Raphael|Cemitério Rafael]] após ter o coração arrancado, curando-se lentamente de forma semelhante ao ferimento de bala na têmpora, e quais segredos por trás de sua transmigração explicam por que ele estima poder ressuscitar no máximo mais duas vezes?
+- Qual a causa da morte física original de [[Klein Moretti]]?
+- Por que ele sobreviveu ao ritual com o ferimento cicatrizado na têmpora, ao contrário de [[Welch McGovern]] e [[Naya]]?
+- Por que [[Klein Moretti]] ressuscitou dentro do caixão no [[Jardim do Cemitério Raphael|Cemitério Rafael]] após ter o coração arrancado?
+- Por que a cura do coração arrancado se assemelha à do ferimento de bala na têmpora?
+- Por que ele estima poder ressuscitar no máximo mais duas vezes?
 - Qual a conexão entre o [[Ritual de Aumento de Sorte]] na Terra e a transmigração de Zhou Mingrui?
 - Qual a origem da [[Névoa Cinza]], das estrelas carmesins e do palácio de bronze com o trono gigante e as mesas divinas?
-- Qual o significado do símbolo de Olho Sem Pupila e linhas contorcidas atrás da cadeira d'[[Klein Moretti|O Tolo]] e das constelações que se alteram sozinhas atrás dos membros do [[Clube de Tarô]]?
+- Qual o significado do símbolo de Olho Sem Pupila e linhas contorcidas atrás da cadeira d'[[Klein Moretti|O Tolo]]?
+- Por que as constelações atrás dos membros do [[Clube de Tarô]] se alteram sozinhas?
 - Qual a origem dos sussurros "Hornacis... Flegrea..." escutados por [[Klein Moretti]] ao consumir poções de [[Seq 9 - Vidente|Vidente]] e [[Seq 8 - Palhaço|Palhaço]]?
 - Por que a carta invertida d'[[Klein Moretti|O Tolo]] reaparece sistematicamente em adivinhações ligadas ao destino do [[Caderno da Família Antigonus]]?
-- Quais a mecânica e os rituais necessários para que o Sr. Tolo conceda itens materiais do espaço Acima da [[Névoa Cinza]] diretamente a fiéis e membros do [[Clube de Tarô]], e como abrir a [[Porta da Invocação]] sem materiais infundidos com espiritualidade?
+- Quais a mecânica e os rituais necessários para que o Sr. Tolo conceda itens materiais do espaço Acima da [[Névoa Cinza]] a fiéis e membros do [[Clube de Tarô]]?
+- Como abrir a [[Porta da Invocação]] sem materiais infundidos com espiritualidade?
 
 ## As Coincidências e os Incidentes em Tingen
 
-- Por que as adivinhações de Klein sobre esses eventos sofrem bloqueios e contramedidas ativas Acima da Névoa Cinza?
-- Como localizar e acessar o palácio antigo com trono de pedra do tesouro da [[Família Antigonus]] no pico principal da [[Cadeia de Montanhas Hornacis|Cordilheira Hornacis]], cuja chave é a ilustração do olho vertical do [[Artefato Selado 3-0625]]?
-- Por que a [[Igreja da Deusa da Noite Eterna]] destruiu a [[Família Antigonus]] na transição da [[Quarta Época]] para a atual e como reteve apenas a fórmula de [[Seq 9 - Vidente|Vidente]], ocultando as sequências superiores?
-- O que ocorreu aos habitantes da [[Nação da Noite Eterna]] em Hornacis e qual a razão de seu sumiço simultâneo e de costumes funerários peculiares?
-- Qual o destino das dez mil libras roubadas por [[Lanevus]] e que benefício místico ou avanço de Sequência ele obteve ao ajudar o filho do [[O Criador|Verdadeiro Criador]] para que sua localização em [[Backlund]] apareça obscurecida em adivinhações?
+- Como localizar e acessar o palácio antigo com trono de pedra do tesouro da [[Família Antigonus]] no pico principal da [[Cadeia de Montanhas Hornacis|Cordilheira Hornacis]]?
+- Como a ilustração do olho vertical do [[Artefato Selado 3-0625]] serve de chave para esse tesouro?
+- Por que a [[Igreja da Deusa da Noite Eterna]] destruiu a [[Família Antigonus]] na transição da [[Quarta Época]] para a atual?
+- Por que a Igreja reteve apenas a fórmula de [[Seq 9 - Vidente|Vidente]] e ocultou as sequências superiores?
+- O que ocorreu aos habitantes da [[Nação da Noite Eterna]] em Hornacis?
+- Por que desapareceram simultaneamente, e o que revelam seus costumes funerários?
+- Qual o destino das dez mil libras roubadas por [[Lanevus]]?
+- Que benefício místico ou avanço de Sequência [[Lanevus]] obteve ao ajudar o filho do [[O Criador|Verdadeiro Criador]] para que sua localização em [[Backlund]] apareça obscurecida em adivinhações?
 - Por que a presença da [[Estátua de Deusa com Cabelos de Olhos|estátua da Demônia Primordial]] perturba adivinhações próximas?
-- O membro dos [[Punidores Mandatários]] que perdeu o controle na área portuária foi corrompido pelo bebê de [[Megose]] enquanto a mantinha sob vigilância?
-- Quem é o herético da [[Ordem Aurora]] infiltrado na polícia de [[Cidade Tingen]]?
 - Quem é a mulher de manto branco que supervisionava o avanço de [[Madame Sharon]] e onde se localiza o corredor escuro visto em suas memórias?
 
 ## Azik, Lamud e o Culto à Morte
 
-- Qual a verdadeira identidade do professor [[Azik]] e a causa de seu ciclo secular de mortes, esquecimento e sonhos com épocas antigas?
 - O professor [[Azik]] é um dos [[Descendentes da Morte]] ou firmou pacto com a [[Morte]] caída do [[Continente Sul]]?
-- Qual a origem, poderes e natureza do [[Apito de Cobre de Azik]] e a identidade do mensageiro esquelético gigante de quatro metros invocado do submundo?
-- Quem roubou o crânio do espectro cavaleiro (filho de Azik) no [[Castelo Antigo de Lamud]] e o descartou reduzido a pó?
 - As [[Pirâmide Invertida|pirâmides invertidas]] no [[Império Balam]] e nas Terras Altas indicam que o culto à [[Morte]] ainda sobrevive de forma ativa no [[Continente Sul]]?
 
 ## Segredos de Roselle Gustav e Eras Antigas
 
 - Quais condições propícias para a descida de um Deus Maligno o Imperador [[Roselle Gustav]] teme ter criado ao iniciar a Revolução Industrial e inaugurar a [[Era do Vapor e da Maquinaria]]?
-- Qual o paradeiro e o segredo das 22 cartas criadas por Roselle a partir da segunda [[Ardósia da Blasfêmia]], e qual a ligação com as cartas de Tarô?
+- Qual o paradeiro e o segredo das 22 cartas criadas por Roselle a partir da segunda [[Ardósia da Blasfêmia]]?
+- Qual a ligação dessas cartas com as cartas de Tarô do [[Clube de Tarô]]?
 - Por que Roselle se arrependeu profundamente de não ter escolhido os caminhos de [[Caminho do Aprendiz|Aprendiz]], [[Caminho do Saqueador|Saqueador]] ou [[Caminho do Vidente|Vidente]] após os avisos de [[Zaratul]]?
 - Qual a identidade do ser "patético preso na escuridão entre tempestades" descoberto por Roselle, que só se aproxima da realidade nas luas cheias?
-- O que é e onde se localiza a misteriosa [[Terra Esquecida pelos Deuses|Terra Abandonada dos Deuses]] no final do [[Mar Sonia]], buscada em segredo pela cúpula da [[Igreja do Senhor das Tempestades]], e como ela se conecta à [[Cidade de Prata]]?
-- Quais são as condições necessárias para conectar as estrelas carmesins e trazer novos membros para o palácio Acima da [[Névoa Cinza]]: a presença de um item especial ou a oração direta do nome honorífico de Klein?
+- O que é e onde se localiza a misteriosa [[Terra Esquecida pelos Deuses|Terra Abandonada dos Deuses]] no extremo do [[Mar Sonia]]?
+- Por que a cúpula da [[Igreja do Senhor das Tempestades]] busca a Terra Abandonada dos Deuses em segredo?
+- Quais são as condições necessárias para conectar as estrelas carmesins e trazer novos membros para o palácio Acima da [[Névoa Cinza]]?
 - Por que não existe petróleo bruto a ser encontrado neste mundo?
 - Qual a identidade da organização ancestral secreta detentora da segunda [[Ardósia da Blasfêmia]] cujo nome Roselle temeu registrar?
 - Quem foi a entidade blasfemada que deu nome à [[Ardósia da Blasfêmia]] e quem a criou?
-- Qual a história e destino do [[Navio Fantasma da Era Tudor]] com a mensagem: "Todos morrerão, inclusive eu"?
+- Qual a história e destino do [[Vingador Azul|Navio Fantasma da Era Tudor]] com a mensagem: "Todos morrerão, inclusive eu"?
 
 ## Cosmologia, Seitas e Sistema Beyonder
 
-- Qual a verdadeira natureza dos Sete Deuses Ortodoxos e por que não atuam diretamente no mundo desde a [[Quinta Época]], manifestando-se apenas por oráculos?
-- Quais são as algemas que as sete divindades impuseram ao [[O Criador|Verdadeiro Criador]] e por que Ele busca rompê-las?
-- Por que o [[Eterno Sol Ardente]] demonstra extrema hostilidade ao [[Senhor das Tempestades]] e ao [[Deus do Conhecimento e da Sabedoria]], e o que significa a revelação "anjo branco puro"?
+- Qual a verdadeira natureza dos [[Sete Deuses|Sete Deuses Ortodoxos]] e por que não atuam diretamente no mundo desde a [[Quinta Época]], manifestando-se apenas por oráculos?
+- Quais são as algemas que as [[Sete Deuses|sete divindades]] impuseram ao [[O Criador|Verdadeiro Criador]] e por que Ele busca rompê-las?
+- Por que o [[Eterno Sol Ardente]] demonstra extrema hostilidade ao [[Senhor das Tempestades]] e ao [[Deus do Conhecimento e da Sabedoria]]?
 - A lenda de que o [[Sábio Oculto]] era uma lei de numerologia espiritual que ganhou vida e se corrompeu em deus maligno é verdadeira?
+- Quais das entidades antigas — o [[O Criador|Criador Caído]], o [[Sábio Oculto]] e a [[Demônia Primordial]] — são, se alguma, identidades secretas ou formas antigas d'[[Klein Moretti|O Tolo]]?
 - Por que a cúpula da [[Igreja da Deusa da Noite Eterna]] mantém sigilo estrito e impõe juramentos sobre as razões do [[Método de Atuação]]?
 - Por que os deuses ortodoxos são representados apenas por símbolos, sem imagem real, enquanto os deuses malignos possuem aparências antropomórficas?
-- Quais são os outros caminhos compatíveis para [[Troca de Caminhos]] em Altas Sequências além dos já conhecidos, e quais seriam as vias vizinhas ao [[Caminho do Vidente]]?
-- Qual o segredo da [[Cidade de Prata]]: como preservaram o [[Método de Atuação]], por que seus mortos viram espíritos malignos se não forem executados por parentes e por que foram abandonados pelo [[O Criador|Senhor que criou tudo]] em quem ainda creem?
+- Como a [[Cidade de Prata]] preservou o [[Método de Atuação]]?
+- Por que os mortos da Cidade de Prata viram espíritos malignos se não forem executados por parentes?
+- Por que a Cidade de Prata foi abandonada pelo [[O Criador|Senhor que criou tudo]] em quem ainda creem?
+- A Cidade de Prata corresponde à [[Terra Esquecida pelos Deuses|Terra Abandonada dos Deuses]]?
 - Há um espírito maligno de um Beyonder de Alta-Sequência entre as almas pastoreadas por [[Anciã Lovia]], e isso explica o comportamento cada vez mais estranho dela?
-- Quais são os materiais substitutos para poções cujas criaturas originais foram quase extintas, como a [[Glândula Pituitária Completa de Salamandra Arco-Íris Madura|salamandra arco-íris]] do [[Caminho do Espectador]]?
 - Que horrores e perigos habitam atrás do [[Portão Chanis]] durante a noite para justificar a ordem de jamais abri-lo diante de ruídos externos?
-- Qual a verdadeira natureza do líquido dourado purificador extraído do [[Artefato Selado 3-0782|Emblema Sagrado do Sol Mutante]] e quem era o homem de túnica branca tombado em sacrifício diante do altar?
-- Qual dos caminhos candidatos — [[Caminho do Árbitro|Árbitro]], [[Caminho do Imperador das Trevas|Imperador das Trevas]], [[Caminho do Caçador|Caçador]], [[Caminho do Criminoso|Criminoso]] ou [[Caminho do Prisioneiro|Prisioneiro]] — é o caminho correlato ao da [[Seita Demoníaca]], descrito como sinônimo de guerra e associado ao sexo masculino?
+- Qual a verdadeira natureza do líquido dourado purificador extraído do [[Artefato Selado 3-0782|Emblema Sagrado do Sol Mutante]]?
+- Quem era o homem de túnica branca tombado em sacrifício diante do altar?
+- Qual dos caminhos candidatos — [[Caminho do Árbitro|Árbitro]], [[Caminho do Imperador das Trevas|Imperador das Trevas]], [[Caminho do Caçador|Caçador]], [[Caminho do Criminoso|Criminoso]] ou [[Caminho do Prisioneiro|Prisioneiro]] — é o caminho correlato ao da [[Seita Demoníaca]]?
 
-## Conspirações Atuais e Personagens
+## Itens e Artefatos
 
-- Qual a extensão dos poderes do [[Artefato Selado 0-08]] e como o caderno em que [[Ince Zangwill]] registra e reescreve a história de Tingen se relaciona com os acontecimentos reais?
+- Qual a extensão dos poderes do [[Artefato Selado 0-08]]?
+- Como o caderno em que [[Ince Zangwill]] registra e reescreve a história de Tingen se relaciona com os acontecimentos reais?
+- O que contém a carta com o mistério de Deus criado pelo Imperador [[Roselle Gustav]] prometida como paga a [[Qilangos]]?
+- Qual a origem da luva mágica [[Fome Rastejante]]?
+- Como [[Qilangos]] obteve um item com poderes equivalentes ao de um [[Seq 5 - Pastor|Pastor]]?
+- O que o professor [[Azik]] se lembrou ao obter a [[Fome Rastejante]] e por que sente já tê-la usado antes?
+- Como [[Azik]] conseguirá vedar a [[Fome Rastejante]] antes que ela consuma seu próprio portador?
+
+## Pessoas e Conspirações
+
 - Qual a entidade ou presença secreta com quem [[Leonard Mitchell]] conversa, e qual a natureza de sua singularidade pessoal que o faz se equiparar a Klein?
 - O que representam os delírios misteriosos ouvidos por [[Fors Wall]] durante as noites de lua cheia e que perigos acarretam à sua sanidade?
-- O que contém a carta com o mistério de Deus criado pelo Imperador [[Roselle Gustav]] prometida como paga a [[Qilangos]]?
 - Quem encomendou a [[Qilangos]] o assassinato do [[Duque Negan]] e por que a paga seria uma carta?
-- Por qual motivo o professor [[Azik]] matou o [[Qilangos|Contra-Almirante Furacão]] em [[Backlund]]?
-- O que o professor [[Azik]] se lembrou ao obter a [[Fome Rastejante]] e por que sente já tê-la usado antes?
-- Qual a origem da luva mágica [[Fome Rastejante]] e como Qilangos obteve um item com poderes equivalentes ao de um [[Seq 5 - Pastor|Pastor]]?
-- Como [[Azik]] conseguirá vedar a [[Fome Rastejante]] antes que ela consuma seu próprio portador?
 - Para onde fugiu a Instigadora [[Trissy]] (transformada em mulher) após saltar do trem a caminho de Backlund, agora que seu contato em Tingen, [[Madame Sharon]], foi eliminada?
 - Quem é o [[Senhor Z|Sr. Z]], destinatário das cartas de Sirius Arapis a quem foi prometido o massacre ritualístico dos habitantes de Tingen?
 - O líder da Reunião Secreta de Backlund, [[Sr. A]], é de fato um Oráculo da [[Ordem Aurora]]?

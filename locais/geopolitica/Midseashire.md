@@ -1,6 +1,6 @@
 ---
 tags:
-  - local
+  - local/condado
   - regiao/continente-norte
 aliases:
   - Midseashires

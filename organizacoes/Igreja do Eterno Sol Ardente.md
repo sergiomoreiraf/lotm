@@ -14,7 +14,7 @@ Desde a fundação da [[Império Intis|República Intis]], reprimiu a [[Igreja d
 
 Participou ativamente, junto à [[Família Sauron]] e aristocratas de Intis, da conspiração que resultou no assassinato de [[Roselle Gustav]] no ano de 1198 da [[Quinta Época]].
 
-## Doutrina e Caminhos
+## Funcionamento e Regras
 
 - Detém o [[Caminho do Sol]], cuja Sequência 9 é o [[Seq 9 - Bardo|Bardo]], a Sequência 8 o [[Seq 8 - Suplicante da Luz|Suplicante da Luz]], a Sequência 7 o [[Seq 7 - Sumo Sacerdote do Sol|Sumo Sacerdote do Sol]] e a Sequência 4 o [[Seq 4 - Sem Sombra|Sem Sombra]].
 - É uma das seitas ortodoxas mais antigas e disputa com a [[Igreja do Senhor das Tempestades]] há milhares de anos; [[Klein Moretti]] cogita que as duas igrejas tenham aprendido a Sequência inicial de seus caminhos uma com a outra.

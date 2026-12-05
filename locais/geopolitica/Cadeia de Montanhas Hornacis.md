@@ -1,6 +1,6 @@
 ---
 tags:
-  - local
+  - local/montanha
   - regiao/continente-norte
 aliases:
   - Cordilheira Hornacis
@@ -14,7 +14,7 @@ Uma grande cordilheira situada no [[Continente Norte]], integrando a fronteira n
 
 Abriga em seu cume mais elevado de seis mil metros de altitude a histórica [[Nação da Noite Eterna]].
 
-O pico principal é citado repetidamente ("Hornacis") pelo cadáver do [[Intruso do Quarto de Klein|Palhaço]] antes de desfalecer na sala de necropsia, motivando [[Dunn Smith]] a notificar os superiores da Igreja para possíveis investigações no local.
+O pico principal é citado repetidamente ("Hornacis") pelo cadáver do [[Palhaço da Ordem Secreta (Tingen)|Palhaço]] antes de desfalecer na sala de necropsia, motivando [[Dunn Smith]] a notificar os superiores da Igreja para possíveis investigações no local.
 
 Estudos do arqueólogo [[John Joseph]] e registros dos periódicos _Nova Arqueologia_ e _Sumário de Arqueologia_ revelam a presença de relíquias antigas (cúpulas altas e colunas de pedra) espalhadas pelas encostas e vales ao redor do pico principal. As ruínas aumentam de dimensão nas proximidades do topo, contudo o próprio cume carece de qualquer construção humana, desafiando hipóteses de palácios ou salões sacrificiais no pico.
 

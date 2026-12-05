@@ -17,4 +17,4 @@ A mansão do [[Visconde Glaint]] situada no Burgo Imperatriz, em [[Backlund]], c
 
 - [[Visconde Glaint]] (proprietário)
 - [[Audrey Hall]] (frequentadora)
-- [[Annie]] (criada pessoal de Audrey Hall)
+- [[Annie]] (criada pessoal de [[Audrey Hall]])

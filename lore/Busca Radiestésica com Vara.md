@@ -7,7 +7,7 @@ tags:
 
 A **busca radiestésica com vara** é um método prático de adivinhação que permite determinar a localização física de pessoas ou objetos perdidos ou ocultos.
 
-## Método e Funcionamento
+## Funcionamento
 
 A técnica tradicionalmente exige o uso de duas varas de radiestesia feitas de madeira, metal ou de uma combinação de ambos. As varas possuem formato de fios retos metálicos com uma ponta afilada e uma empunhadura mais curta.
 

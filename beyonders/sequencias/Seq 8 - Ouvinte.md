@@ -8,7 +8,7 @@ aliases:
 
 # Seq 8 - Ouvinte
 
-A Sequência 8 detida pela [[Ordem Aurora]]. Considerada uma classe aterrorizante entre os Beyonders. Na [[Cidade de Prata]], o mesmo degrau da cadeia é designado como Sussurro.
+A Sequência 8 do [[Caminho do Suplicante de Segredos]], detida pela [[Ordem Aurora]]. Considerada uma classe aterrorizante entre os Beyonders. Na [[Cidade de Prata]], o mesmo degrau da cadeia é designado como Sussurro.
 
 ## Poderes Conhecidos
 

@@ -7,8 +7,9 @@ tags:
 
 Padrão de distribuição de poções Beyonder praticado pelas Sete Igrejas Maiores, registrado por [[Roselle Gustav]] em seu diário.
 
-## Regras Observadas
+## Funcionamento
 
+- **Ingresso:** as igrejas oficiais aceitam ingressantes que desejam se tornar Beyonders.
 - **Sequências baixas e médias:** as igrejas fornecem os ingredientes principais a quem consegue avançar, compartilham as fórmulas e demonstram o processo de preparo, explicando ainda se algum ritual é necessário.
 - **Sequências superiores:** as igrejas fornecem apenas a poção pronta aos que estão avançando.
 

@@ -19,7 +19,7 @@ Uma poção de Sequência 8 do [[Caminho do Espectador]].
 - **Leitura Profunda:** A observação se aprofunda na aura, no Corpo Etérico ou em outros domínios misteriosos.
 - **Telepatia:** A combinação de suas habilidades permite entender com precisão os pensamentos de uma pessoa como se lesse sua mente, tornando difícil esconder segredos.
 
-## Obtenção e Registro
+## Observações
 
 - A fórmula é mantida nos arquivos da [[Cidade de Prata]], preservada desde a época das guerras entre o [[Rei Gigante]] e a raça dos Dragões. [[Derrick Berg]] comprometeu-se a obtê-la no [[Clube de Tarô]] para entregá-la a [[Audrey Hall|Justiça]].
 - A versão da Cidade de Prata foi obtida por Derrick no mercado negro local e conferida por [[Klein Moretti]] por adivinhação e comparação com a fórmula dos [[Alquimistas da Psicologia]], que traduziu os nomes antigos dos ingredientes principais (Fantasma Netherdrake e Coelho Espectro Parcial) para os nomes correntes.

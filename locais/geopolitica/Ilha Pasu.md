@@ -1,6 +1,6 @@
 ---
 tags:
-  - local
+  - local/ilha
   - regiao/continente-norte
 ---
 

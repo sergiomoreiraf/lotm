@@ -5,14 +5,25 @@ tags:
 
 # Seq X - [Nome]
 
-<!-- Descrição da sequência: qual o nível que ocupa no caminho, breve contexto de como foi descoberta ou mencionada. -->
+<!-- Descrição da sequência: nível, caminho a que pertence (sempre com link [[Caminho ...]]) e contexto de descoberta. -->
 
 ## Ingredientes da Poção
 
-- **Principal:** <!-- Lista de ingredientes principais. -->
-- **Complementares:** <!-- Lista de ingredientes complementares (se conhecidos). -->
+- **Principais:** <!-- Ingredientes principais (omitir a seção se desconhecidos). -->
+- **Suplementares:** <!-- Ingredientes suplementares (omitir a seção se desconhecidos). -->
 
 ## Poderes Conhecidos
 
-- <!-- Poder 1 — descrição rápida e atômica. -->
-- <!-- Poder 2 — descrição rápida e atômica. -->
+- <!-- Poder — descrição rápida e atômica. -->
+
+## Regras de Conduta
+
+- <!-- Atuação, máximas e comportamentos que ajudam a digerir a poção. Omitir se não houver. -->
+
+## Beyonders Conhecidos
+
+- [[Personagem]] — <!-- Classe, papel ou contexto. Omitir se não houver. -->
+
+## Observações
+
+- <!-- Obtenção e registro da fórmula, evolução da sequência e curiosidades. Omitir se não houver. -->

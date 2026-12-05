@@ -2,8 +2,6 @@
 tags:
   - local/bairro
   - regiao/continente-norte
-aliases:
-  - Burgo Richeux
 ---
 
 # Burgo Richeux

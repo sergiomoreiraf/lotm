@@ -14,7 +14,7 @@ A Sequência 7 do [[Caminho do Assassino]] que avança a partir de [[Seq 8 - Ins
 - **Principais:** cada gota de [[Sangue de Peixe Demoníaco do Abismo|sangue de um Peixe Demoníaco do Abismo]] e um [[Ovo de Ágata Pavão]].
 - **Suplementares:** 80 ml de água purificada, cinco gotas de [[Essência de Erva-do-mato|Essência de Erva-do-mato]], 3 [[Escamas de Lagarto das Sombras]] e 10 gotas de [[Essência de Narciso]].
 
-## Habilidades e Características
+## Poderes Conhecidos
 
 - **Transição de Gênero:** O avanço transforma o Beyonder em uma mulher para se aproximar da [[Demônia Primordial]], tornando-o uma Bruxa de aparência e charme substancialmente aprimorados.
 - **Invisibilidade e Substitutos:** Concede a capacidade de ficar invisível e de usar substitutos.

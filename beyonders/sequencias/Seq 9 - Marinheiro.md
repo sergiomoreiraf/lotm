@@ -5,7 +5,7 @@ tags:
 
 # Seq 9 - Marinheiro
 
-Uma poção de Sequência 9 que concede habilidades extraordinárias de navegação, natação e sobrevivência na água. Anteriormente denominada Guardião dos Mares do Senhor das Tempestades.
+Uma poção de Sequência 9 do [[Caminho do Marinheiro]] que concede habilidades extraordinárias de navegação, natação e sobrevivência na água. Anteriormente denominada Guardião dos Mares do Senhor das Tempestades.
 
 ## Poderes Conhecidos
 

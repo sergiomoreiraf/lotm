@@ -45,6 +45,7 @@ Para cada subnota a ser arquivada (em ordem):
 1. Garantir que a subpasta `archived/` exista dentro do diretório do personagem (ex: `personagens/[nome-da-pasta]/archived/`).
 2. Mover fisicamente os arquivos das subnotas arquivadas da pasta ativa para a pasta `archived/`.
 3. **Não alterar o nome do arquivo.** O Obsidian continuará resolvendo `[[Subnota]]` pelo nome do arquivo.
+4. **Checar nome único antes de mover:** rode `scripts/check-name.sh "<Título>"`. Se já existir nota homônima fora da pasta do personagem, interrompa e corrija na origem (renomeie a subnota com o sufixo do personagem e atualize os links do MOC) antes de arquivar — mover um homônimo tornaria os links ambíguos.
 
 ### 5. Criar ou Atualizar a MOC Arquivada
 
@@ -74,5 +75,7 @@ Após executar a migração/arquivamento, o agente DEVE verificar mentalmente:
 - [ ] **MOC Arquivada atualizada:** A MOC Arquivada possui todas as notas arquivadas listadas em ordem em `## Eventos Arquivados` com seus resumos condensados e a tag `#personagem/moc/arquivado`.
 - [ ] **Link para MOC Arquivada:** A MOC Principal no final contém o link `[[[Nome] (Arquivado)|Ver Eventos Arquivados]]`.
 - [ ] **Nomes preservados:** Os nomes dos arquivos das subnotas não foram alterados ao serem movidos.
+- [ ] **Nomes únicos:** cada subnota movida passou por `scripts/check-name.sh` e não colide com notas de outros personagens.
 - [ ] **Sem marcadores de capítulo:** Nenhum resumo gerado contém "Capítulo X:" ou termos similares.
 - [ ] **Links externos intactos:** Nenhum link `[[Subnota]]` em outras notas foi quebrado.
+- [ ] **Última ativa sob o limite:** `scripts/check-size.sh "<Última Subnota>"` retorna exit 0; se retornar 1, divida a nota antes de arquivar (a última ativa é a que fica).

@@ -7,7 +7,7 @@ tags:
 
 A **Visão Espiritual** é uma das habilidades mais comuns, fáceis de entender e úteis do misticismo. Ela permite que um indivíduo perceba a espiritualidade e as partes não físicas dos seres vivos e do ambiente.
 
-## Funcionamento e Efeitos
+## Funcionamento
 
 A técnica é ativada através da Cogitação e de foco visual, permitindo ver espectros, corpos espirituais e auras. Quando ativa, pode causar alterações físicas temporárias no usuário, como o escurecimento profundo das pupilas.
 
@@ -23,8 +23,8 @@ A técnica é ativada através da Cogitação e de foco visual, permitindo ver e
 
 De acordo com a teoria dominante do misticismo, a parte não física do ser humano é dividida em quatro níveis:
 
-- **Corpo Espiritual:** O núcleo da espiritualidade básica presente em todas as criaturas biológicas. É o foco de evolução para o caminho de [[Seq 9 - Espreitador de Mistérios|Espreitador de Mistérios]].
-- **Projeção Astral:** O meio de comunicação com o mundo espiritual e o espaço estelar. Reflete as emoções e ambições, sendo a fonte para rituais de adivinhação. Beyonders de caminhos como [[Seq 9 - Vidente|Vidente]] e [[Seq 9 - Espreitador de Mistérios|Espreitador de Mistérios]] podem alcançar um nível onde conseguem enxergar a Projeção Astral de outros.
+- **Corpo Espiritual:** O núcleo da espiritualidade básica presente em todas as criaturas biológicas. Ver [[Corpo Espiritual]].
+- **Projeção Astral:** O meio de comunicação com o mundo espiritual e o espaço estelar, refletindo emoções e ambições. Ver [[Projeção Astral]].
 - **Corpo do Coração e da Mente:** A conexão com o cérebro físico que manifesta habilidades de inferência, observação e análise.
 - **Corpo Etérico:** A camada mais externa ligada à energia vital e ao corpo físico. A aura visível na Visão Espiritual é um fenômeno externo deste corpo.
 

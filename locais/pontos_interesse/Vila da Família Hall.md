@@ -15,4 +15,4 @@ Uma luxuosa residência localizada no Burgo Imperatriz em [[Backlund]], capital 
 ## Proprietários e Frequentadores
 
 - [[Audrey Hall]] (moradora)
-- Pai de Audrey Hall (proprietário, conde da família Hall)
+- Pai de [[Audrey Hall]] (proprietário, conde da família Hall)

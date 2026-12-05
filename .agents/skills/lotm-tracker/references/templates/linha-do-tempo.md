@@ -7,6 +7,6 @@ tags:
 
 <!-- Cronologia geral dos eventos históricos documentados ao longo da leitura. -->
 
-## [Era ou Período]
+## [[Era ou Período]]
 
-- **[Ano]:** <!-- Descrição do evento ocorrido, com links para as notas de eras, eventos ou personagens envolvidos. -->
+- **[[Evento]]:** <!-- Descrição do evento ocorrido, com links para personagens e locais envolvidos. -->

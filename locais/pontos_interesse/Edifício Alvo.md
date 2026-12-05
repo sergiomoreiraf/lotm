@@ -8,6 +8,12 @@ tags:
 
 Um prédio de dois andares azul-acinzentado situado no sudoeste do [[Burgo Oeste]], em [[Cidade Tingen]], a pouca distância do [[Rio Tussock]]. É cercado por alguns metros de solo marrom sem vegetação ou flores e possui um jardim sombrio em ruínas. As janelas do primeiro andar permanecem trancadas e cobertas por cortinas escuras.
 
+## Estrutura e Funcionamento
+
+- O altar do primeiro andar era uma mesa redonda com uma [[Estatueta de Osso]] de uma divindade ao centro, cercada por bonecos grosseiros com nomes e informações de pessoas e por três velas de chama verde-amarelada que resistiam ao vento frio.
+- Durante a cerimônia, figuras transparentes e sem forma andavam em transe pelo andar, com um vento frio capaz de entorpecer até um Beyonder de Sequência 9.
+- Os bonecos traziam nomes e informações de sobreviventes da tragédia do navio Alfalfa em [[Cidade Tingen]], como [[Joyce Meyer]], visados pela maldição dentro do alcance do ritual.
+
 ## Eventos no Local
 
 - É visto por [[Klein Moretti]] em sua adivinhação sobre a posição do [[Altar de Sacrifício]] e reconhecido por ele ao passar de carruagem com [[Frye]] e [[Leonard Mitchell]].

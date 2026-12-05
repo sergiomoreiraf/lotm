@@ -1,6 +1,6 @@
 ---
 tags:
-  - historia/marco
+  - historia/conflito
 ---
 
 # Morte de Qilangos

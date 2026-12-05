@@ -13,6 +13,6 @@ Nota que as alucinações auditivas e visuais durante a Cogitação e a [[Visão
 
 Conduz reuniões do [[Clube de Tarô]] avaliando a proposta de [[Audrey Hall|Justiça]] de observar dois Beyonders de Sequência 9 para potencial recrutamento e planeja antecipar a obtenção da fórmula de [[Seq 8 - Telepata|Telepata]] com [[Daxter Guderian]].
 
-É interceptado na saída do treino por [[Leonard Mitchell]] em uma carruagem e recebe o relatório policial apontando que a taxa de mortalidade em [[Cidade Tingen]] quintuplicou nas últimas duas semanas, integrando sua primeira missão em grupo ao lado de Leonard e [[Frye]] na [[Cidade Tingen|Rua da Cruz de Ferro]].
+É interceptado na saída do treino por [[Leonard Mitchell]] em uma carruagem e recebe o relatório policial apontando que a taxa de mortalidade em [[Cidade Tingen]] quintuplicou nas últimas duas semanas, integrando sua primeira missão em grupo ao lado de Leonard e [[Frye]] na Rua da Cruz de Ferro.
 
 Investiga com [[Leonard Mitchell]] e [[Frye]] a morte da [[Sra. Lauwis]] na Rua Inferior, realizando uma adivinhação com moeda que confirma a presença de fatores sobrenaturais no incidente, apesar do exame físico indicar ataque cardíaco.

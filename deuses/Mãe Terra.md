@@ -16,4 +16,4 @@ Uma das sete divindades ortodoxas do [[Continente Norte]].
 
 ## Relações Divinas
 
-- De acordo com as lendas da [[Terceira Época]], desceu sobre o mundo e protegeu os humanos do [[Terceira Época|Cataclismo]] junto com a [[Deusa da Noite Eterna]], o [[Deus do Combate]], o [[Senhor das Tempestades]], o [[Eterno Sol Ardente]] e o [[Deus do Conhecimento e da Sabedoria]].
+- De acordo com as lendas da [[Terceira Época]], desceu sobre o mundo durante o [[Terceira Época|Cataclismo]] e auxiliou a humanidade a sobreviver junto com a [[Deusa da Noite Eterna]], o [[Deus do Combate]], o [[Senhor das Tempestades]], o [[Eterno Sol Ardente]] e o [[Deus do Conhecimento e da Sabedoria]].

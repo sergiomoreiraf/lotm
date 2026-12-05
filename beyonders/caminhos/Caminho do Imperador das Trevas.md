@@ -11,6 +11,6 @@ Caminho Beyonder da [[Quarta Época]] associado ao [[Império Solomon]], cujos g
 
 - [[Seq 9 - Advogado]] — Sequência inicial que concede eloquência, pensamento lógico e habilidade para explorar as falhas e fraquezas de um oponente.
 
-## Relações e Simbolismo
+## Observações
 
 - **Candidato a Sinônimo de Guerra:** [[Klein Moretti]] considera este caminho uma possibilidade por acreditar que seu desenvolvimento faça uso de regras e caminhe na sombra da ordem, da qual a guerra também faria parte.

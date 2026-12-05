@@ -13,6 +13,6 @@ Variante de [[Magia Ritualística]] empregada na confecção de amuletos, na qua
 - **Encantamento:** recitado no [[Hermes|antigo Hermes]] para que a prece contorne a divindade e se dirija ao item sagrado, que atua como receptáculo do poder transferido. O prefixo "sangue do [[Eterno Sol Ardente]]" dispensa a resposta direta do deus; sem ele, o ritual exigiria a atenção da divindade, com risco de reconhecer o praticante.
 - **Risco:** como o procedimento desvia poder de uma divindade, não é possível prever o sucesso por adivinhação prévia, e o conjurador precisa lidar diretamente com a divindade durante a execução.
 
-## Registros de Uso
+## Usos e Aparições de Uso
 
 - [[Klein Moretti]] aplica o método na [[Catedral de Morse]] para confeccionar dois [[Amuleto do Sol Ardente|Amuletos do Sol Ardente]] a partir do [[Artefato Selado 3-0782|Emblema Sagrado do Sol Mutante]], usando óleo essencial do sol de girassóis de borda negra, dourada e branca, pó de cidra dourada com dedos e pó de alecrim, e gravando nas fatias de ouro os símbolos, números de caminho, características mágicas e encantamentos com uma faca de trinchar.

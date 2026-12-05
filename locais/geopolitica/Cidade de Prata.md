@@ -13,10 +13,15 @@ Cidade do [[Povo das Trevas]], situada em uma terra sem sol, lua ou estrelas, on
 
 - Os habitantes caminham iluminados pelos relâmpagos; as poucas horas em que o clarão cessa são consideradas a verdadeira noite das lendas, quando velas são acesas em lanternas no topo de pilares de pedra para afastar a escuridão e alertar sobre monstros.
 - O tempo é medido de forma confusa: chamam de "dia" os períodos de relâmpagos frequentes e de "noite" quando eles diminuem, e a contagem é registrada por uma longa fila de chefes.
-- Seus mortos se transformam em espíritos malignos, de modo que um membro da família deve tirar a vida dos moribundos para impedir a transformação; a única forma conhecida de impedir o surgimento de um espírito maligno é que a pessoa seja morta por alguém de sua própria linhagem.
-- Possui necrotério, e nele o corpo do moribundo é apresentado em um caixão diante de uma espada de prata embutida em uma placa de pedra.
+- Seus mortos se transformam em espíritos malignos; a maldição e os costumes funerários estão detalhados em [[Povo das Trevas]].
 - Entre seus livros consta a declaração de que não se pode olhar diretamente para Deus.
 - As aulas de educação geral ensinam o [[Método de Atuação]]; segundo o que é claramente dito nelas, o único ponto-chave do método é lembrar que se está apenas atuando.
+
+- A cadeia controlada pela cidade é o [[Caminho do Gigante]], também chamado caminho da sequência do Guerreiro do Sangue Divino; parte das fórmulas foi obtida ao matar monstros e explorar cidades destruídas, deixando a cadeia incompleta. Os detalhes da cadeia e do conselho estão em [[Caminho do Gigante]] e [[Conselho de Seis Membros]].
+- Preservou também as fórmulas de Sequência 9 ([[Seq 9 - Espectador|Espectador]]), Sequência 8 ([[Seq 8 - Telepata|Telepata]]) e Sequência 7 ([[Seq 7 - Psiquiatra|Analista de Psique]]) do [[Caminho do Espectador]], herdadas dos confrontos ancestrais entre o [[Rei Gigante]] e a raça dos Dragões.
+- Seus Beyonders se transformam em espíritos malignos após a morte, como qualquer plebeu, mas o espírito de um Beyonder é mais estranho, aterrorizante e difícil de lidar.
+- Segundo suspeita de [[Klein Moretti]], a Sequência mais alta existente na cidade é a Sequência 4, o que limitaria a progressão de seus Beyonders pela escassez de ingredientes.
+- Segundo a crença local, quando havia um Sol brilhando sobre a terra nenhuma maldição era encontrada.
 
 ## História
 
@@ -26,14 +31,6 @@ Cidade do [[Povo das Trevas]], situada em uma terra sem sol, lua ou estrelas, on
 - Nas primeiras décadas as plantas não cresciam e faltava comida; a população caiu drasticamente até o encontro da [[Grama-de-Cara-Preta]], tida como a intervenção final do magnífico Deus. O povo persiste na escuridão há 2.582 anos.
 - Desde então é governada por um [[Conselho de Seis Membros]], que passou a formar tropas de elite para explorar a escuridão quando a população e o número de Beyonders voltaram a crescer; as tropas já exploraram todo o território original e as cidades próximas e avançam rumo às profundezas mais escuras.
 - Na fronteira foram encontradas cidades de estilo arquitetônico estranho, destruídas em algum momento, tidas como santuários de outros humanos remanescentes que também perderam para as [[Coisas das Trevas]].
-
-## Caminho Beyonder
-
-- A cadeia controlada pela cidade é o [[Caminho do Gigante]], também conhecido como caminho da sequência do Guerreiro do Sangue Divino; parte das fórmulas foi obtida ao matar certos monstros e explorar as cidades destruídas, deixando os caminhos da Sequência incompletos.
-- Preservou também as fórmulas de Sequência 9 ([[Seq 9 - Espectador|Espectador]]), Sequência 8 ([[Seq 8 - Telepata|Telepata]]) e Sequência 7 ([[Seq 7 - Psiquiatra|Analista de Psique]]) do [[Caminho do Espectador]], herdadas dos confrontos ancestrais entre o [[Rei Gigante]] e a raça dos Dragões.
-- Seus Beyonders se transformam em espíritos malignos após a morte, como qualquer plebeu, mas o espírito de um Beyonder é mais estranho, aterrorizante e difícil de lidar.
-- Segundo suspeita de [[Klein Moretti]], a Sequência mais alta existente na cidade é a Sequência 4, o que limitaria a progressão de seus Beyonders pela escassez de ingredientes.
-- Segundo a crença local, quando havia um Sol brilhando sobre a terra nenhuma maldição era encontrada.
 
 ## Evolução narrativa
 

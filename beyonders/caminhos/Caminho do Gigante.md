@@ -19,7 +19,7 @@ O caminho Beyonder controlado pelo [[Conselho de Seis Membros]] da [[Cidade de P
 - [[Seq 5 - Guardião]] — Sequência 5.
 - [[Seq 4 - Caçador de Demônios]] — Sequência 4, cujo nome é de conhecimento exclusivo dos anciãos do conselho.
 
-## Dinâmicas e Operações
+## Observações
 
 - **Cadeia Incompleta:** Parte das fórmulas foi obtida ao matar certos monstros e ao explorar cidades destruídas pelas [[Coisas das Trevas]], de modo que os caminhos da Sequência estão incompletos.
 - **Paralelo com o Continente Norte:** [[Klein Moretti]] observa que os nomes que conhece para a cadeia da [[Igreja do Deus do Combate]] — Sequência 9: Guerreiro, Sequência 8: Pugilista e Sequência 7: Mestre das Armas — são muito semelhantes aos deste caminho, e suspeita que a Sequência completa dominada por aquela igreja seja o caminho do Gigante, com os nomes variando entre os tempos antigos e os atuais.

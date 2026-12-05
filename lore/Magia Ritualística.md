@@ -7,7 +7,7 @@ tags:
 
 A magia ritualística é a prática de canalizar e direcionar espiritualidade por meio de símbolos, essências e rituais para obter efeitos de misticismo ou auxílio de forças superiores.
 
-## Princípios e Regras
+## Funcionamento
 
 - **Diferença de Capacidade:** Beyonders de baixa sequência não possuem força mística suficiente para gerar grandes efeitos sozinhos, dependendo da busca de poder externo. É estritamente exigido que apelem apenas a divindades ortodoxas (como a [[Deusa da Noite Eterna]] ou o [[Senhor das Tempestades]]), sob o risco de caírem no abismo ao tentarem contatar existências desconhecidas.
 - **Astromancia e Facilidades:** Pessoas comuns precisam seguir rigorosamente datas e horários baseados na astromancia (como rituais da Deusa durante o governo lunar). Beyonders com alta percepção espiritual e projeção astral podem ignorar tais calendários, embora segui-los aumente a chance de sucesso.

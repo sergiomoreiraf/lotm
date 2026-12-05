@@ -5,7 +5,7 @@ tags:
 
 # Caminho do Eremita
 
-Um dos vinte e dois caminhos Beyonder do divino.
+Um dos caminhos Beyonder do divino.
 
 ## Sequências Descobertas
 

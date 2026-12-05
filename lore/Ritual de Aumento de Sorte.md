@@ -7,7 +7,7 @@ tags:
 
 Um ritual místico de origem chinesa da Terra, encontrado por Zhou Mingrui em um livro antigo de adivinhação. É a suposta causa de sua transmigração para o corpo de [[Klein Moretti]].
 
-## Funcionamento e Regras
+## Funcionamento
 
 - **Preparação:** Posicionar quatro porções de alimentos básicos nos quatro cantos do quarto.
 - **Execução:** Ficar de pé no centro do quarto e caminhar quatro passos no sentido anti-horário para formar um quadrado. A cada passo, deve-se entoar uma oração específica.

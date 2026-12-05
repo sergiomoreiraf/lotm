@@ -19,9 +19,9 @@ Retorna de sua viagem de negócios e comemora o novo emprego de Klein. Ironiza o
 
 Planeja negociar a rescisão do contrato de aluguel atual com o senhorio Sr. Franky para buscar uma residência melhor para a família. Comemora a contratação de Klein em um jantar e estuda contabilidade durante a noite.
 
-Acompanha seus irmãos na busca por uma nova residência e explica as dinâmicas sociais e financeiras das companhias de melhoria habitacional de Tingen. Orienta a inspeção de uma casa geminada na [[Cidade Tingen|Rua Daffodil]].
+Acompanha seus irmãos na busca por uma nova residência e explica as dinâmicas sociais e financeiras das companhias de melhoria habitacional de Tingen. Orienta a inspeção de uma casa geminada na Rua Daffodil.
 
-Negocia a redução do aluguel da casa na [[Cidade Tingen|Rua Daffodil]] e a rescisão amigável do contrato de aluguel anterior com o senhorio Franky, realizando a mudança com a família.
+Negocia a redução do aluguel da casa na Rua Daffodil e a rescisão amigável do contrato de aluguel anterior com o senhorio Franky, realizando a mudança com a família.
 
 Recebe de Klein um bônus de cinco libras e decide comprar livros de contabilidade para estudar e almejar um aumento salarial nos próximos anos. Explica aos irmãos a dinâmica social das visitas formais e informais da classe média.
 
@@ -45,7 +45,7 @@ Ao retornar do trabalho, comenta com [[Klein Moretti]] que agora entende o preç
 
 Prepara o jantar da família e, diante da proposta de contratar uma criada, recomenda recorrer à [[Associação de Assistência aos Servidores Familiares de Tingen]], elogiando sua experiência e seus recursos no ramo.
 
-Acompanha os irmãos e [[Elizabeth]] à agência na [[Cidade Tingen|Rua Champagne]], onde atua como porta-voz da família, apresenta os critérios de [[Melissa Moretti]], contorna a limitação culinária das candidatas e negocia a redução da taxa de comissão de duas semanas para uma semana de salário das selecionadas para o teste prático.
+Acompanha os irmãos e [[Elizabeth]] à agência na Rua Champagne, onde atua como porta-voz da família, apresenta os critérios de [[Melissa Moretti]], contorna a limitação culinária das candidatas e negocia a redução da taxa de comissão de duas semanas para uma semana de salário das selecionadas para o teste prático.
 
 Escolhe com Melissa a criada [[Bela]], de salário semanal de cinco soli, por sua disposição, pelo desejo de aprender a cozinhar e por ser crente da [[Deusa da Noite Eterna]], ao contrário das outras candidatas, seguidoras do [[Senhor das Tempestades]].
 

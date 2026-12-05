@@ -10,7 +10,7 @@
 #   scripts/new-note.sh resumo <numero> "<título do capítulo>"
 #
 # Tipos: personagem, personagem-moc, personagem-moc-arquivado, artefato,
-#        organizacao, deus, local-geopolitico, ponto-de-interesse, lore,
+#        navio, organizacao, deus, local-geopolitico, ponto-de-interesse, lore,
 #        caminho, sequencia, ingrediente, era, evento, resumo
 #
 # Nunca sobrescreve arquivo existente. Código de saída: 0 = criado, 1 = existe,
@@ -36,6 +36,7 @@ case "$TYPE" in
   personagem-moc)            DIR="personagens" ;;
   personagem-moc-arquivado)  DIR="personagens" ;;
   artefato)                  DIR="artefatos" ;;
+  navio)                     DIR="navios" ;;
   organizacao)               DIR="organizacoes" ;;
   deus)                      DIR="deuses" ;;
   local-geopolitico)         DIR="locais/geopolitica" ;;
@@ -49,7 +50,7 @@ case "$TYPE" in
   resumo)                    DIR="resumos" ;;
   *)
     echo "tipo inválido: $TYPE" >&2
-    echo "tipos: personagem, personagem-moc, personagem-moc-arquivado, artefato, organizacao, deus, local-geopolitico, ponto-de-interesse, lore, caminho, sequencia, ingrediente, era, evento, resumo" >&2
+    echo "tipos: personagem, personagem-moc, personagem-moc-arquivado, artefato, navio, organizacao, deus, local-geopolitico, ponto-de-interesse, lore, caminho, sequencia, ingrediente, era, evento, resumo" >&2
     exit 2
     ;;
 esac
@@ -75,6 +76,14 @@ fi
 TARGET="$VAULT/$REL"
 if [ -e "$TARGET" ]; then
   echo "JÁ EXISTE (nada foi escrito): $REL" >&2
+  exit 1
+fi
+
+BASE="$(basename "$REL" .md)"
+if ! CHECK_OUT="$("$SCRIPT_DIR/check-name.sh" "$BASE" --exclude "$REL" 2>&1)"; then
+  echo "JÁ EXISTE nota com este nome no cofre (nomes são únicos):" >&2
+  printf '%s\n' "$CHECK_OUT" >&2
+  echo "Escolha um nome distinto; para arcos compartilhados, sufixe com o personagem (ex: \"A Purificação de Morse (Klein)\")." >&2
   exit 1
 fi
 

@@ -15,7 +15,7 @@ Segundo os registros confidenciais dos [[Falcões Noturnos]], as manifestações
 - **Sombras e Espectros:** Manifestações espirituais de nível intermediário dotadas de maior densidade e agressividade.
 - **Espíritos Malignos:** As criaturas anímicas mais temíveis e difíceis de combater, com os espécimes mais aterradores alcançando poder comparável ao de Beyonders de alta sequência.
 
-## Referências e Usos
+## Usos e Aparições
 
 - É explorado por Beyonders da Sequência [[Seq 9 - Vidente|Vidente]] em adivinhações simplificadas via [[Cogitação]].
 - Pode ser acessado diretamente por meio de certos artefatos místicos, como a [[Pulseira Mística de Fors]], onde o viajante visualiza formas indescritíveis, entidades transparentes e esplendores coloridos dotados de conhecimento ao atravessar o plano para teletransporte.

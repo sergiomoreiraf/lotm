@@ -10,7 +10,7 @@ Uma organização antiga de misticismo que persistia em preceitos morais rígido
 
 ## Evolução narrativa
 
-Mencionada por [[Dunn Smith]] como a fonte original das fórmulas obtidas pela Igreja para a sequência [[Seq 9 - Espreitador de Mistérios|Espreitador de Mistérios]].
+É apontada por [[Dunn Smith]] como a fonte original das fórmulas obtidas pela Igreja para a sequência [[Seq 9 - Espreitador de Mistérios|Espreitador de Mistérios]].
 
 Forneceu a sequência incompleta de [[Seq 9 - Espreitador de Mistérios|Espreitador de Mistérios]] à [[Igreja do Deus do Vapor e da Maquinaria|Igreja do Deus do Artesanato]], conforme revelado no diário do Imperador [[Roselle Gustav]].
 

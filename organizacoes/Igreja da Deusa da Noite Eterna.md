@@ -10,7 +10,7 @@ Uma das grandes igrejas ortodoxas do [[Reino Loen]], dedicada à adoração da [
 
 ## Evolução narrativa
 
-Mencionada como uma das igrejas oficiais onde ingressantes podem se tornar Beyonders. Historicamente, foi responsável pela destruição da [[Família Antigonus]] entre o final da [[Quarta Época]] e o início da época atual.
+Historicamente, foi responsável pela destruição da [[Família Antigonus]] entre o final da [[Quarta Época]] e o início da época atual.
  
 Possui quase três mil anos de história documentada. Torna-se alvo de suspeitas de [[Klein Moretti]] pela retenção e possível ocultação deliberada do [[Método de Atuação]] e das fórmulas superiores do [[Caminho do Vidente]] obtidas após a aniquilação da [[Família Antigonus]].
 
@@ -25,3 +25,4 @@ A cúpula conhece a [[Lei da Indestrutibilidade das Características Beyonder]],
 ## Estrutura e Hierarquia
 
 - [[Falcões Noturnos]] — Divisão interna de execução e segurança composta por Beyonders.
+- **Cúpula do clero:** treze arcebispos e nove diáconos de alto escalão no topo da hierarquia respondem diretamente à Deusa da Noite Eterna e são ordenados apenas pelo Papa; parte deles permanece abaixo da [[Semideus|Sequência 4]].

@@ -31,5 +31,5 @@ Procura [[Klein Moretti]] na [[Residência da Família Moretti|Rua Daffodil, 2]]
 
 ### Apoio à Família Moretti
 
-Visita a [[Residência da Família Moretti]] para ajudar [[Melissa Moretti]] na contratação de uma criada doméstica, compartilhando a experiência de sua própria residência abastada. Acompanha os irmãos Moretti à [[Associação de Assistência aos Servidores Familiares de Tingen]] na [[Cidade Tingen|Rua Champagne]] e diverte-se ao ouvir de [[Klein Moretti]] a proposta de usar radiestesia por pêndulo para eliminar as candidatas nos registros.
+Visita a [[Residência da Família Moretti]] para ajudar [[Melissa Moretti]] na contratação de uma criada doméstica, compartilhando a experiência de sua própria residência abastada. Acompanha os irmãos Moretti à [[Associação de Assistência aos Servidores Familiares de Tingen]] na Rua Champagne e diverte-se ao ouvir de [[Klein Moretti]] a proposta de usar radiestesia por pêndulo para eliminar as candidatas nos registros.
 

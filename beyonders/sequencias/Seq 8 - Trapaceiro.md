@@ -12,4 +12,4 @@ A poção de Sequência 8 do [[Caminho do Saqueador]].
 
 ## Poderes Conhecidos
 
-- **Fraude:** Descobrido em investigações de fraude. O Beyonder se diverte com a trapaça.
+- **Fraude:** O Beyonder se diverte com a trapaça; a classe foi revelada em investigações de fraude.

@@ -9,4 +9,4 @@ tags:
 
 ## Marcos Históricos da Era
 
-- <!-- [[Evento]] — Breve descrição do marco histórico. -->
+- <!-- [[Evento]] — Apenas eventos e fatos datados da época (guerras, leis, catástrofes, fundações), nunca entidades isoladas. -->

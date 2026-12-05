@@ -6,7 +6,7 @@ tags:
 
 # Associação de Assistência aos Servidores Familiares de Tingen
 
-Uma instituição situada na [[Cidade Tingen|Rua Champagne]], na [[Cidade Tingen]], dedicada à intermediação e ao treinamento básico de serviçais e criadas domésticas. Financiada conjuntamente por organizações beneficentes e por comissões cobradas dos empregadores, mantém registros detalhados das candidatas para otimizar contratações.
+Uma instituição situada na Rua Champagne, na [[Cidade Tingen]], dedicada à intermediação e ao treinamento básico de serviçais e criadas domésticas. Financiada conjuntamente por organizações beneficentes e por comissões cobradas dos empregadores, mantém registros detalhados das candidatas para otimizar contratações.
 
 ## Eventos no Local
 

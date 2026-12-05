@@ -10,4 +10,4 @@ Um condado localizado no [[Reino Loen]], pertencente ao [[Continente Norte]]. É
 
 ## Evolução narrativa
 
-Mencionado como a região onde atua a mais renomada especialista em mediunidade espiritual e como local de origem de Klein Moretti.
+É a região onde atua a mais renomada especialista em mediunidade espiritual e o local de origem de [[Klein Moretti]].

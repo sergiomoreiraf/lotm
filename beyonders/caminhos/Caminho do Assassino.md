@@ -18,7 +18,7 @@ Também é designado como caminho da Demônia por [[Klein Moretti]], que suspeit
 - [[Seq 7 - Bruxa]] — Sequência que concede poderes místicos e provoca a transição de gênero do Beyonder para o sexo feminino.
 - [[Seq 6 - Prazer]] — Sequência que intensifica a beleza e a sedução, permite produzir fios semelhantes aos de uma aranha e aprimora as habilidades de Bruxa.
 
-## Relações e Simbolismo
+## Observações
 
 - **Destruição e Calamidade:** A doutrina da [[Seita Demoníaca]] associa este caminho ao simbolismo de destruição e calamidade, exclusivo do sexo feminino após o avanço a [[Seq 7 - Bruxa|Bruxa]].
 - **Caminho Correlato:** Revelado em ensinamentos internos da seita que os homens são sinônimo de guerra e pertencem a um caminho semelhante a este.

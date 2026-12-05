@@ -10,6 +10,7 @@ A Companhia de Segurança Espinho Negro é uma empresa de segurança privada loc
 
 ## Eventos no Local
 
+- Recebe a visita de um [[Homem de Meia Cartola|cliente misterioso]] encharcado pela chuva de sexta-feira, que deseja submeter uma missão privada à agência.
 - Procurada por [[Klein Moretti]] após ser indicado por [[Wright]] como o endereço real do esquadrão mercenário mencionado por [[Dunn Smith]].
 - [[Klein Moretti]] é guiado pela recepcionista [[Rozanne]] ao subsolo e formaliza sua contratação como funcionário civil.
 - Contratação da agência pelo mordomo [[Klee]] para localizar [[Elliott]], filho sequestrado do comerciante [[Vickroy]].
@@ -24,6 +25,10 @@ A Companhia de Segurança Espinho Negro é uma empresa de segurança privada loc
 - Tem os funcionários civis evacuados por ordem de [[Dunn Smith]] diante da ameaça do bebê de [[Megose]]: [[Orianna]] avisa a contabilidade e o arsenal, [[Rozanne]] é dispensada e a recepção fica entregue a [[Leonard Mitchell]], que mantém a visitante ocupada.
 - Serve de cenário à espera pelos reforços, com [[Leonard Mitchell]] distraindo [[Megose]] na recepção enquanto [[Klein Moretti]] e [[Dunn Smith]] se posicionam no segundo andar com o [[Artefato Selado 2-105]] e as cinzas de [[Santa Selena]].
 - [[Dunn Smith]] parte com as cinzas de Santa Selena para enfrentar a mutação de Megose, após ordenar que Klein e Leonard saiam dez segundos depois dele e ataquem sem hesitar.
+- Serve de palco ao confronto contra a forma monstruosa de [[Megose]]: a mobília da recepção é destruída, o teto é perfurado até o telhado do terceiro andar, uma parede desaba com o impacto e as janelas de vidro das ruas próximas se estilhaçam.
+- O confronto termina com o local em ruínas e um círculo carbonizado no lugar de Megose; restam no chão o corpo de [[Dunn Smith]], o de [[Klein Moretti]] e uma placenta queimada.
+- A urna das cinzas de [[Santa Selena]] rola até os pés de [[Klein Moretti|Klein]] e é levada por uma [[Ince Zangwill|figura de mão pálida]] que o atravessa pelas costas.
+- [[Leonard Mitchell]] desperta entre os corpos e é encontrado pelos membros dos [[Punidores Mandatários]] e da [[Mente Coletiva da Maquinaria]] que chegam ao local.
 
 ## Proprietários e Frequentadores
 
@@ -34,10 +39,3 @@ A Companhia de Segurança Espinho Negro é uma empresa de segurança privada loc
 - [[Klein Moretti]] (membro oficial e ex-funcionário civil)
 - [[Falcões Noturnos]] (frequentadores)
 - [[Portão Chanis]] (localizado no subsolo)
-
-## Destruição da Recepção
-
-- Serve de palco ao confronto contra a forma monstruosa de [[Megose]]: a mobília da recepção é destruída, o teto é perfurado até o telhado do terceiro andar, uma parede desaba com o impacto e as janelas de vidro das ruas próximas se estilhaçam.
-- O confronto termina com o local em ruínas e um círculo carbonizado no lugar de Megose; restam no chão o corpo de [[Dunn Smith]], o de [[Klein Moretti]] e uma placenta queimada.
-- A urna das cinzas de [[Santa Selena]] rola até os pés de Klein e é levada por uma [[Ince Zangwill|figura de mão pálida]] que o atravessa pelas costas.
-- [[Leonard Mitchell]] desperta entre os corpos e é encontrado pelos membros dos [[Punidores Mandatários]] e da [[Mente Coletiva da Maquinaria]] que chegam ao local.

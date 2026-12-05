@@ -8,7 +8,7 @@ tags:
 
 Uma das principais instituições financeiras e um dos sete maiores bancos do [[Reino Loen]] detentores do direito de compensação de transações, sediado na capital [[Backlund]] e com filiais em outras cidades, como a [[Cidade Tingen]].
 
-## Funcionamento e Operações
+## Funcionamento e Regras
 
 - **Compensação Centralizada:** Faz parte dos sete bancos de compensação do reino autorizados a liquidar transações interbancárias municipais por meio de recibos centralizados.
 - **Transferências Intermunicipais:** Movimentações financeiras entre cidades distintas ocorrem exclusivamente entre filiais da própria instituição via conciliação de contas, agilizadas pela [[Locomotiva a Vapor]] e pelo telegrama.

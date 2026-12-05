@@ -1,8 +1,6 @@
 ---
 tags:
   - lore
-aliases:
-  - Mito da Criação
 ---
 
 # Mito da Criação

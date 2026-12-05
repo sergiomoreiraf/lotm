@@ -7,7 +7,7 @@ aliases:
 
 # Seq 9 - Sem Sono
 
-Uma sequência Beyonder associada à [[Igreja da Deusa da Noite Eterna]]. É a classe mística à qual [[Leonard Mitchell|Leonard]] pertenceu inicialmente.
+Uma sequência Beyonder do [[Caminho do Sem Sono]], associada à [[Igreja da Deusa da Noite Eterna]]. É a classe mística à qual [[Leonard Mitchell|Leonard]] pertenceu inicialmente.
 
 ## Poderes Conhecidos
 

@@ -6,7 +6,7 @@ tags:
 
 # Escola Pública Ivos
 
-Instituição de ensino frequentada por [[Elizabeth]].
+Instituição de ensino de [[Cidade Tingen]] frequentada por [[Elizabeth]].
 
 ## Proprietários e Frequentadores
 

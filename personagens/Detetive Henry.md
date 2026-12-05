@@ -7,7 +7,7 @@ aliases:
 
 # Detetive Henry
 
-Detetive particular que comanda a [[Companhia de Detetives Particulares de Henry]] no segundo andar do Nº 27 da [[Cidade Tingen|Rua Besik]], na [[Cidade Tingen]]. Possui um queixo proeminente, sobrancelhas finas, olhos azuis escuros e o hábito de fumar cachimbo.
+Detetive particular que comanda a [[Companhia de Detetives Particulares de Henry]] no segundo andar do Nº 27 da Rua Besik, na [[Cidade Tingen]]. Possui um queixo proeminente, sobrancelhas finas, olhos azuis escuros e o hábito de fumar cachimbo.
 
 ## Evolução narrativa
 

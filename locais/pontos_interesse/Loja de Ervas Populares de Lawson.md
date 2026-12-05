@@ -15,7 +15,6 @@ Uma pequena loja comercial situada no Nº 18 da Rua Vlad, no Burgo Leste da [[Ci
 - [[Lawson Darkwade]] ordena que seu aprendiz [[Scharmaine]] interrompa a compra de ervas e planeja a transferência de gestão do local antes de fugir da atenção das organizações oficiais Beyonder.
 - Teve suas portas fechadas com um aviso de realocação afixado na fachada, sendo encontrada deserta por [[Klein Moretti]] no final da tarde durante suas investigações.
 
-
 ## Proprietários e Frequentadores
 
 - [[Lawson Darkwade]] (proprietário)

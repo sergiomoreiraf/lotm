@@ -7,7 +7,7 @@ aliases:
 
 # Seq 9 - Espreitador de Mistérios
 
-Uma sequência Beyonder associada a um caminho incompleto da [[Igreja da Deusa da Noite Eterna]]. É a classe mística à qual [[Velho Neil]] pertence, servindo também como o nome da fórmula de sua poção, obtida originalmente da [[Ordem Ascética de Moisés]].
+Uma sequência Beyonder do [[Caminho do Eremita]], associada a um caminho incompleto mantido pela [[Igreja da Deusa da Noite Eterna]]. É a classe mística à qual [[Velho Neil]] pertence, servindo também como o nome da fórmula de sua poção, obtida originalmente da [[Ordem Ascética de Moisés]].
 
 Sua Sequência 8 correspondente é [[Seq 8 - Erudito de Combate]].
 

@@ -10,11 +10,9 @@ Uma influente família nobre que existiu durante a [[Quarta Época]].
 
 ## Evolução narrativa
 
-Ocupava uma posição de alto escalão e grande prestígio na corte do antigo [[Império Solomon]]. Um de seus integrantes foi autor do antigo manuscrito decifrado por [[Klein Moretti]] antes de sua morte.
+Sua origem remonta à [[Terceira Época|Época do Cataclismo]] e está associada à segunda [[Ardósia da Blasfêmia]]. Ocupava uma posição de alto escalão e grande prestígio na corte do antigo [[Império Solomon]]; um de seus integrantes foi autor do antigo manuscrito decifrado por [[Klein Moretti]] antes de sua morte.
 
-Foi destruída pela [[Igreja da Deusa da Noite Eterna]] no final da [[Quarta Época]] ou nos estágios iniciais da época atual.
-
-Sua origem remonta à [[Terceira Época|Época do Cataclismo]] e está associada à segunda [[Ardósia da Blasfêmia]]. Ganhou destaque no Continente Norte ao apoiar a fundação do [[Dinastia Tudor|Império Tudor]] na [[Quarta Época]]. Após a [[Guerra dos Quatro Imperadores]] e a queda do Imperador de Sangue, caíram de prestígio e foram destruídos pela [[Igreja da Deusa da Noite Eterna]], sendo seus caminhos de Sequência qualificados como estranhos e aterrorizantes.
+Ganhou destaque no Continente Norte ao apoiar a fundação do [[Dinastia Tudor|Império Tudor]] na [[Quarta Época]]. Após a [[Guerra dos Quatro Imperadores]] e a queda do Imperador de Sangue, caíram de prestígio e foram destruídos pela [[Igreja da Deusa da Noite Eterna]] no final da [[Quarta Época]] ou nos estágios iniciais da época atual, sendo seus caminhos de Sequência qualificados como estranhos e aterrorizantes.
 
 É confirmado que [[Ray Bieber]] é um descendente direto de sua linhagem de sangue, cuja presença ou aura provoca a agitação berserk do [[Artefato Selado 2-049]].
 

@@ -17,4 +17,3 @@ Conduz o ritual mediúnico utilizando Pó da Noite Sagrado e orvalho de Amantha 
 
 Informa seus irmãos sobre sua contratação iminente como consultor de história da polícia com visitas de estudo à [[Universidade Khoy]], inspirando [[Benson Moretti|Benson]] a estudar. Participa da reunião semanal dos [[Falcões Noturnos]], onde ouve sobre o esconderijo de Sirius e é alertado por [[Dunn Smith]] sobre o tempo de promoção, e contrata o [[Detetive Henry]] na [[Companhia de Detetives Particulares de Henry]] por dez libras para buscar a chaminé vermelha de seus sonhos e investigar o negociante do [[Bar do Dragão Maligno]].
 
-

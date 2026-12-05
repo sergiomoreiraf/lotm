@@ -25,4 +25,4 @@ Investiga a prisão de [[Xio Derecha]] a pedido de [[Audrey Hall]], confirmando 
 
 Aguarda [[Audrey Hall]] na porta lateral de sua residência depois da festa, elogia seu disfarce citando uma descrição do Imperador [[Roselle Gustav]] e a acompanha de carruagem até a [[Reunião Secreta de Backlund]].
 
-Acompanha [[Audrey Hall]], [[Fors Wall]] e [[Xio Derecha]] na [[Reunião Secreta de Backlund]], onde solicita aos organizadores a fórmula de [[Boticário|Sequência 9: Boticário]] visando garantir saúde e proteção contra enfermidades graves e ferimentos.
+Acompanha [[Audrey Hall]], [[Fors Wall]] e [[Xio Derecha]] na [[Reunião Secreta de Backlund]], onde solicita aos organizadores a fórmula de [[Seq 9 - Boticário|Sequência 9: Boticário]] visando garantir saúde e proteção contra enfermidades graves e ferimentos.

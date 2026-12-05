@@ -2,9 +2,7 @@
 tags:
   - historia/era
 aliases:
-  - Terceira Época
   - Época do Cataclismo
-  - Era do Cataclismo
   - Cataclismo
 ---
 

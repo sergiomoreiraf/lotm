@@ -30,8 +30,6 @@ Teve seu [[Caderno da Família Antigonus]] comercializado por [[Hanass Vincent]]
 
 Sua motivação de busca constante por relíquias da [[Família Antigonus]] é esclarecida por [[Klein Moretti]]: por compartilharem o controle do [[Caminho do Vidente]], visam completar sequências ausentes, obter ingredientes raros e absorver experiências acumuladas para conter riscos de perda de controle.
 
-
-
 ## Funcionamento e Regras
 
 Seus membros possuem grande capacidade de ocultamento e tendem a abandonar operações de resgate que consideram de alto risco se a recuperação do item não for extremamente vital, priorizando a própria sobrevivência.
@@ -39,7 +37,6 @@ Seus membros possuem grande capacidade de ocultamento e tendem a abandonar opera
 ## Estrutura e Hierarquia
 
 - [[Zaratul|Sr. Zaratul]] — Líder da organização.
-- [[Intruso do Quarto de Klein]] — Agente enviado para recuperar o Caderno da Família Antigonus em Tingen.
-
-É suspeita de ter fortes laços com a [[Família Zaratul]], a linhagem que originalmente estabeleceu o [[Caminho do Vidente]].
+- [[Palhaço da Ordem Secreta (Tingen)|Intruso do Quarto de Klein]] — Agente enviado para recuperar o Caderno da Família Antigonus em Tingen.
+- [[Família Zaratul]] — Linhagem com a qual a ordem é suspeita de ter fortes laços e que originalmente estabeleceu o [[Caminho do Vidente]].
 

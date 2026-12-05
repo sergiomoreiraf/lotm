@@ -7,7 +7,7 @@ tags:
 
 Técnica mística avançada dominada pela [[Semideus|Sequência 4]] da [[Igreja da Mãe Terra]] e do [[Caminho do Erudito]], voltada à criação de formas corporais vivas e recipientes físicos resistentes.
 
-## Princípios e Ingredientes
+## Funcionamento
 
 Um manuscrito recuperado nos pertences do [[Velho Neil]] detalha a fórmula de um ritual para sua realização:
 
