@@ -31,3 +31,7 @@ As cartas de [[Sirius Arapis]] confirmam que a fórmula de Palhaço constava ent
 - **Controle Auditivo:** Capacidade de bloquear os ouvidos pelo controle muscular para resistir a influências acústicas e poemas místicos.
 - **Domínio da Bengala e Armas Portáteis:** O aprimoramento da agilidade e coordenação corporal transforma bengalas e bastões em armas de combate corporal plenamente viáveis e eficazes para o Beyonder.
 - **Desafio de Atuação:** [[Klein Moretti]] considera difícil atuar como Palhaço, já que [[Cidade Tingen|Tingen]] não possui circos fixos, apenas itinerantes; contudo, a atuação independe do trabalho circense estrito, exigindo captar a essência de divertir e manter conduta perante as regras místicas sem cair no formalismo, recorrendo ao humor deliberado e controle do riso nas interações cotidianas.
+
+## Regras de Conduta
+
+- **Essência do Palhaço:** Embora consiga entrever um pouco do destino, o Beyonder permanece impotente diante dele; portanto, deve usar um rosto sorridente para esconder toda a dor, tristeza, confusão e depressão. Essa compreensão acelera significativamente a digestão da poção por [[Klein Moretti]].
