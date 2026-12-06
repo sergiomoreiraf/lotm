@@ -4,6 +4,7 @@ tags:
 aliases:
   - Zhou Mingrui
   - O Tolo
+  - Sherlock Moriarty
 ---
 
 # Klein Moretti
@@ -13,6 +14,7 @@ Zhou Mingrui transmigrou para o corpo de Klein Moretti, um cidadão do [[Reino L
 ## Fases da Narrativa
 
 - [[As Adivinhações e a Partida para Backlund]] — Identifica Ince Zangwill e as Cinzas de Santa Selena como a origem de sua morte, adivinha o paradeiro de Lanevus e parte disfarçado para Backlund.
+- [[O Detetive Sherlock Moriarty]] — Adota a identidade falsa de Sherlock Moriarty, aluga o nº 15 da Rua Minsk no Burgo Cherwood e decide atuar como detetive particular em Backlund.
 
 ## Eventos Arquivados
 

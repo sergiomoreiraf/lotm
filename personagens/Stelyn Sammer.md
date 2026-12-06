@@ -1,0 +1,14 @@
+---
+tags:
+  - personagem
+aliases:
+  - Sra. Sammer
+---
+
+# Stelyn Sammer
+
+Esposa de [[Luke Sammer]] e moradora do nº 17 da Rua Minsk, no Burgo Cherwood de [[Backlund]]. É uma mulher na casa dos trinta anos, de cabelos loiros e olhos azuis, que administra a locação da casa vizinha no nº 15, pertencente originalmente à sua irmã mais velha e ao cunhado que faliram e se mudaram para uma plantação em [[Império Balam|Balam]], no [[Continente Sul]].
+
+## Evolução narrativa
+
+Recebe [[Klein Moretti|Sherlock Moriarty]] em sua residência, negocia o aluguel da [[Residência de Sherlock Moriarty]] por meio ano ao valor de 25 libras (18 solis por semana e 1 soli pelo uso dos móveis) e orienta o novo vizinho sobre o custo de vida no Burgo Cherwood, recomendando uma renda semanal mínima de 3 libras.

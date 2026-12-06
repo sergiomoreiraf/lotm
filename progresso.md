@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of the Mysteries
 
-- **Último Capítulo Processado:** Capítulo 214 - Terra da Esperança
+- **Último Capítulo Processado:** Capítulo 215
