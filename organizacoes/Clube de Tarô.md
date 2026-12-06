@@ -35,6 +35,8 @@ Na reunião regular seguinte às três da tarde, [[Audrey Hall|Justiça]] confir
 
 Após a morte de [[Qilangos]], [[Audrey Hall|Justiça]] e [[Alger Wilson|O Enforcado]] pedem licença da Reunião seguinte por causa das consequências do episódio, e [[Klein Moretti|O Tolo]] cancela o encontro temporariamente, comunicando a decisão também a [[Derrick Berg|O Sol]].
 
+Na retomada das reuniões regulares, [[Alger Wilson|O Enforcado]] entrega a [[Klein Moretti|O Tolo]] seis de dezenove páginas obtidas do diário de [[Roselle Gustav]] como compensação pelo envio do adorador que eliminou [[Qilangos]], prometendo repassar o restante em ocasiões futuras devido ao limite de sua memória.
+
 ## Estrutura e Hierarquia
 
 - [[Klein Moretti|O Tolo]] — Fundador e testemunha dos comércios do clube.

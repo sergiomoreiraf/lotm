@@ -13,6 +13,7 @@ Audrey Hall é uma jovem nobre, filha de um conde da influente família Hall, re
 ## Fases da Narrativa
 
 - [[A Recompensa e o Segredo da Justiça]] — Deduz a autoria do Tolo na morte de Qilangos, recebe a recompensa e decide ocultar sua identidade de Justiça.
+- [[O Retorno à Rotina e a Glândula Pituitária]] — Retoma a rotina sem vigilância constante, aguarda o ingrediente de Sequência 8 e passa a tratar O Tolo com reverência divina.
 
 ## Eventos Arquivados
 

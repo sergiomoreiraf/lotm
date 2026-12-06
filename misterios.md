@@ -50,7 +50,7 @@ tags:
 - Qual o paradeiro e o segredo das 22 cartas criadas por Roselle a partir da segunda [[Ardósia da Blasfêmia]]?
 - Qual a ligação dessas cartas com as cartas de Tarô do [[Clube de Tarô]]?
 - Por que Roselle se arrependeu profundamente de não ter escolhido os caminhos de [[Caminho do Aprendiz|Aprendiz]], [[Caminho do Saqueador|Saqueador]] ou [[Caminho do Vidente|Vidente]] após os avisos de [[Zaratul]]?
-- Qual a identidade do ser "patético preso na escuridão entre tempestades" descoberto por Roselle, que só se aproxima da realidade nas luas cheias?
+- Quem ou o que é [[Sr. Porta]], o ser preso na tempestade e perdido na escuridão que tentou fazer um acordo com [[Roselle Gustav]], e qual história da [[Quarta Época]] ele descreveu?
 - O que é e onde se localiza a misteriosa [[Terra Esquecida pelos Deuses|Terra Abandonada dos Deuses]] no extremo do [[Mar Sonia]]?
 - Por que a cúpula da [[Igreja do Senhor das Tempestades]] busca a Terra Abandonada dos Deuses em segredo?
 - Quais são as condições necessárias para conectar as estrelas carmesins e trazer novos membros para o palácio Acima da [[Névoa Cinza]]?
