@@ -7,7 +7,7 @@ aliases:
 
 # Quarta Época
 
-O período histórico que antecede a atual era, conhecido também como a Era dos Deuses. Foi palco do [[Império Solomon]], do período do [[Dinastia Tudor|Império Tudor]] — de que restou o [[Vingador Azul|Navio Fantasma da Era Tudor]] — e da ascensão e queda da [[Família Antigonus]].
+O período histórico que antecede a atual era, conhecido também como a Era dos Deuses devido aos numerosos registros de divindades que desciam frequentemente ao mundo real. Foi palco da coexistência simultânea do [[Império Solomon]], da [[Dinastia Tudor|Império Tudor]] — de que restou o [[Vingador Azul|Navio Fantasma da Era Tudor]] — e do [[Império Trunsoest]], além da ascensão e queda da [[Família Antigonus]].
 
 ## Marcos Históricos da Era
 

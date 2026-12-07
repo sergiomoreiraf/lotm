@@ -13,6 +13,7 @@ Uma lei do misticismo segundo a qual as **características Beyonder** nunca são
 - Um Beyonder que perde o controle deixa para trás restos, objetos misteriosos ou ingredientes principais de poção.
 - Um Beyonder que morre normalmente não deixa ingredientes ou objetos: seus restos equivalem a uma poção correspondente à sua sequência, à qual faltam certos ingredientes suplementares.
 - Por isso os Caminhos não se rompem quando as criaturas usadas como ingredientes principais se extinguem: é possível recorrer a substitutos ou aos restos mortais de Beyonders.
+- Segundo [[Sr. Porta]] em relato a [[Roselle Gustav]], a lei atua em conjunto com a [[Lei da Conservação das Características Beyonder]], e certos Artefatos Selados podem teoricamente servir como ingredientes principais ou equivalentes a poções se removidos seus perigos latentes e loucura.
 - [[Klein Moretti]] conjectura que essa lei também explica por que as igrejas distribuem apenas poções prontas nas sequências superiores, evitando revelar fórmulas a adeptos de adivinhação e mediunidade.
 
 ## Sigilo e Ritual de Consumo

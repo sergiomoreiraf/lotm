@@ -25,3 +25,4 @@ Uma existência secreta e divindade proibida adorada pela [[Seita Demoníaca]].
 
 - É especulada por [[Alger Wilson|O Enforcado]] como uma das possíveis identidades secretas ou formas antigas de [[Klein Moretti|O Tolo]].
 - [[Dunn Smith]] adverte expressamente [[Klein Moretti]] para não investigar sobre ela durante rituais mediúnicos devido ao perigo extremo envolvido.
+- Segundo relato de [[Sr. Porta]] registrado por [[Roselle Gustav]], uniu-se à [[Morte]] após esta enlouquecer e fortalecer-se, trazendo em conjunto o [[Era Pálida|Desastre Pálido]] para o [[Continente Norte]].

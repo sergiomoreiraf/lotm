@@ -12,3 +12,4 @@ Um dos caminhos Beyonder do divino.
 - [[Seq 9 - Espreitador de Mistérios]]
 - [[Seq 8 - Erudito de Combate]]
 - [[Seq 7 - Feiticeiro]]
+- [[Seq 6 - Professor dos Pergaminhos]]

@@ -50,7 +50,7 @@ tags:
 - Qual o paradeiro e o segredo das 22 cartas criadas por Roselle a partir da segunda [[Ardósia da Blasfêmia]]?
 - Qual a ligação dessas cartas com as cartas de Tarô do [[Clube de Tarô]]?
 - Por que Roselle se arrependeu profundamente de não ter escolhido os caminhos de [[Caminho do Aprendiz|Aprendiz]], [[Caminho do Saqueador|Saqueador]] ou [[Caminho do Vidente|Vidente]] após os avisos de [[Zaratul]]?
-- Quem ou o que é [[Sr. Porta]], o ser preso na tempestade e perdido na escuridão que tentou fazer um acordo com [[Roselle Gustav]], e qual história da [[Quarta Época]] ele descreveu?
+- Quem ou o que é [[Sr. Porta]], o ser preso na tempestade e perdido na escuridão que relatou a [[Guerra dos Quatro Imperadores]] a [[Roselle Gustav]], e qual foi seu papel na [[Quarta Época]]?
 - O que é e onde se localiza a misteriosa [[Terra Esquecida pelos Deuses|Terra Abandonada dos Deuses]] no extremo do [[Mar Sonia]]?
 - Por que a cúpula da [[Igreja do Senhor das Tempestades]] busca a Terra Abandonada dos Deuses em segredo?
 - Quais são as condições necessárias para conectar as estrelas carmesins e trazer novos membros para o palácio Acima da [[Névoa Cinza]]?
@@ -73,6 +73,9 @@ tags:
 - Por que a Cidade de Prata foi abandonada pelo [[O Criador|Senhor que criou tudo]] em quem ainda creem?
 - A Cidade de Prata corresponde à [[Terra Esquecida pelos Deuses|Terra Abandonada dos Deuses]]?
 - Há um espírito maligno de um Beyonder de Alta-Sequência entre as almas pastoreadas por [[Anciã Lovia]], e isso explica o comportamento cada vez mais estranho dela?
+- As características Beyonder fixadas na fonte pelas Leis da [[Lei da Indestrutibilidade das Características Beyonder|Indestrutibilidade]] e da [[Lei da Conservação das Características Beyonder|Conservação]] significam que tudo se originou de um Deus onipotente e onisciente?
+- Se até divindades podem enlouquecer como a [[Morte]], os chamados deuses malignos seriam divindades ortodoxas que perderam a sanidade?
+- A destruição da [[Nação da Noite Eterna]] decorreu da [[Lei da Conservação das Características Beyonder]], por enfraquecer a potência do caminho da [[Deusa da Noite Eterna]]?
 - Que horrores e perigos habitam atrás do [[Portão Chanis]] durante a noite para justificar a ordem de jamais abri-lo diante de ruídos externos?
 - Qual a verdadeira natureza do líquido dourado purificador extraído do [[Artefato Selado 3-0782|Emblema Sagrado do Sol Mutante]]?
 - Quem era o homem de túnica branca tombado em sacrifício diante do altar?

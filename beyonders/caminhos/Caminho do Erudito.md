@@ -12,6 +12,8 @@ Um dos caminhos Beyonder do divino. É o caminho mantido e controlado pela [[Igr
 - [[Seq 9 - Erudito]]
 - [[Seq 8 - Arqueólogo]]
 - [[Seq 7 - Avaliador]]
+- [[Seq 6 - Artesão]]
+- [[Seq 5 - Astromante]]
 
 ## Observações
 

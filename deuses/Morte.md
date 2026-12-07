@@ -4,11 +4,12 @@ tags:
   - regiao/continente-sul
 aliases:
   - A Morte
+  - Imperador do Submundo
 ---
 
 # Morte
 
-Uma divindade classificada como deus maligno, que causou uma catástrofe no [[Continente Norte]] no final da [[Quarta Época]] — período posteriormente chamado de [[Era Pálida]]. É dito que caiu pelos esforços combinados dos [[Sete Deuses]].
+Uma divindade classificada como deus maligno, anteriormente conhecida como o Imperador do Submundo do [[Continente Sul]] durante a [[Guerra dos Quatro Imperadores]], que causou uma catástrofe no [[Continente Norte]] no final da [[Quarta Época]] — período posteriormente chamado de [[Era Pálida]]. É dito que caiu pelos esforços combinados dos [[Sete Deuses]].
 
 ## Símbolos e Dogmas
 
@@ -24,4 +25,5 @@ Uma divindade classificada como deus maligno, que causou uma catástrofe no [[Co
 
 ## Manifestações Conhecidas
 
-- Catástrofe no [[Continente Norte]] no final da [[Quarta Época]], origem do nome [[Era Pálida]].
+- Participou da [[Guerra dos Quatro Imperadores]] como Imperador do Submundo do [[Continente Sul]], colhendo os maiores benefícios do conflito; após mais de um século de digestão, enlouqueceu enquanto se tornava mais forte.
+- Aliou-se à [[Demônia Primordial]] para provocar o [[Era Pálida|Desastre Pálido]] no [[Continente Norte]] no final da [[Quarta Época]], originando o nome [[Era Pálida]].
