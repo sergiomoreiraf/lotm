@@ -101,3 +101,5 @@ tags:
 - Quem é o [[Senhor Z|Sr. Z]], destinatário das cartas de Sirius Arapis a quem foi prometido o massacre ritualístico dos habitantes de Tingen?
 - O líder da Reunião Secreta de Backlund, [[Sr. A]], é de fato um Oráculo da [[Ordem Aurora]]?
 - Qual a extensão das atividades e da rede de membros infiltrados dos [[Alquimistas da Psicologia]] em Backlund e Tingen?
+- Quem persegue [[Ian]] com más intenções em [[Backlund]] e por quê?
+- O que aconteceu com o detetive [[Zreal Viktor Lee]], que sumiu deixando em casa indícios de invasão e de mecanismos acionados?

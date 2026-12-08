@@ -1,0 +1,12 @@
+---
+tags:
+  - personagem
+---
+
+# Jurgen Cooper
+
+Jovem na casa dos vinte anos, advogado sênior e neto de [[Madame Doris]], com quem vive no nº 58 da Rua Minsk, no Burgo Cherwood de [[Backlund]]. Usa paletó preto trespassado, meia cartola e gravata-borboleta, compartilha com a avó os olhos azuis e perdeu os pais e o avô.
+
+## Evolução narrativa
+
+Contrata [[Klein Moretti|Sherlock Moriarty]] em nome da avó para encontrar o gato Brody, comprometendo-se a pagar 5 solis e a compensar esforço maior, e confidencia ao detetive que teme pela saúde mental dela desde o desaparecimento do animal. Paga a recompensa ao fim do caso.

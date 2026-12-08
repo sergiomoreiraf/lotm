@@ -24,6 +24,8 @@ Na visão de adivinhação de [[Klein Moretti]] acima da [[Névoa Cinza]], a cid
 
 Sofre com intensa poluição atmosférica e névoas amarelas espessas; segundo estatísticas do Tribunal Diário de Backlund, os dias de nevoeiro subiram de cerca de 60 por ano, trinta anos antes, para 75 dias anuais, motivando a criação de associações voltadas à redução de fuligem e fumaça, como a [[Associação de Redução de Fuligem do Reino de Loen]].
 
+Ao contrário de [[Cidade Tingen|Tingen]], tem muitas de suas vias reconstruídas com cimento ou asfalto, o que as deixa menos enlameadas mesmo sob chuva forte.
+
 ## Locais e Pontos de Interesse
 
 - **Burgo Imperatriz:** Um distrito luxuoso que abriga residências de famílias nobres e de alta classe, como a [[Vila da Família Hall]] e a [[Mansão do Duque Negan]], além de jardins municipais públicos patrocinados pela nobreza. É fortemente monitorado.
@@ -31,7 +33,7 @@ Sofre com intensa poluição atmosférica e névoas amarelas espessas; segundo e
 - **Burgo Norte:** Distrito que abriga a sede da diocese da [[Igreja da Deusa da Noite Eterna]] em Backlund (na Catedral de Santo Samuel), instalações judiciais e a prisão temporária de Backlund, concentrando com a Ponte de Backlund a maior população de vagabundos da capital. Nele fica o hotel onde [[Azik]] se hospeda durante suas buscas.
 - **Burgo Leste:** Distrito populoso de classe trabalhadora onde operam gangues e agiotas e se reúnem os mais pobres, com ruas semelhantes às da Rua Inferior de [[Cidade Tingen|Tingen]] em uma área muito maior; nele fica a [[Casa Alugada no Burgo Leste]] tomada por [[Klein Moretti]] por 4 solis e 3 centavos semanais. É distinto do homônimo de Tingen.
 - **Burgo Hillston:** Centro financeiro, comercial e econômico do [[Reino Loen]], onde ficam a Bolsa de Valores de Backlund, Câmara de Compensação, Centro de Futuros, as sedes dos sete principais bancos, fundos fiduciários, empresas ferroviárias e de comércio de carga a granel, além da casa escura e sombria do detetive [[Isengard Stanton]].
-- **Burgo Cherwood:** Distrito ribeirinho do [[Rio Tussock]], vizinho ao Burgo Oeste, com três estações do [[Metrô de Backlund]], muitas pequenas empresas e prédios residenciais (como os da Rua Minsk, onde ficam a [[Residência de Sherlock Moriarty]] no nº 15 e a casa da família Sammer no nº 17). Abriga a [[Catedral do Vento Sagrado]], antiga sede da [[Igreja do Senhor das Tempestades]].
+- **Burgo Cherwood:** Distrito ribeirinho do [[Rio Tussock]], vizinho ao Burgo Oeste, com três estações do [[Metrô de Backlund]], muitas pequenas empresas e prédios residenciais (como os da Rua Minsk, onde ficam a [[Residência de Sherlock Moriarty]] no nº 15, a casa da família Sammer no nº 17 e a casa de [[Madame Doris]] no nº 58). Abriga a [[Catedral do Vento Sagrado]], antiga sede da [[Igreja do Senhor das Tempestades]].
 - **Burgo Oeste:** Distrito da capital às margens do [[Rio Tussock]], também referido como Oeste de Backlund e distinto do homônimo de [[Cidade Tingen]]. Abriga magnatas muito ricos e é fortemente monitorado.
 - **Ponte de Backlund:** Área da capital com a maior concentração de vagabundos, apontada por [[Isengard Stanton]] como centro do provável raio de atividade de [[Qilangos]].
 - **Oeste de Backlund:** Distrito onde fica a [[Loja de Departamentos Philip]], loja de departamentos restrita a nobres e ricos qualificados como membros.
