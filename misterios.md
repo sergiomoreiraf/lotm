@@ -73,6 +73,8 @@ tags:
 - Por que os mortos da Cidade de Prata viram espíritos malignos se não forem executados por parentes?
 - Por que a Cidade de Prata foi abandonada pelo [[O Criador|Senhor que criou tudo]] em quem ainda creem?
 - A Cidade de Prata corresponde à [[Terra Esquecida pelos Deuses|Terra Abandonada dos Deuses]]?
+- O ex-chefe da Cidade de Prata tentou avançar por uma sequência semelhante no mausoléu onde se enclausurou?
+- A Cidade de Prata desconhece as fórmulas de Sequência posteriores ao [[Seq 4 - Caçador de Demônios|Caçador de Demônios]]?
 - Há um espírito maligno de um Beyonder de Alta-Sequência entre as almas pastoreadas por [[Anciã Lovia]], e isso explica o comportamento cada vez mais estranho dela?
 - As características Beyonder fixadas na fonte pelas Leis da [[Lei da Indestrutibilidade das Características Beyonder|Indestrutibilidade]] e da [[Lei da Conservação das Características Beyonder|Conservação]] significam que tudo se originou de um Deus onipotente e onisciente, e [[Roselle Gustav]] ouviu essa expressão da organização secreta mais antiga anterior ao abandono da [[Terra Esquecida pelos Deuses|Terra Abandonada dos Deuses]]?
 - Se até divindades podem enlouquecer como a [[Morte]], os chamados deuses malignos seriam divindades ortodoxas que perderam a sanidade?

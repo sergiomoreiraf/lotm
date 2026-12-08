@@ -37,6 +37,8 @@ Após a morte de [[Qilangos]], [[Audrey Hall|Justiça]] e [[Alger Wilson|O Enfor
 
 Na retomada das reuniões regulares, [[Alger Wilson|O Enforcado]] entrega a [[Klein Moretti|O Tolo]] seis de dezenove páginas obtidas do diário de [[Roselle Gustav]] como compensação pelo envio do adorador que eliminou [[Qilangos]], prometendo repassar o restante em ocasiões futuras devido ao limite de sua memória.
 
+Na reunião seguinte, [[Klein Moretti|O Tolo]] define a [[Sequência Semelhante]] e passa a cobrar pelas explicações detalhadas, pedindo em troca informações sobre a [[Ordem Secreta]]: O Enforcado aceita a tarefa, Justiça ingressa no negócio e O Sol paga com a compensação que reservara. Diante do impasse sobre a entrega da [[Glândula Pituitária Completa de Salamandra Arco-Íris Madura|glândula pituitária de Salamandra Arco-Íris]] entre Justiça e O Enforcado, O Tolo propõe aos dois uma tentativa de cooperação.
+
 ## Estrutura e Hierarquia
 
 - [[Klein Moretti|O Tolo]] — Fundador e testemunha dos comércios do clube.

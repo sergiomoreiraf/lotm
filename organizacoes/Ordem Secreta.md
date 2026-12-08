@@ -6,7 +6,7 @@ tags:
 
 # Ordem Secreta
 
-Uma organização antiga criada durante a [[Quarta Época]], relacionada ao [[Império Solomon]] e a vários aristocratas caídos daquele período.
+Uma organização antiga criada na segunda metade da [[Quarta Época]], relacionada ao [[Império Solomon]] e a vários aristocratas caídos daquele período.
 
 ## Evolução narrativa
 
@@ -31,6 +31,8 @@ Teve seu [[Caderno da Família Antigonus]] comercializado por [[Hanass Vincent]]
 Sua motivação de busca constante por relíquias da [[Família Antigonus]] é esclarecida por [[Klein Moretti]]: por compartilharem o controle do [[Caminho do Vidente]], visam completar sequências ausentes, obter ingredientes raros e absorver experiências acumuladas para conter riscos de perda de controle.
 
 Segundo o diário de [[Roselle Gustav]], seu líder [[Zaratul]] visitou o futuro imperador repentinamente na véspera da rebelião de 1173 em [[Império Intis|Intis]], levando Roselle posteriormente a ordenar uma investigação sobre a seita para compreender seus padrões e evitar ser manipulado.
+
+[[Klein Moretti|O Tolo]] passa a comprar com a explicação sobre a [[Sequência Semelhante]] as informações que [[Alger Wilson|O Enforcado]] e [[Audrey Hall|Justiça]] se comprometem a reunir sobre a organização, apostando que as pistas surgirão em [[Backlund]] e prometendo compensação extra caso o material exceda o valor da resposta.
 
 ## Funcionamento e Regras
 

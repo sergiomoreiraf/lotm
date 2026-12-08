@@ -32,10 +32,13 @@ Cidade do [[Povo das Trevas]], situada em uma terra sem sol, lua ou estrelas, on
 - Nas primeiras décadas as plantas não cresciam e faltava comida; a população caiu drasticamente até o encontro da [[Grama-de-Cara-Preta]], tida como a intervenção final do magnífico Deus. O povo persiste na escuridão há 2.582 anos.
 - Desde então é governada por um [[Conselho de Seis Membros]], que passou a formar tropas de elite para explorar a escuridão quando a população e o número de Beyonders voltaram a crescer; as tropas já exploraram todo o território original e as cidades próximas e avançam rumo às profundezas mais escuras.
 - Na fronteira foram encontradas cidades de estilo arquitetônico estranho, destruídas em algum momento, tidas como santuários de outros humanos remanescentes que também perderam para as [[Coisas das Trevas]].
+- Um ex-chefe, apontado como quem teve a maior possibilidade de superar as limitações do [[Seq 4 - Caçador de Demônios|Caçador de Demônios]], construiu um mausoléu, enterrou-se nele e passou a aparecer cada vez menos, até que a porta principal deixou de abrir; a cidade concluiu que um problema surgira em seu avanço e que ele enlouquecera e se matara.
 
 ## Evolução narrativa
 
 [[Klein Moretti]] suspeita que a Cidade de Prata seja a lendária [[Terra Esquecida pelos Deuses|Terra Abandonada dos Deuses]]; se a suspeita se confirmar, o local teria sido separado do continente no final da [[Segunda Época]], já que seus habitantes conhecem o termo Sequência nascido da revelação da primeira [[Ardósia da Blasfêmia]].
+
+Comparando a cronologia das eras, [[Klein Moretti]] situa a região da cidade na [[Terceira Época]] — depois do aparecimento da primeira [[Ardósia da Blasfêmia]] e antes do da segunda —, possivelmente como catalisadora direta ou manifestação do cataclismo; a [[Família Zaratul]] só entrou no palco da história na [[Quarta Época]] e a [[Ordem Secreta]] foi criada na segunda metade dela, de modo que nenhuma das duas poderia ter convivido com esse período.
 
 [[Derrick Berg]], morador da cidade, torna-se o primeiro de seu povo a negociar diretamente com [[Klein Moretti|O Tolo]] e relata a história local, o [[Caminho do Gigante]] e a maldição que condena todos os mortos. Diante do relato, [[Klein Moretti]] cogita que a Cidade de Prata e o [[Continente Norte]] compartilhem a mesma história da [[Segunda Época]].
 
