@@ -33,6 +33,8 @@ Este arquivo de MOC (Map of Content) mapeia e estrutura a hierarquia e as relaç
   - [[Feysac]]
   - [[Feynapotter]]
   - [[Lenburg]]
+  - [[Masin]]
+  - [[Segar]]
   - [[Império Solomon]]
   - [[Império Trunsoest]]
   - [[Cadeia de Montanhas Hornacis]]

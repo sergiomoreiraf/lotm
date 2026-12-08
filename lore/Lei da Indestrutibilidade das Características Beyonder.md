@@ -15,6 +15,7 @@ Uma lei do misticismo segundo a qual as **características Beyonder** nunca são
 - Por isso os Caminhos não se rompem quando as criaturas usadas como ingredientes principais se extinguem: é possível recorrer a substitutos ou aos restos mortais de Beyonders.
 - Segundo [[Sr. Porta]] em relato a [[Roselle Gustav]], a lei atua em conjunto com a [[Lei da Conservação das Características Beyonder]], e certos Artefatos Selados podem teoricamente servir como ingredientes principais ou equivalentes a poções se removidos seus perigos latentes e loucura.
 - [[Klein Moretti]] conjectura que essa lei também explica por que as igrejas distribuem apenas poções prontas nas sequências superiores, evitando revelar fórmulas a adeptos de adivinhação e mediunidade.
+- No [[Clube de Tarô]], [[Klein Moretti|O Tolo]] apresenta a lei gratuitamente aos membros, esclarecendo que tanto um Descontrolado quanto um Beyonder comum que morre deixam um item com a característica — equivalente a um ingrediente principal, a um artefato místico que requer vedação ou a um objeto meio místico correspondente à poção sem os ingredientes suplementares.
 
 ## Sigilo e Ritual de Consumo
 

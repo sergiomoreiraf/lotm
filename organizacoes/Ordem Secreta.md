@@ -30,6 +30,8 @@ Teve seu [[Caderno da Família Antigonus]] comercializado por [[Hanass Vincent]]
 
 Sua motivação de busca constante por relíquias da [[Família Antigonus]] é esclarecida por [[Klein Moretti]]: por compartilharem o controle do [[Caminho do Vidente]], visam completar sequências ausentes, obter ingredientes raros e absorver experiências acumuladas para conter riscos de perda de controle.
 
+Segundo o diário de [[Roselle Gustav]], seu líder [[Zaratul]] visitou o futuro imperador repentinamente na véspera da rebelião de 1173 em [[Império Intis|Intis]], levando Roselle posteriormente a ordenar uma investigação sobre a seita para compreender seus padrões e evitar ser manipulado.
+
 ## Funcionamento e Regras
 
 Seus membros possuem grande capacidade de ocultamento e tendem a abandonar operações de resgate que consideram de alto risco se a recuperação do item não for extremamente vital, priorizando a própria sobrevivência.

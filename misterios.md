@@ -58,6 +58,7 @@ tags:
 - Qual a identidade da organização ancestral secreta detentora da segunda [[Ardósia da Blasfêmia]] cujo nome Roselle temeu registrar?
 - Quem foi a entidade blasfemada que deu nome à [[Ardósia da Blasfêmia]] e quem a criou?
 - Qual a história e destino do [[Vingador Azul|Navio Fantasma da Era Tudor]] com a mensagem: "Todos morrerão, inclusive eu"?
+- Por que [[Zaratul]], líder da [[Ordem Secreta]], visitou [[Roselle Gustav]] repentinamente na véspera da rebelião de 1173 em [[Império Intis|Intis]], e o que o imperador descobriu ao mandar investigar a organização?
 
 ## Cosmologia, Seitas e Sistema Beyonder
 
@@ -73,7 +74,7 @@ tags:
 - Por que a Cidade de Prata foi abandonada pelo [[O Criador|Senhor que criou tudo]] em quem ainda creem?
 - A Cidade de Prata corresponde à [[Terra Esquecida pelos Deuses|Terra Abandonada dos Deuses]]?
 - Há um espírito maligno de um Beyonder de Alta-Sequência entre as almas pastoreadas por [[Anciã Lovia]], e isso explica o comportamento cada vez mais estranho dela?
-- As características Beyonder fixadas na fonte pelas Leis da [[Lei da Indestrutibilidade das Características Beyonder|Indestrutibilidade]] e da [[Lei da Conservação das Características Beyonder|Conservação]] significam que tudo se originou de um Deus onipotente e onisciente?
+- As características Beyonder fixadas na fonte pelas Leis da [[Lei da Indestrutibilidade das Características Beyonder|Indestrutibilidade]] e da [[Lei da Conservação das Características Beyonder|Conservação]] significam que tudo se originou de um Deus onipotente e onisciente, e [[Roselle Gustav]] ouviu essa expressão da organização secreta mais antiga anterior ao abandono da [[Terra Esquecida pelos Deuses|Terra Abandonada dos Deuses]]?
 - Se até divindades podem enlouquecer como a [[Morte]], os chamados deuses malignos seriam divindades ortodoxas que perderam a sanidade?
 - A destruição da [[Nação da Noite Eterna]] decorreu da [[Lei da Conservação das Características Beyonder]], por enfraquecer a potência do caminho da [[Deusa da Noite Eterna]]?
 - Que horrores e perigos habitam atrás do [[Portão Chanis]] durante a noite para justificar a ordem de jamais abri-lo diante de ruídos externos?

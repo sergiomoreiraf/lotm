@@ -14,6 +14,8 @@ Desde a fundação da [[Império Intis|República Intis]], reprimiu a [[Igreja d
 
 Participou ativamente, junto à [[Família Sauron]] e aristocratas de Intis, da conspiração que resultou no assassinato de [[Roselle Gustav]] no ano de 1198 da [[Quinta Época]].
 
+Antes da turbulência de 1173, [[Roselle Gustav]] desistiu de buscar um entendimento tácito com a Igreja por temer o vazamento de suas intenções à [[Família Sauron]], preferindo fomentar o caos para forçar a Igreja a reconhecê-lo relutantemente.
+
 ## Funcionamento e Regras
 
 - Detém o [[Caminho do Sol]], cuja Sequência 9 é o [[Seq 9 - Bardo|Bardo]], a Sequência 8 o [[Seq 8 - Suplicante da Luz|Suplicante da Luz]], a Sequência 7 o [[Seq 7 - Sumo Sacerdote do Sol|Sumo Sacerdote do Sol]] e a Sequência 4 o [[Seq 4 - Sem Sombra|Sem Sombra]].

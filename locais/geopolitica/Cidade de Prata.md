@@ -20,6 +20,7 @@ Cidade do [[Povo das Trevas]], situada em uma terra sem sol, lua ou estrelas, on
 - A cadeia controlada pela cidade é o [[Caminho do Gigante]], também chamado caminho da sequência do Guerreiro do Sangue Divino; parte das fórmulas foi obtida ao matar monstros e explorar cidades destruídas, deixando a cadeia incompleta. Os detalhes da cadeia e do conselho estão em [[Caminho do Gigante]] e [[Conselho de Seis Membros]].
 - Preservou também as fórmulas de Sequência 9 ([[Seq 9 - Espectador|Espectador]]), Sequência 8 ([[Seq 8 - Telepata|Telepata]]) e Sequência 7 ([[Seq 7 - Psiquiatra|Analista de Psique]]) do [[Caminho do Espectador]], herdadas dos confrontos ancestrais entre o [[Rei Gigante]] e a raça dos Dragões.
 - Seus Beyonders se transformam em espíritos malignos após a morte, como qualquer plebeu, mas o espírito de um Beyonder é mais estranho, aterrorizante e difícil de lidar.
+- Com dois a três mil anos de história em um ambiente extremo, seus habitantes conhecem a [[Lei da Indestrutibilidade das Características Beyonder]] e utilizam as características dos restos mortais de seus predecessores para criar poções e preservar a herança da cidade.
 - Segundo suspeita de [[Klein Moretti]], a Sequência mais alta existente na cidade é a Sequência 4, o que limitaria a progressão de seus Beyonders pela escassez de ingredientes.
 - Segundo a crença local, quando havia um Sol brilhando sobre a terra nenhuma maldição era encontrada.
 
