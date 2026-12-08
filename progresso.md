@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of the Mysteries
 
-- **Último Capítulo Processado:** Capítulo 220 - O Teste Sacrificial de Klein
+- **Último Capítulo Processado:** Capítulo 221 - O Clube do Tarô em um Nível Superior

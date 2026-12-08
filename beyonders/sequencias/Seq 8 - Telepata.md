@@ -19,6 +19,10 @@ Uma poção de Sequência 8 do [[Caminho do Espectador]].
 - **Leitura Profunda:** A observação se aprofunda na aura, no Corpo Etérico ou em outros domínios misteriosos.
 - **Telepatia:** A combinação de suas habilidades permite entender com precisão os pensamentos de uma pessoa como se lesse sua mente, tornando difícil esconder segredos.
 
+## Beyonders Conhecidos
+
+- [[Audrey Hall|Justiça]] — avançou à Sequência 8 ao beber a poção que preparou com a [[Glândula Pituitária Completa de Salamandra Arco-Íris Madura|glândula pituitária]] recebida por ritual de sacrifício.
+
 ## Observações
 
 - A fórmula é mantida nos arquivos da [[Cidade de Prata]], preservada desde a época das guerras entre o [[Rei Gigante]] e a raça dos Dragões. [[Derrick Berg]] comprometeu-se a obtê-la no [[Clube de Tarô]] para entregá-la a [[Audrey Hall|Justiça]].

@@ -23,7 +23,6 @@ tags:
 - Por que as constelações atrás dos membros do [[Clube de Tarô]] se alteram sozinhas?
 - Qual a origem dos sussurros "Hornacis... Flegrea..." escutados por [[Klein Moretti]] ao consumir poções de [[Seq 9 - Vidente|Vidente]] e [[Seq 8 - Palhaço|Palhaço]]?
 - Por que a carta invertida d'[[Klein Moretti|O Tolo]] reaparece sistematicamente em adivinhações ligadas ao destino do [[Caderno da Família Antigonus]]?
-- A cerimônia de sacrifício d'[[Klein Moretti|O Tolo]] funcionará apenas com materiais comuns portadores de espiritualidade, ou exigirá materiais Beyonder?
 - Como abrir a [[Porta da Invocação]] sem materiais infundidos com espiritualidade?
 
 ## As Coincidências e os Incidentes em Tingen

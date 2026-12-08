@@ -20,6 +20,7 @@ Veleiro de três mastros sob o comando da [[Igreja do Senhor das Tempestades]] e
 - Encontrado à deriva no [[Mar Sonia]] por integrantes da [[Igreja do Senhor das Tempestades]], entre eles [[Alger Wilson]], que assumiu o comando.
 - Serve como base de operações móvel de [[Alger Wilson]], que patrulha o oceano sob a justificativa de cumprir a vontade divina, com paradas de reabastecimento no [[Arquipélago de Rorsted]].
 - Esteve estacionado temporariamente em uma ilha constantemente envolta em tempestades além do [[Porto Pritz]].
+- Serviu de palco, na cabine do capitão, ao primeiro teste bem-sucedido da cerimônia de sacrifício do [[Clube de Tarô]] dirigida ao [[Klein Moretti|Tolo]], enquanto navegava o [[Mar Sonia]].
 
 ## Capitão e Tripulação
 

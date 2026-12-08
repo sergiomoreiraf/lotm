@@ -5,6 +5,7 @@ aliases:
   - Zhou Mingrui
   - O Tolo
   - Sherlock Moriarty
+  - Rei do Amarelo e Preto
 ---
 
 # Klein Moretti
@@ -16,6 +17,7 @@ Zhou Mingrui transmigrou para o corpo de Klein Moretti, um cidadão do [[Reino L
 - [[As Adivinhações e a Partida para Backlund]] — Identifica Ince Zangwill e as Cinzas de Santa Selena como a origem de sua morte, adivinha o paradeiro de Lanevus e parte disfarçado para Backlund.
 - [[O Detetive Sherlock Moriarty]] — Adota a identidade falsa de Sherlock Moriarty, aluga o nº 15 da Rua Minsk no Burgo Cherwood e decide atuar como detetive particular em Backlund.
 - [[As Leis do Misticismo e o Diário de Roselle]] — Conclui a leitura do diário de Roselle e apresenta gratuitamente ao Clube de Tarô as leis da Indestrutibilidade e da Conservação das Características Beyonder.
+- [[O Sacrifício Recebido e os Disfarces]] — Recebe a glândula pituitária por sacrifício, compra disfarces e aluga uma casa no Burgo Leste de Backlund.
 
 ## Eventos Arquivados
 
