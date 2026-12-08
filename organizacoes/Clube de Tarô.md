@@ -39,6 +39,8 @@ Na retomada das reuniões regulares, [[Alger Wilson|O Enforcado]] entrega a [[Kl
 
 Na reunião seguinte, [[Klein Moretti|O Tolo]] define a [[Sequência Semelhante]] e passa a cobrar pelas explicações detalhadas, pedindo em troca informações sobre a [[Ordem Secreta]]: O Enforcado aceita a tarefa, Justiça ingressa no negócio e O Sol paga com a compensação que reservara. Diante do impasse sobre a entrega da [[Glândula Pituitária Completa de Salamandra Arco-Íris Madura|glândula pituitária de Salamandra Arco-Íris]] entre Justiça e O Enforcado, O Tolo propõe aos dois uma tentativa de cooperação.
 
+Na reunião seguinte, essa tentativa toma forma: O Enforcado sacrificaria o material Beyonder acima da [[Névoa Cinza]] e O Tolo o repassaria a Justiça. A cerimônia exige apenas um altar simples com o símbolo do Olho Sem Pupila e das linhas contorcidas, dispensa ervas e óleo sagrado, não tem restrição de horário e pede a oração em antigo [[Hermes]] ou [[Jotun]] sobre materiais com espiritualidade, substituídos por materiais Beyonder em caso de falha. [[Audrey Hall|Justiça]] se dispõe a custear qualquer material adicional e propõe admitir duas Beyonders de [[Backlund]]; O Tolo responde que a admissão exigirá testes e a instrui a divulgar seu nome por um método clandestino que não a exponha.
+
 ## Estrutura e Hierarquia
 
 - [[Klein Moretti|O Tolo]] — Fundador e testemunha dos comércios do clube.
@@ -53,6 +55,7 @@ Na reunião seguinte, [[Klein Moretti|O Tolo]] define a [[Sequência Semelhante]
 - **Convocação Especial da Cidade de Prata:** [[Derrick Berg|O Sol]] deve orar com o encantamento do Tolo ao retornar de expedições e, ao receber a notificação mental de um encontro, isolar-se pelo intervalo de mil batimentos cardíacos.
 - **Trocas e Comércio:** Transações de fórmulas de poções e ingredientes místicos testemunhadas por [[Klein Moretti|O Tolo]] para garantir a segurança e a igualdade.
 - **Notificação de Ausências:** Membros impossibilitados de comparecer à reunião de segunda-feira devem realizar o ritual de invocação para [[Klein Moretti|O Tolo]], modificando a frase final do encantamento em [[Hermes]] para declarar a justificativa do impedimento.
-- **Processo de Admissão:** A inclusão de novos membros exige observação criteriosa, recomendação e testes sob estrito sigilo.
+- **Processo de Admissão:** A inclusão de novos membros exige observação criteriosa, recomendação e testes sob estrito sigilo, com a divulgação prévia do nome honorífico de [[Klein Moretti|O Tolo]] aos candidatos por um método clandestino que não exponha o membro que os indica.
+- **Ritual de Sacrifício:** Membros podem oferecer materiais ao [[Klein Moretti|O Tolo]] por uma cerimônia que ergue um canal acima da [[Névoa Cinza]]; o altar leva o símbolo do Olho Sem Pupila e das linhas contorcidas, a oração é recitada em antigo [[Hermes]] ou [[Jotun]] e a passagem estável dura apenas um curto período, exigindo que o destinatário aguarde no espaço antes do horário combinado.
 - **Materialização de Imagens:** Com a permissão de [[Klein Moretti|O Tolo]], objetos e retratos podem ser materializados no espaço da [[Névoa Cinza]] para servirem de base a buscas e acordos entre os membros.
 

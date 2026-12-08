@@ -17,4 +17,4 @@ A glândula pituitária intacta colhida de um espécime maduro de salamandra arc
 ## Usos Conhecidos
 
 - Utilizada como um dos dois ingredientes principais na fórmula da poção de [[Seq 8 - Telepata]].
-- Obtida por [[Alger Wilson|O Enforcado]] durante a caçada a [[Qilangos|Contra-Almirante Furacão]] como pagamento pela dica de [[Audrey Hall|Justiça]], que a aguardava para avançar; a forma de entrega ainda estava em aberto quando [[Klein Moretti|O Tolo]] propôs aos dois uma cooperação.
+- Obtida por [[Alger Wilson|O Enforcado]] durante a caçada a [[Qilangos|Contra-Almirante Furacão]] como pagamento pela dica de [[Audrey Hall|Justiça]], que a aguardava para avançar; diante do impasse sobre a forma de entrega, [[Klein Moretti|O Tolo]] propõe que o Enforcado a ofereça a ele por um ritual de sacrifício acima da [[Névoa Cinza]], comprometendo-se a repassá-la a Justiça caso a tentativa funcione.

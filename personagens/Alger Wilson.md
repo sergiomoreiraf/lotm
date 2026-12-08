@@ -12,6 +12,7 @@ Alger Wilson é um homem de manto azul-escuro com bordados de raios, que navega 
 ## Fases da Narrativa
 
 - [[O Pedido de Licença e o Cancelamento do Encontro]] — Pede dispensa da Reunião por causa da morte de Qilangos e recebe o aviso de que o encontro seguinte foi cancelado.
+- [[O Sacrifício e a Desconfiança do Enforcado]] — Aceita testar o ritual de sacrifício proposto pelo Tolo e reforça suas suspeitas sobre a situação dele.
 
 ## Eventos Arquivados
 

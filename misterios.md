@@ -23,7 +23,7 @@ tags:
 - Por que as constelações atrás dos membros do [[Clube de Tarô]] se alteram sozinhas?
 - Qual a origem dos sussurros "Hornacis... Flegrea..." escutados por [[Klein Moretti]] ao consumir poções de [[Seq 9 - Vidente|Vidente]] e [[Seq 8 - Palhaço|Palhaço]]?
 - Por que a carta invertida d'[[Klein Moretti|O Tolo]] reaparece sistematicamente em adivinhações ligadas ao destino do [[Caderno da Família Antigonus]]?
-- Quais a mecânica e os rituais necessários para que o Sr. Tolo conceda itens materiais do espaço Acima da [[Névoa Cinza]] a fiéis e membros do [[Clube de Tarô]]?
+- A cerimônia de sacrifício d'[[Klein Moretti|O Tolo]] funcionará apenas com materiais comuns portadores de espiritualidade, ou exigirá materiais Beyonder?
 - Como abrir a [[Porta da Invocação]] sem materiais infundidos com espiritualidade?
 
 ## As Coincidências e os Incidentes em Tingen
@@ -53,7 +53,6 @@ tags:
 - Quem ou o que é [[Sr. Porta]], o ser preso na tempestade e perdido na escuridão que relatou a [[Guerra dos Quatro Imperadores]] a [[Roselle Gustav]], e qual foi seu papel na [[Quarta Época]]?
 - O que é e onde se localiza a misteriosa [[Terra Esquecida pelos Deuses|Terra Abandonada dos Deuses]] no extremo do [[Mar Sonia]]?
 - Por que a cúpula da [[Igreja do Senhor das Tempestades]] busca a Terra Abandonada dos Deuses em segredo?
-- Quais são as condições necessárias para conectar as estrelas carmesins e trazer novos membros para o palácio Acima da [[Névoa Cinza]]?
 - Por que não existe petróleo bruto a ser encontrado neste mundo?
 - Qual a identidade da organização ancestral secreta detentora da segunda [[Ardósia da Blasfêmia]] cujo nome Roselle temeu registrar?
 - Quem foi a entidade blasfemada que deu nome à [[Ardósia da Blasfêmia]] e quem a criou?

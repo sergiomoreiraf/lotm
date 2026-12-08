@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of the Mysteries
 
-- **Último Capítulo Processado:** Capítulo 219
+- **Último Capítulo Processado:** Capítulo 220 - O Teste Sacrificial de Klein
