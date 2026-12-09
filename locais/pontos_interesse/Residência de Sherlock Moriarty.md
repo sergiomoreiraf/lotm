@@ -17,6 +17,7 @@ Casa de dois andares localizada no nº 15 da Rua Minsk, no Burgo Cherwood de [[B
 ## Eventos no Local
 
 - [[Klein Moretti|Sherlock Moriarty]] instala-se na casa após assinar o contrato com [[Stelyn Sammer]] e decide nela iniciar sua atuação como detetive particular em [[Backlund]].
+- [[Meursault]] é morto dentro da casa ao atacar o detetive, que encena a cena como legítima defesa e entrega o caso à polícia de [[Backlund]], responsável pela perícia no local.
 
 ## Proprietários e Frequentadores
 

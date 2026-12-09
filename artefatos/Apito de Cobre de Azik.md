@@ -15,7 +15,7 @@ Um apito antigo e intrincado feito de cobre, portado originalmente pelo professo
 - Ao ser soprado com força, não emite som audível, mas produz uma sensação súbita de frieza e melancolia, convocando do subsolo um enorme mensageiro esquelético com chamas escuras nas órbitas oculares e quase quatro metros de altura.
 - O mensageiro recolhe cartas endereçadas e desaparece no chão ao soar de um novo sopro no apito.
 - Possui forte conexão com a [[Morte]], induzindo reanimação espontânea de cadáveres próximos na forma de zumbis agressivos atraídos pelo objeto, efeito confirmado por adivinhação que exige cautela ao portá-lo perto de cemitérios ou castelos antigos.
-- Em contato com um [[Corpo Espiritual]], expande e gela a espiritualidade da alma, transformando seus olhos em chamas negras e conferindo poderes fantasmagóricos: capacidade de levantar objetos leves como papéis, adagas e amuletos, além de conjurar um uivo que abala almas e induzir congelamento ao toque.
+- Em contato com um [[Corpo Espiritual]], expande e gela a espiritualidade da alma, transformando seus olhos em chamas negras e conferindo poderes fantasmagóricos: capacidade de levantar objetos leves como papéis, adagas e amuletos, além de conjurar um uivo que abala almas e induzir congelamento ao toque; o portador em forma espiritual sente-se mais forte e mais corpóreo ao carregá-lo.
 - Entra em violento conflito existencial com emanações do [[Eterno Sol Ardente]] (como o [[Amuleto do Sol Ardente]]), sendo repelido e tornando impossível manter simultaneamente seus efeitos ativos em uma alma.
 
 ## Histórico e Aparições

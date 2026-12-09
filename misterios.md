@@ -107,3 +107,4 @@ tags:
 - Quem matou [[Zreal Viktor Lee]] e lidou com seu espírito, impedindo a canalização de sua causa de morte?
 - O [[Embaixador da República Intis]] é ele próprio um Beyonder, ou há alguém ao seu redor capaz de canalizar espíritos por ele?
 - De quem são os olhos que aparecem no reflexo do espelho do banheiro ao lado de [[Klein Moretti]]?
+- Quem o [[Embaixador da República Intis]] enviará a [[Backlund]] ao confirmar a morte de [[Meursault]]?
