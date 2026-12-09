@@ -15,6 +15,7 @@ A magia ritualística é a prática de canalizar e direcionar espiritualidade po
 - **Idiomas Místicos:** O antigo [[Hermes]] é altamente eficaz para rituais por se originar diretamente da natureza (como o dracônico e o élfico), mas por sua natureza explícita e direta, oferece menos ocultação e proteção, elevando o perigo. O Hermes moderno foi modificado para mitigar esses riscos.
 - **Simbolismo e Numerologia:** O altar utiliza correspondências simbólicas precisas de acordo com a divindade. Flores da lua, rosas, limões, hortelã, baunilha noturna e flores do sono são associados à [[Deusa da Noite Eterna]]. Velas representam a divindade invocada e o próprio conjurador (corpo, espiritualidade, divindade).
 - **Estrutura de Encantamentos:** A formulação de feitiços exige uma estrutura geral onde o significado-chave seja pronunciado em [[Hermes]], permitindo flexibilidade criativa no restante do texto, desde que se evite qualquer blasfêmia ou termo desrespeitoso em relação à entidade invocada.
+- **Nome Honorífico:** Recitar o nome honorífico completo de uma existência oculta atrai sua atenção, com consequências em geral infelizes ou trágicas. Uma cerimônia incompleta reduz o risco, mas não impede que deuses e demônios malignos interessados respondam, e muitos desses seres ocultos são encarnações de divindades e demônios malignos.
 
 ## Rituais Modificados
 

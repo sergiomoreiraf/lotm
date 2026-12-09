@@ -43,6 +43,8 @@ Na reunião seguinte, essa tentativa toma forma: O Enforcado sacrificaria o mate
 
 O primeiro teste é bem-sucedido: a bordo do [[Vingador Azul]], [[Alger Wilson|O Enforcado]] ergue a passagem com materiais comuns portadores de espiritualidade, [[Klein Moretti|O Tolo]] a abre do palácio acima da névoa e recebe a [[Glândula Pituitária Completa de Salamandra Arco-Íris Madura|glândula pituitária]], que repassa a [[Audrey Hall|Justiça]]. A partir daí, sacrifícios e doações passam a ser meios de contato e de comércio entre os membros e o anfitrião, e Justiça passa a considerar o clube acima das outras organizações secretas.
 
+[[Klein Moretti|O Tolo]] identifica a primeira das duas candidatas de [[Backlund]] indicadas por [[Audrey Hall|Justiça]] ao ouvir sua oração e, sem responder formalmente, decide testar a reação, a atitude e o modo dela de lidar com as coisas, sem forçar ninguém a ingressar; à noite, puxa a candidata adormecida para a [[Névoa Cinza]] e corta a conexão antes que ela veja o espaço com clareza, confirmando que a recitação do nome honorífico basta para estabelecer uma conexão estável.
+
 ## Estrutura e Hierarquia
 
 - [[Klein Moretti|O Tolo]] — Fundador e testemunha dos comércios do clube.

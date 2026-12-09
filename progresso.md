@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of Mysteries
 
-- **Último Capítulo Processado:** Capítulo 225 - Orientação Imperceptível
+- **Último Capítulo Processado:** Capítulo 226 - A Xio Aterrorizada
