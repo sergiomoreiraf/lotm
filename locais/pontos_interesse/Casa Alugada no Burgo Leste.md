@@ -6,7 +6,7 @@ tags:
 
 # Casa Alugada no Burgo Leste
 
-Casa de um quarto alugada por [[Klein Moretti]] no Burgo Leste de [[Backlund]], distrito popular e inseguro da capital do [[Reino Loen]], como base para seus disfarces.
+Casa de um quarto alugada por [[Klein Moretti]] na Rua Palma Negra, no Burgo Leste de [[Backlund]], distrito popular e inseguro da capital do [[Reino Loen]], como base para seus disfarces.
 
 ## Estrutura e Funcionamento
 

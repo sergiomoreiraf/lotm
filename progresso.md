@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of the Mysteries
 
-- **Último Capítulo Processado:** Capítulo 223 - Três Coisas
+- **Último Capítulo Processado:** Capítulo 224 - Detetive de Estilo Metafísico

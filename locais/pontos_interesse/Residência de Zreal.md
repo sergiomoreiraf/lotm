@@ -19,6 +19,7 @@ Casa com terraço alugada pelo detetive [[Zreal Viktor Lee]] no nº 138 da Rua R
 
 - [[Ian]] fornece a [[Klein Moretti|Sherlock Moriarty]] o desenho do layout da casa, que orienta a infiltração.
 - Na madrugada, [[Klein Moretti|Sherlock Moriarty]] sobe pelo cano de água, entra pela sacada e encontra três homens de emboscada no quarto, adormecidos por seu [[Amuletos Místicos|amuleto do sono]]; recolhe da cama fios de cabelo castanho-amarelado para uma adivinhação por sonho.
+- Depois de interrogar um dos homens adormecidos, Klein restaura o quarto ao estado original, tranca a porta por dentro e deixa o imóvel pela janela oriel, que fecha com o auxílio de uma carta de tarô.
 
 ## Proprietários e Frequentadores
 

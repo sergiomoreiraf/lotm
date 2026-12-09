@@ -19,6 +19,7 @@ Zhou Mingrui transmigrou para o corpo de Klein Moretti, um cidadão do [[Reino L
 - [[As Leis do Misticismo e o Diário de Roselle]] — Conclui a leitura do diário de Roselle e apresenta gratuitamente ao Clube de Tarô as leis da Indestrutibilidade e da Conservação das Características Beyonder.
 - [[O Sacrifício Recebido e os Disfarces]] — Recebe a glândula pituitária por sacrifício, compra disfarces e aluga uma casa no Burgo Leste de Backlund.
 - [[O Primeiro Caso e o Pedido de Ian]] — Resolve o primeiro caso como detetive particular e é procurado por um adolescente que suspeita do sumiço de seu antigo empregador.
+- [[A Morte de Zreal e a Gangue Zmanger]] — Confirma a morte de Zreal, identifica Meursault e a gangue Zmanger e encerra o caso.
 
 ## Eventos Arquivados
 

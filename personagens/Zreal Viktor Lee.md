@@ -14,3 +14,5 @@ Detetive de [[Backlund]] que empregava [[Ian]] na coleta de notícias e informa�
 Não é visto desde que [[Ian]] passou a ser seguido; sua casa parecia normal, mas apresentava indícios de invasão e de que todos os minúsculos mecanismos haviam sido acionados. Outros detetives alegam tê-lo visto na festa de um colega, embora ele não responda ao contato combinado.
 
 Seu antigo auxiliar o supõe em um estado controlado, incapaz de enviar sinais de socorro. Fios de seu cabelo castanho-amarelado são recolhidos em sua casa por [[Klein Moretti|Sherlock Moriarty]] para uma adivinhação por sonho.
+
+Seu cadáver é encontrado em um canto de esgoto do Burgo Leste, com metade dos lábios arrancados, o nariz esmagado e o rosto parcialmente descarnado, coberto de larvas; a mediunidade de [[Klein Moretti|Sherlock Moriarty]] falha ao tentar canalizar a causa da morte, indicando que um Beyonder lidou com seu espírito.

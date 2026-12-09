@@ -26,6 +26,10 @@ Sofre com intensa poluição atmosférica e névoas amarelas espessas; segundo e
 
 Ao contrário de [[Cidade Tingen|Tingen]], tem muitas de suas vias reconstruídas com cimento ou asfalto, o que as deixa menos enlameadas mesmo sob chuva forte.
 
+## Infraestrutura Urbana
+
+Após a grande praga, o [[Reino Loen]] construiu na capital um avançado sistema de esgoto, superando de uma só vez a herança de [[Roselle Gustav]] na [[Império Intis|República Intis]]. As galerias são acessíveis por bueiros em esquinas do Burgo Leste.
+
 ## Locais e Pontos de Interesse
 
 - **Burgo Imperatriz:** Um distrito luxuoso que abriga residências de famílias nobres e de alta classe, como a [[Vila da Família Hall]] e a [[Mansão do Duque Negan]], além de jardins municipais públicos patrocinados pela nobreza. É fortemente monitorado.
