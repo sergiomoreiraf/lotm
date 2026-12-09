@@ -12,6 +12,8 @@ Gangue cujos homens atuam em [[Backlund]] e cujo nome significa "guerreiro" na l
 
 Seus homens aguardavam [[Ian]] na [[Residência de Zreal]] a mando de [[Meursault]], e um deles afirma desconhecer quem ordenou a vigilância.
 
+Em [[Backlund]], a gangue demonstra boa inteligência ao saber que [[Ian]] procurara o detetive [[Klein Moretti|Sherlock Moriarty]], e [[Meursault]] vai ao nº 15 da Rua Minsk oferecer dinheiro pela informação sobre o paradeiro do rapaz, acusado de roubar um item importante dele.
+
 ## Funcionamento e Regras
 
 - Ninguém além do chefe da gangue pode dar ordens a [[Meursault]].
@@ -19,4 +21,4 @@ Seus homens aguardavam [[Ian]] na [[Residência de Zreal]] a mando de [[Meursaul
 ## Estrutura e Hierarquia
 
 - Chefe (não nomeado) — comanda a gangue.
-- [[Meursault]] — "carrasco" da gangue.
+- [[Meursault]] — "carrasco" da gangue, considerado quase igual ao chefe.

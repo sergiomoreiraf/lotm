@@ -103,6 +103,7 @@ tags:
 - Qual a extensão das atividades e da rede de membros infiltrados dos [[Alquimistas da Psicologia]] em Backlund e Tingen?
 - O que [[Ian]] esconde sobre as investigações que [[Zreal Viktor Lee]] conduzia antes de morrer?
 - O que [[Ian]] foi procurar no cadáver de [[Zreal Viktor Lee]] ao voltar sozinho ao esgoto?
-- Por que a gangue [[Zmanger]] persegue [[Ian]]?
+- Que item importante [[Ian]] roubou de [[Meursault]]?
 - Quem matou [[Zreal Viktor Lee]] e lidou com seu espírito, impedindo a canalização de sua causa de morte?
 - Quem ordenou a [[Meursault]], carrasco da [[Zmanger]], que seus homens esperassem por [[Ian]] na casa de Zreal?
+- De quem são os olhos que aparecem no reflexo do espelho do banheiro ao lado de [[Klein Moretti]]?

@@ -14,7 +14,7 @@ Ex-cônsul da República Intis e autoproclamado imperador do [[Império Intis]].
 
 ### Trajetória Histórica e Invenções
 
-Teve suas realizações históricas e sua ascensão política como cônsul e imperador recordadas por [[Klein Moretti]], incluindo a invenção da máquina a vapor, melhorias em veleiros, a descoberta da rota para o [[Continente Sul]], a criação das cartas de tarô e seu reconhecimento pelo Deus do Artesanato (atualmente [[Deus do Vapor e da Maquinaria]]). 
+Teve suas realizações históricas e sua ascensão política como cônsul e imperador recordadas por [[Klein Moretti]], incluindo a invenção da máquina a vapor, melhorias em veleiros, a descoberta da rota para o [[Continente Sul]], a criação das cartas de tarô e seu reconhecimento pelo Deus do Artesanato (atualmente [[Deus do Vapor e da Maquinaria]]). Deixou manuscritos com desenhos de sua visão das máquinas do futuro, guardados na [[Igreja do Deus do Vapor e da Maquinaria]]. 
 
 Na turbulência de 1173, converteu o Reino Intis em [[Império Intis|República Intis]] e governou por dezenove anos como cônsul — reformando o código penal, protegendo a revolução industrial, tornando [[Lenburg]], [[Masin]] e [[Segar]] protetorados e subjugando [[Feysac]], [[Reino Loen]] e [[Feynapotter]] — antes de declarar-se César no final de 1192. Foi assassinado menos de seis anos depois, em 1198 da [[Quinta Época]], no [[Palácio Bordo Branco]], em uma conspiração liderada pela [[Igreja do Eterno Sol Ardente]], a [[Família Sauron]] e aristocratas.
 

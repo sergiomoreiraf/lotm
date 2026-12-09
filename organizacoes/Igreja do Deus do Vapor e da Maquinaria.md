@@ -18,6 +18,8 @@ Possuía o menor número e os menos perigosos Artefatos Selados entre as sete ig
 
 Mantém o [[Caminho do Erudito]] completo e um caminho relativamente completo de [[Seq 9 - Espreitador de Mistérios|Espreitador de Mistérios]], combinação que possibilita a [[Troca de Caminhos]] em Altas Sequências.
 
+Guarda os manuscritos de [[Roselle Gustav]] com desenhos de sua visão das máquinas do futuro, dos quais o inventor [[Leppard]] diz ter extraído seu veículo de tração humana.
+
 ## Estrutura e Hierarquia
 
 - [[Mente Coletiva da Maquinaria]] — Divisão interna de execução e segurança composta por Beyonders.

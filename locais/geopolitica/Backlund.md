@@ -30,6 +30,8 @@ Ao contrário de [[Cidade Tingen|Tingen]], tem muitas de suas vias reconstruída
 
 Após a grande praga, o [[Reino Loen]] construiu na capital um avançado sistema de esgoto, superando de uma só vez a herança de [[Roselle Gustav]] na [[Império Intis|República Intis]]. As galerias são acessíveis por bueiros em esquinas do Burgo Leste.
 
+O sistema público de carruagens puxadas por cavalos é semelhante ao de [[Cidade Tingen|Tingen]] e tem preço quase igual, mas a maioria das linhas fica confinada a um único bairro, de modo que trajetos entre distritos exigem transferências e custam mais. Cada distrito tem quase o tamanho de Tingen, e o Burgo Leste é pelo menos duas vezes maior.
+
 ## Locais e Pontos de Interesse
 
 - **Burgo Imperatriz:** Um distrito luxuoso que abriga residências de famílias nobres e de alta classe, como a [[Vila da Família Hall]] e a [[Mansão do Duque Negan]], além de jardins municipais públicos patrocinados pela nobreza. É fortemente monitorado.
@@ -39,6 +41,7 @@ Após a grande praga, o [[Reino Loen]] construiu na capital um avançado sistema
 - **Burgo Hillston:** Centro financeiro, comercial e econômico do [[Reino Loen]], onde ficam a Bolsa de Valores de Backlund, Câmara de Compensação, Centro de Futuros, as sedes dos sete principais bancos, fundos fiduciários, empresas ferroviárias e de comércio de carga a granel, além da casa escura e sombria do detetive [[Isengard Stanton]].
 - **Burgo Cherwood:** Distrito ribeirinho do [[Rio Tussock]], vizinho ao Burgo Oeste, com três estações do [[Metrô de Backlund]], muitas pequenas empresas e prédios residenciais (como os da Rua Minsk, onde ficam a [[Residência de Sherlock Moriarty]] no nº 15, a casa da família Sammer no nº 17 e a casa de [[Madame Doris]] no nº 58). Abriga a [[Catedral do Vento Sagrado]], antiga sede da [[Igreja do Senhor das Tempestades]].
 - **Burgo Oeste:** Distrito da capital às margens do [[Rio Tussock]], também referido como Oeste de Backlund e distinto do homônimo de [[Cidade Tingen]]. Abriga magnatas muito ricos e é fortemente monitorado.
+- **Burgo St. George:** Distrito onde fica a Rua Sird, endereço da [[Residência de Leppard]], oficina do inventor homônimo.
 - **Ponte de Backlund:** Área da capital com a maior concentração de vagabundos, apontada por [[Isengard Stanton]] como centro do provável raio de atividade de [[Qilangos]]. No nº 138 da Rua Rosa fica a [[Residência de Zreal]], casa com terraço alugada pelo detetive [[Zreal Viktor Lee]]; na Rua Portão de Ferro fica o [[Bar dos Corajosos]], onde [[Ian]] indica o contato de armas [[Kaspars Kalinin]].
 - **Oeste de Backlund:** Distrito onde fica a [[Loja de Departamentos Philip]], loja de departamentos restrita a nobres e ricos qualificados como membros.
 - [[Residência do Visconde Glaint]]
