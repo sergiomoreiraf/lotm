@@ -16,3 +16,4 @@ Uma poção de Sequência 9 do [[Caminho do Espectador]], focada na mente e na h
 
 - **Mente e Observação Aguçadas:** Capacidade de analisar o comportamento humano com extrema precisão, vislumbrando os pensamentos reais de indivíduos através de suas emoções, conduta e mantras.
 - **Condição de Observador:** Exigência de que o usuário atue estritamente como um espectador no palco social, independentemente do ambiente.
+- **Orientação Imperceptível:** Capacidade de ler as preferências de alguém e dispor as circunstâncias para conduzi-lo, de modo que a pessoa sinta ter agido por vontade própria.

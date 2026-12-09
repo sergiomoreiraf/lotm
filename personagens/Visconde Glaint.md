@@ -26,3 +26,9 @@ Investiga a prisão de [[Xio Derecha]] a pedido de [[Audrey Hall]], confirmando 
 Aguarda [[Audrey Hall]] na porta lateral de sua residência depois da festa, elogia seu disfarce citando uma descrição do Imperador [[Roselle Gustav]] e a acompanha de carruagem até a [[Reunião Secreta de Backlund]].
 
 Acompanha [[Audrey Hall]], [[Fors Wall]] e [[Xio Derecha]] na [[Reunião Secreta de Backlund]], onde solicita aos organizadores a fórmula de [[Seq 9 - Boticário|Sequência 9: Boticário]] visando garantir saúde e proteção contra enfermidades graves e ferimentos.
+
+### A Recompensa e a Biblioteca
+
+Assiste no escritório de sua residência ao pagamento de 800 libras feito por [[Audrey Hall]] a [[Xio Derecha]] e [[Fors Wall]] e sente inveja da naturalidade com que a amiga distribui dinheiro, embora o valor não lhe pese.
+
+Promete pagamento substancial a quem conseguir a fórmula de [[Seq 9 - Boticário|Boticário]] e empresta aos convidados os livros de sua biblioteca que escolhem, entre eles *História da Aristocracia do Reino de Loen*.

@@ -1,0 +1,12 @@
+---
+tags:
+  - resumo
+---
+
+# Resumo - Capítulo 225
+
+[[Klein Moretti|Sherlock Moriarty]] recua do esgoto sem tocar no corpo de [[Zreal Viktor Lee]] ao ouvir um som ecoar pelas galerias, volta ao quarto alugado no Burgo Leste para tirar o disfarce e só entra em casa, no Burgo Cherwood, depois de dar voltas e confirmar que ninguém o segue. Ao amanhecer, é [[Ian]] quem bate à porta, e o adolescente não se mostra muito surpreso ao ouvir que o detetive encontrou o cadáver, como se já esperasse o pior. Klein o leva de volta às galerias, onde o corpo está ainda mais consumido — falta-lhe um braço e metade das costelas, o que ele julga impossível para um rato —, e Ian reconhece o antigo empregador antes de encerrar a missão. Com os três favores prometidos ainda em aberto, Klein pede apenas um caminho para comprar armas e balas sem licença completa de porte, e Ian o manda ao [[Bar dos Corajosos]], na Rua Portão de Ferro do distrito da Ponte de Backlund, à procura de [[Kaspars Kalinin]], dizendo que o Velhote o apresentou.
+
+Depois da despedida, Klein dobra o caminho e observa [[Ian]] retornar sozinho e cauteloso ao esgoto, descendo outra vez ao local do corpo. A cena alimenta a suspeita de que houvesse alguma pista no cadáver e de que o caso seja mais profundo do que parecia; satisfeita a curiosidade, ele decide partir de verdade e procurar Kaspars dois dias depois.
+
+Na hora do chá, no escritório da [[Residência do Visconde Glaint]], [[Audrey Hall|Justiça]] entrega a [[Xio Derecha]] e [[Fors Wall]] um envelope com 800 libras e lamenta tê-las exposto a perigo. [[Visconde Glaint]] promete pagamento substancial pela fórmula de [[Seq 9 - Boticário|Boticário]], e Xio conta que o contato recente com alguém suspeito de ser dos [[Alquimistas da Psicologia]] deve render pistas sobre a poção de [[Seq 9 - Espectador|Espectador]] que Audrey busca. Os convidados escolhem livros na biblioteca e Xio leva *História da Aristocracia do Reino de Loen*; à noite, encontra escondido na capa um papel antigo com [[Símbolos Especiais de Roselle]] na frente e, no verso, um parágrafo em [[Hermes]] antigo que decifra como "O Tolo que não pertence a esta era", "o misterioso governante acima da névoa cinza" e "o [[Klein Moretti|Rei do Amarelo e do Preto]] que traz boa sorte". Audrey, recém-avançada à Sequência 8, observa tudo em silêncio: foi ela quem dispôs os livros de antemão, convencida de que deixar quem é guiado acreditar que agiu por vontade própria é uma manifestação dos poderes de um [[Seq 9 - Espectador|Espectador]].

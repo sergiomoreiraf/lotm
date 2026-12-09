@@ -3,6 +3,6 @@ tags:
   - meta/progresso
 ---
 
-# Progresso de Leitura: Lord of the Mysteries
+# Progresso de Leitura: Lord of Mysteries
 
-- **Último Capítulo Processado:** Capítulo 224 - Detetive de Estilo Metafísico
+- **Último Capítulo Processado:** Capítulo 225 - Orientação Imperceptível

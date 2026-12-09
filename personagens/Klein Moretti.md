@@ -6,6 +6,7 @@ aliases:
   - O Tolo
   - Sherlock Moriarty
   - Rei do Amarelo e Preto
+  - Rei do Amarelo e do Preto
 ---
 
 # Klein Moretti

@@ -12,7 +12,7 @@ Fors Wall é uma autora de 23 anos, residente em [[Backlund]] e ex-médica de cl
 
 ## Fases da Narrativa
 
-- [[O Desfecho da Caçada]] — Descobre pela imprensa a morte de Qilangos, calcula os riscos de cada uma e aguarda a metade da recompensa.
+- [[O Desfecho da Caçada]] — Descobre pela imprensa a morte de Qilangos, calcula os riscos de cada uma e recebe sua parte na recompensa.
 
 ## Eventos Arquivados
 

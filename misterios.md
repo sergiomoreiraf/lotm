@@ -101,6 +101,8 @@ tags:
 - Quem é o [[Senhor Z|Sr. Z]], destinatário das cartas de Sirius Arapis a quem foi prometido o massacre ritualístico dos habitantes de Tingen?
 - O líder da Reunião Secreta de Backlund, [[Sr. A]], é de fato um Oráculo da [[Ordem Aurora]]?
 - Qual a extensão das atividades e da rede de membros infiltrados dos [[Alquimistas da Psicologia]] em Backlund e Tingen?
-- O que [[Ian]] esconde sobre as investigações que [[Zreal Viktor Lee]] conduzia antes de morrer, e por que a gangue [[Zmanger]] o persegue?
+- O que [[Ian]] esconde sobre as investigações que [[Zreal Viktor Lee]] conduzia antes de morrer?
+- O que [[Ian]] foi procurar no cadáver de [[Zreal Viktor Lee]] ao voltar sozinho ao esgoto?
+- Por que a gangue [[Zmanger]] persegue [[Ian]]?
 - Quem matou [[Zreal Viktor Lee]] e lidou com seu espírito, impedindo a canalização de sua causa de morte?
 - Quem ordenou a [[Meursault]], carrasco da [[Zmanger]], que seus homens esperassem por [[Ian]] na casa de Zreal?
