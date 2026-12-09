@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of the Mysteries
 
-- **Último Capítulo Processado:** Capítulo 222 - O Primeiro Emprego
+- **Último Capítulo Processado:** Capítulo 223 - Três Coisas

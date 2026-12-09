@@ -10,3 +10,5 @@ Adolescente de quinze ou dezesseis anos, de olhos vermelhos brilhantes, que usa 
 ## Evolução narrativa
 
 Procura [[Klein Moretti|Sherlock Moriarty]] depois de ser seguido por alguém com más intenções e de suspeitar que o sumiço de [[Zreal Viktor Lee]] tenha relação com o próprio encontro; não obtém auxílio da polícia, por não ter sido atingido o prazo legal de desaparecimento, nem de detetives conhecidos do antigo empregador, que afirmam tê-lo visto na festa de um colega.
+
+Sustenta que os detetives viram o verdadeiro Zreal, mas em um estado controlado que o impedia de pedir socorro, e contrata Klein para confirmar sua condição atual, pagando cinco libras adiantadas e prometendo três favores fáceis depois da missão. Recusa informar como ser contatado, dizendo que aparecerá na hora certa, e omite as investigações recentes do detetive e as informações que ele fora instruído a coletar. Guarda o dinheiro em ordem impecável, com os retratos dos antigos reis voltados para cima.

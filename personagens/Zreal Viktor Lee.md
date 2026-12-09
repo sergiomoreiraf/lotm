@@ -7,6 +7,10 @@ tags:
 
 Detetive de [[Backlund]] que empregava [[Ian]] na coleta de notícias e informações e mantinha com ele um método combinado de contato.
 
+É do Sul, onde vivem seus pais, parentes e amigos, e veio sozinho para a capital, onde construiu nome próprio; solteiro, mora em uma casa com terraço alugada no nº 138 da Rua Rosa, em Ponte de Backlund, e contrata apenas duas empregadas temporárias.
+
 ## Evolução narrativa
 
 Não é visto desde que [[Ian]] passou a ser seguido; sua casa parecia normal, mas apresentava indícios de invasão e de que todos os minúsculos mecanismos haviam sido acionados. Outros detetives alegam tê-lo visto na festa de um colega, embora ele não responda ao contato combinado.
+
+Seu antigo auxiliar o supõe em um estado controlado, incapaz de enviar sinais de socorro. Fios de seu cabelo castanho-amarelado são recolhidos em sua casa por [[Klein Moretti|Sherlock Moriarty]] para uma adivinhação por sonho.
