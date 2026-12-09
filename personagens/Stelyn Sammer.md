@@ -12,3 +12,5 @@ Esposa de [[Luke Sammer]] e moradora do nº 17 da Rua Minsk, no Burgo Cherwood d
 ## Evolução narrativa
 
 Recebe [[Klein Moretti|Sherlock Moriarty]] em sua residência, negocia o aluguel da [[Residência de Sherlock Moriarty]] por meio ano ao valor de 25 libras (18 solis por semana e 1 soli pelo uso dos móveis) e orienta o novo vizinho sobre o custo de vida no Burgo Cherwood, recomendando uma renda semanal mínima de 3 libras.
+
+Pergunta ao vizinho quanto um detetive particular recebe e detalha o padrão de vida do bairro: cinco libras por semana sustentam conforto, com empregada, sinfonia, ópera, tênis e bons restaurantes, e sete libras seriam o mínimo para uma vida realmente decente; lamenta não morar nos subúrbios, onde teria jardim e o marido poderia comprar uma carruagem nova com dois potros.

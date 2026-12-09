@@ -109,3 +109,4 @@ tags:
 - O [[Embaixador da República Intis]] é ele próprio um Beyonder, ou há alguém ao seu redor capaz de canalizar espíritos por ele?
 - De quem são os olhos que aparecem no reflexo do espelho do banheiro ao lado de [[Klein Moretti]]?
 - Quem o [[Embaixador da República Intis]] enviará a [[Backlund]] ao confirmar a morte de [[Meursault]]?
+- Quem enviou a [[Xio Derecha]] o bilhete que a convida a conversar no escritório e o que ele teria de que ela precisa?

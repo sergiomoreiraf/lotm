@@ -12,3 +12,5 @@ Ao lado de [[Xio Derecha]], [[Fors Wall]] acompanha a compra da fórmula de [[Se
 Senta-se com Xio na reunião do Burgo Imperatriz e observa o quadro-negro, sem notícias de qualquer fórmula posterior para o próprio caminho de [[Seq 9 - Aprendiz|Aprendiz]], enquanto a amiga calcula o preço da fórmula de Xerife e a raridade dos Árbitros.
 
 Quando Xio anuncia o pedido de exorcismo por 30 libras, é conduzida com ela à sala privada e ouve a apresentação do homem de máscara branca como crente do [[Eterno Sol Ardente]]; espanta-se por ver um crente vivo do Sol e avalia que, em exorcismo e purificação, um seguidor do Sol é um profissional, assistindo ao [[Ritual de Purificação]] que as envolve em uma luz quente e confortável.
+
+Ao fim da cerimônia, ouve o crente declarar o espírito exorcizado e ver a amiga receber a água do emblema do Sol para aspergir o quarto; deixa a sala com Xio e presencia a entrega do bilhete que convida a Árbitra a uma conversa no escritório.

@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of Mysteries
 
-- **Último Capítulo Processado:** Capítulo 230 - Interrogatório
+- **Último Capítulo Processado:** Capítulo 231 - Perdas
