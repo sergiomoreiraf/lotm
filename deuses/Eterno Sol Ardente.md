@@ -29,3 +29,4 @@ Uma das sete divindades ortodoxas do [[Continente Norte]].
 
 - Sua imagem — um sol dourado e resplandecente — irrompeu na adivinhação onírica de [[Klein Moretti]] no espaço da [[Névoa Cinza]] sobre a origem do líquido dourado do [[Artefato Selado 3-0782|Emblema Sagrado do Sol Mutante]], incendiando o corpo do adivinho e danificando o palácio acima da névoa cinza.
 - O poder desviado de seu domínio pelo [[Ritual Dualístico]] executado na [[Catedral de Morse]] manifestou-se como uma luz solar intensa sobre a cidade por alguns minutos, embora o objeto consagrado tenha permanecido aparentemente inalterado.
+- A luz purificadora invocada por um [[Crente do Sol de Máscara Branca|crente do Sol]] em [[Backlund]] irrompeu do emblema do Sol e envolveu os presentes em um calor confortável, conforme o [[Ritual de Purificação]].

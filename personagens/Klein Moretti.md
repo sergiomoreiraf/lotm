@@ -24,6 +24,7 @@ Zhou Mingrui transmigrou para o corpo de Klein Moretti, um cidadão do [[Reino L
 - [[O Teste da Candidata Xio]] — Identifica Xio como candidata ao Clube de Tarô, puxa-a para a Névoa Cinza e descobre os limites de sua conexão estelar.
 - [[O Investimento em Leppard e os Olhos no Espelho]] — Recusa a oferta de Meursault por Ian, financia o inventor Leppard e vê um par de olhos no espelho.
 - [[A Denúncia e a Fé Declarada]] — Encobre a morte de Meursault, denuncia o caso à polícia e declara falsa fé no Deus do Vapor e da Maquinaria para evitar os Falcões Noturnos.
+- [[O Interrogatório de Sherlock Moriarty]] — Confirma suas declarações sob a pressão mental de um Interrogador, identifica o embaixador nas fotos e é liberado mediante fiança.
 
 ## Eventos Arquivados
 

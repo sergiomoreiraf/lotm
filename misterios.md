@@ -81,6 +81,7 @@ tags:
 - Qual a verdadeira natureza do líquido dourado purificador extraído do [[Artefato Selado 3-0782|Emblema Sagrado do Sol Mutante]]?
 - Quem era o homem de túnica branca tombado em sacrifício diante do altar?
 - Qual dos caminhos candidatos — [[Caminho do Árbitro|Árbitro]], [[Caminho do Imperador das Trevas|Imperador das Trevas]], [[Caminho do Caçador|Caçador]], [[Caminho do Criminoso|Criminoso]] ou [[Caminho do Prisioneiro|Prisioneiro]] — é o caminho correlato ao da [[Seita Demoníaca]]?
+- O que provocou o calor nas costas da mão de [[Klein Moretti]] na delegacia de [[Backlund]], e por que os quatro pontos pretos ligados ao espaço acima da [[Névoa Cinza]] não se manifestaram?
 
 ## Itens e Artefatos
 

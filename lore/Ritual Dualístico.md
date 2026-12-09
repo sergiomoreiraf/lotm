@@ -16,3 +16,4 @@ Variante de [[Magia Ritualística]] empregada na confecção de amuletos, na qua
 ## Usos e Aparições de Uso
 
 - [[Klein Moretti]] aplica o método na [[Catedral de Morse]] para confeccionar dois [[Amuleto do Sol Ardente|Amuletos do Sol Ardente]] a partir do [[Artefato Selado 3-0782|Emblema Sagrado do Sol Mutante]], usando óleo essencial do sol de girassóis de borda negra, dourada e branca, pó de cidra dourada com dedos e pó de alecrim, e gravando nas fatias de ouro os símbolos, números de caminho, características mágicas e encantamentos com uma faca de trinchar.
+- Um [[Crente do Sol de Máscara Branca|crente do Sol]] emprega o método em um [[Ritual de Purificação]] em [[Backlund]], acendendo duas velas a partir de um emblema do Sol colocado sobre uma mesa redonda.

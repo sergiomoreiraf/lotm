@@ -19,6 +19,7 @@ Teve sua sede principal localizada em [[Backlund]] até o final da última Époc
 ## Funcionamento e Regras
 
 - **Casos Beyonder em Backlund:** Com a sede em [[Backlund]] no Burgo Cherwood, os casos envolvendo Beyonders na capital são frequentemente encaminhados à Igreja, desde que as pessoas envolvidas sejam crentes do [[Senhor das Tempestades]].
+- **Conflito com o Sol:** o grande conflito com a [[Igreja do Eterno Sol Ardente]] impediu que esta obtivesse o direito de pregar no [[Reino Loen]], restringindo a fé no Sol no país.
 
 ## Estrutura e Hierarquia
 

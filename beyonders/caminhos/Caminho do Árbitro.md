@@ -18,3 +18,4 @@ Um dos caminhos Beyonder do divino, caracterizado pela concessão de autoridade,
 ## Observações
 
 - **Candidato a Sinônimo de Guerra:** [[Klein Moretti]] considera este caminho pouco provável como correlato de guerra, já que as Sequências conhecidas aparentam inclinação para julgamento e testes.
+- **Controle e Raridade:** a linha pertence à família real e aos militares, com todos os aspectos rigorosamente controlados; os vazamentos vêm de um pequeno número de nobres destituídos, quase não há fórmulas completas para as Sequências baixas e médias, e os ingredientes principais são controlados e difíceis de obter, o que torna raros os Beyonders que escolhem esta Sequência.
