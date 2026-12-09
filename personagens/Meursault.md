@@ -12,3 +12,7 @@ Homem magro, de aparência capaz e pele escura, líder do grupo que perseguiu [[
 Seu rosto surge na luz espiritual de um dos homens que aguardavam Ian na [[Residência de Zreal]]: o subordinado afirma ter sido enviado por ele para esperar pelo rapaz e desconhece quem deu a ordem, pois ninguém além do chefe da gangue pode comandá-lo.
 
 Em [[Backlund]], bate à porta da casa de [[Klein Moretti|Sherlock Moriarty]] no Burgo Cherwood para contratá-lo na busca de [[Ian|Ian Wright]], a quem chama de ladrão de um item importante, e oferece de 10 a 50 libras pela informação; diante da recusa do detetive, estuda-o em silêncio e se retira sem se despedir.
+
+Ataca o detetive dentro de casa com uma zarabatana e um corpo a corpo brutal, movendo-se com velocidade e força muito superiores às de um homem comum, e persegue-o pelos cômodos sem lhe dar chance de sacar cartas ou amuletos; é atingido na garganta por um modelo de contrato arremessado como dardo e morre no local.
+
+Era um Beyonder de baixa sequência dedicado ao combate corpo a corpo, e recebera do [[Embaixador da República Intis]] a poção e o dinheiro que o tornaram o poder por trás da [[Zmanger]]. De seu cadáver precipita-se uma característica Beyonder em forma de gelatina vermelho-escura.

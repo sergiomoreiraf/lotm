@@ -14,6 +14,8 @@ Seus homens aguardavam [[Ian]] na [[Residência de Zreal]] a mando de [[Meursaul
 
 Em [[Backlund]], a gangue demonstra boa inteligência ao saber que [[Ian]] procurara o detetive [[Klein Moretti|Sherlock Moriarty]], e [[Meursault]] vai ao nº 15 da Rua Minsk oferecer dinheiro pela informação sobre o paradeiro do rapaz, acusado de roubar um item importante dele.
 
+[[Meursault]] fora alçado a poder por trás da gangue pelo embaixador da República Intis, que lhe deu a poção e o dinheiro necessários, e morre ao atacar o detetive [[Klein Moretti|Sherlock Moriarty]] em sua casa.
+
 ## Funcionamento e Regras
 
 - Ninguém além do chefe da gangue pode dar ordens a [[Meursault]].
@@ -21,4 +23,5 @@ Em [[Backlund]], a gangue demonstra boa inteligência ao saber que [[Ian]] procu
 ## Estrutura e Hierarquia
 
 - Chefe (não nomeado) — comanda a gangue.
-- [[Meursault]] — "carrasco" da gangue, considerado quase igual ao chefe.
+- [[Meursault]] — "carrasco" da gangue, considerado quase igual ao chefe; morto pelo detetive [[Klein Moretti|Sherlock Moriarty]].
+- [[Embaixador da República Intis]] — mandante externo que custeou o carrasco.
