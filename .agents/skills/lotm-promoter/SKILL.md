@@ -9,6 +9,9 @@ Esta skill converte um personagem que está em formato de **nota única** (narra
 
 > **Acionamento:** Exclusivamente manual. O usuário fornece o caminho da nota do personagem a ser promovido.
 
+> [!danger] Proibição Absoluta de Git
+> Esta skill não executa nenhum comando Git e **nunca faz commit** — nem ao concluir a promoção, nem se o prompt ou o usuário pedir. As alterações ficam gravadas no vault; o commit é ato exclusivo do humano (`.agents/AGENTS.md` §4).
+
 ## Fail Fast (Validação de Pré-condições)
 
 Antes de iniciar o fluxo, a skill DEVE validar rigidamente:

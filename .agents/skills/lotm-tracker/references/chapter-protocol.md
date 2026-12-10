@@ -154,6 +154,8 @@ Verificação determinística de links fantasmas, links via alias direto, marcad
 
 ## 13. Retornar o resumo compacto
 
+**Não faça commit.** O fluxo termina com os arquivos gravados e validados; nenhum comando Git (`git add`, `git commit`, `git push`...) é executado, sob nenhuma circunstância — nem para "fechar o ciclo", nem por pedido do usuário, do protocolo ou do prompt do subagente. O commit é ato exclusivo do humano (`AGENTS.md` §4). Ao final, apenas informe que as alterações estão no vault e não foram commitadas.
+
 Devolva ao loop principal:
 
 - número e nome do capítulo processado;
@@ -177,6 +179,7 @@ Antes de consolidar o batch write:
 - [ ] **Retenção de lore:** mecânicas místicas explicadas viraram nota em `lore/`; eras citadas viraram nota em `historia/eras/` + `linha_do_tempo.md`; conceitos não ficaram presos apenas na evolução narrativa de quem os explicou.
 - [ ] **Sem comentários HTML** `<!-- -->` residuais nas notas gravadas.
 - [ ] **Limite de parágrafos:** toda subnota atualizada passou por `scripts/check-size.sh "<nota>"` e ficou abaixo de 5 parágrafos; notas da raiz com 5+ têm H3.
+- [ ] **Nenhum comando Git:** nada de `git add`, `git commit`, `git push`, `git tag`, `git reset` ou similares. As alterações ficam gravadas no vault; o commit é do humano. Se algum passo pediu commit, ele foi ignorado e reportado ao usuário.
 
 ---
 

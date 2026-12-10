@@ -9,6 +9,9 @@ Esta skill automatiza o arquivamento das subnotas ativas de um personagem em for
 
 > **Acionamento:** Exclusivamente manual. O usuário fornece o caminho da nota principal do personagem em formato MOC (ex: `personagens/Alger Wilson.md`).
 
+> [!danger] Proibição Absoluta de Git
+> Esta skill não executa nenhum comando Git e **nunca faz commit** — nem ao concluir o arquivamento, nem se o prompt ou o usuário pedir. As alterações ficam gravadas no vault; o commit é ato exclusivo do humano (`.agents/AGENTS.md` §4).
+
 ## Fail Fast (Validação de Pré-condições)
 
 Antes de iniciar o fluxo, a skill DEVE validar rigidamente:

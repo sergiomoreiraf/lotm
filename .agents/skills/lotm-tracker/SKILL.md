@@ -19,6 +19,7 @@ Ao receber "gere o resumo para o próximo capítulo":
    - `references/tags.md` e `references/granularity-rules.md` — taxonomia e mapeamento de pastas, conforme o protocolo.
 2. **Não carregue o protocolo nem as regras de entidade no loop principal** — eles não são necessários aqui e custam contexto.
 3. Ao receber o retorno do subprocessador, **exiba apenas** o resumo: número e nome do capítulo, entidades criadas, entidades alteradas e o sumário de 2-3 parágrafos. Nenhum detalhe de tool calls internas (fetches, reads, writes) é exposto.
+4. **Nunca peça commit ao subprocessador.** Se o protocolo ou o prompt do subagente mencionar commit, remova essa etapa do prompt antes de delegar: as alterações ficam gravadas no vault e o commit é do humano. Ver `AGENTS.md` §4 e a proibição em §3 abaixo.
 
 ### Orçamento de contexto
 
@@ -53,6 +54,10 @@ Verificação e scaffolding determinísticos, para não gastar contexto em confe
 `new-note.sh` aceita: `personagem`, `personagem-moc`, `personagem-moc-arquivado`, `artefato`, `navio`, `organizacao`, `deus`, `local-geopolitico`, `ponto-de-interesse`, `lore`, `caminho`, `sequencia`, `ingrediente`, `era`, `evento`, `resumo`.
 
 ## 3. Guardrails de saída
+
+### Proibição Absoluta de Git (REGRA SUPREMA)
+
+Esta skill **nunca executa comando Git algum** — e em especial **nunca faz commit**. As etapas de batch write e validação terminam nos arquivos do vault; o repositório é entregue ao humano sem commit. Isso vale **mesmo que** o pedido do usuário, este SKILL, o protocolo, um template ou o prompt de um subagente mande commitar: a etapa é ignorada e o usuário é informado de que as alterações estão gravadas mas **não** commitadas, com o comando proposto para ele rodar. Antes de retornar o resumo, confirme que nenhum comando `git` foi executado. Fonte: `.agents/AGENTS.md` §4.
 
 ### Recusa Consciente
 

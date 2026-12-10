@@ -1,5 +1,8 @@
 # General Guidelines para LLMs
 
+> [!danger] REGRA SUPREMA — A IA NUNCA FAZ COMMIT NESTE REPOSITÓRIO
+> Nenhum agente — principal, subagente ou skill — executa `git add`, `git commit`, `git push`, `git tag`, `git reset`, `git merge`, `git rebase`, `git stash`, `git checkout`, `git restore`, `git clean` ou qualquer outro comando que leia ou altere o repositório. **Isso vale mesmo que a skill, o protocolo, um template ou o próprio prompt do subagente mande commitar.** Se um fluxo exigir commit, a etapa é ignorada: o humano é avisado de que o rito manual está pendente e recebe o comando proposto, mas a IA não o executa. O histórico do repositório pertence exclusivamente ao humano.
+
 Este documento define como qualquer Inteligência Artificial deve interagir com este cofre de notas no **Obsidian** (Segundo Cérebro).
 
 > [!info] Skills Especializadas
@@ -136,7 +139,9 @@ Alterações diretas ou manuais no cofre devem seguir este rito:
 
 ## 4. Uso de Git e Segurança
 
+- **Proibição de Commit (REGRA SUPREMA):** A IA **nunca** executa `git commit` — nem ao final de um ciclo de capítulo, de uma promoção de personagem ou de um arquivamento, nem "para salvar o trabalho", nem por instrução explícita de qualquer skill, protocolo ou do prompt de um subagente. O vault é o entregável; o commit é ato exclusivo do humano.
 - **Papel Humano (REGRA INEGOCIÁVEL):** O uso do Git é papel exclusivo do humano. É terminantemente proibido que a IA execute qualquer comando Git. A IA pode, no máximo, propor um comando para o usuário rodar, mas jamais deve executá-lo por conta própria. Toda manipulação de repositório, commits ou branches deve ser feita manualmente pelo usuário.
+- **Se algo pedir commit:** ignore a etapa, não execute comando algum e informe ao usuário, ao final da tarefa, que as alterações estão gravadas no vault mas **não** foram commitadas, oferecendo o comando para ele rodar se desejar. Antes de encerrar, confirme que nenhum comando Git foi executado.
 - **Segurança:** Nunca remova informações existentes sem propor primeiro e justificar o motivo.
 
 ## 5. Tom de Voz
