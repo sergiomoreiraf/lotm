@@ -105,11 +105,11 @@ tags:
 - Por que [[Ian]] removeu um dos dentes da boca do cadáver de [[Zreal Viktor Lee]]?
 - Que organização está por trás de [[Ian]] e de [[Zreal Viktor Lee]]?
 - Que mensagem [[Ian]] levou ao escritório de telégrafo da Rua Bacardi?
-- Que item de grande importância envolve [[Ian]], a ponto de [[Embaixador da República Intis|o embaixador da República Intis]] em [[Backlund]] exigir que o rapaz seja trazido vivo?
+- Que item de grande importância envolve [[Ian]], a ponto de [[Bakerland Jean Madan|o embaixador da República Intis]] em [[Backlund]] exigir que o rapaz seja trazido vivo?
 - Quem matou [[Zreal Viktor Lee]] e lidou com seu espírito, impedindo a canalização de sua causa de morte?
-- O [[Embaixador da República Intis]] é ele próprio um Beyonder, ou há alguém ao seu redor capaz de canalizar espíritos por ele?
+- O [[Bakerland Jean Madan|embaixador da República Intis]] é ele próprio um Beyonder, ou há alguém ao seu redor capaz de canalizar espíritos por ele?
 - De quem são os olhos que aparecem no reflexo do espelho do banheiro ao lado de [[Klein Moretti]]?
-- Quem — ou o que — virou o papel sobre a mesa de [[Klein Moretti]] enquanto ele dormia, sem que a adivinhação por moeda acusasse invasão do quarto?
-- Quem o [[Embaixador da República Intis]] enviará a [[Backlund]] ao confirmar a morte de [[Meursault]]?
+- Qual Beyonder a serviço do [[Bakerland Jean Madan|embaixador da República Intis]] manipula o verme preto como ferro que entra no quarto de [[Klein Moretti]]?
+- Quem o [[Bakerland Jean Madan|embaixador da República Intis]] enviará a [[Backlund]] ao confirmar a morte de [[Meursault]]?
 - Quem é o [[Homem de Máscara Dourada]] que recruta [[Xio Derecha]] na [[Reunião Secreta de Backlund]] e a que grupo ele pertence?
 - Que relação tem o [[Maric|Homem de Colete Preto]] com os [[Zumbis]] que jogam pôquer na sala dos fundos do [[Bar dos Corajosos]]?

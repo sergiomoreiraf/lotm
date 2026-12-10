@@ -5,7 +5,7 @@ tags:
 
 # A Trilha de Ian e o Papel Virado
 
-Em [[Backlund]], [[Klein Moretti|Sherlock Moriarty]] aprofunda a adivinhação por sonho sobre [[Ian]], descobre a poção de [[Meursault]] e deixa uma declaração à vista para o [[Embaixador da República Intis]].
+Em [[Backlund]], [[Klein Moretti|Sherlock Moriarty]] aprofunda a adivinhação por sonho sobre [[Ian]], descobre a poção de [[Meursault]] e deixa uma declaração à vista para o [[Bakerland Jean Madan|Embaixador da República Intis]].
 
 ## Evolução narrativa
 

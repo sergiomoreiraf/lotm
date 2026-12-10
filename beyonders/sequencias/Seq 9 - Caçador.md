@@ -7,7 +7,7 @@ aliases:
 
 # Seq 9 - Caçador
 
-A Sequência 9, de entrada, do [[Caminho do Caçador]]. Foi a poção entregue pelo [[Embaixador da República Intis]] a [[Meursault]] para torná-lo o poder por trás da gangue [[Zmanger]] em [[Backlund]].
+A Sequência 9, de entrada, do [[Caminho do Caçador]]. Foi a poção entregue pelo [[Bakerland Jean Madan|Embaixador da República Intis]] a [[Meursault]] para torná-lo o poder por trás da gangue [[Zmanger]] em [[Backlund]].
 
 ## Poderes Conhecidos
 

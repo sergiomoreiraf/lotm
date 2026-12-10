@@ -16,7 +16,7 @@ Em [[Backlund]], a gangue demonstra boa inteligência ao saber que [[Ian]] procu
 
 [[Meursault]] fora alçado a poder por trás da gangue pelo embaixador da República Intis, que lhe deu a poção e o dinheiro necessários, e morre ao atacar o detetive [[Klein Moretti|Sherlock Moriarty]] em sua casa.
 
-A polícia de [[Backlund]] é informada de que [[Meursault]] era o carrasco da gangue, e [[Klein Moretti|Sherlock Moriarty]] considera que o [[Embaixador da República Intis]] poderia ordenar a seus membros que chamassem a polícia para localizá-lo.
+A polícia de [[Backlund]] é informada de que [[Meursault]] era o carrasco da gangue, e [[Klein Moretti|Sherlock Moriarty]] considera que o [[Bakerland Jean Madan|Embaixador da República Intis]] poderia ordenar a seus membros que chamassem a polícia para localizá-lo.
 
 ## Funcionamento e Regras
 
@@ -26,4 +26,4 @@ A polícia de [[Backlund]] é informada de que [[Meursault]] era o carrasco da g
 
 - Chefe (não nomeado) — comanda a gangue.
 - [[Meursault]] — "carrasco" da gangue, considerado quase igual ao chefe; morto pelo detetive [[Klein Moretti|Sherlock Moriarty]].
-- [[Embaixador da República Intis]] — mandante externo que custeou o carrasco.
+- [[Bakerland Jean Madan|Embaixador da República Intis]] — mandante externo que custeou o carrasco.

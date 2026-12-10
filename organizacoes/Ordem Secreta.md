@@ -34,6 +34,8 @@ Segundo o diário de [[Roselle Gustav]], seu líder [[Zaratul]] visitou o futuro
 
 [[Klein Moretti|O Tolo]] passa a comprar com a explicação sobre a [[Sequência Semelhante]] as informações que [[Alger Wilson|O Enforcado]] e [[Audrey Hall|Justiça]] se comprometem a reunir sobre a organização, apostando que as pistas surgirão em [[Backlund]] e prometendo compensação extra caso o material exceda o valor da resposta.
 
+[[Alger Wilson|O Enforcado]] obtém nos canais de troca de informações mantidos pelos piratas nas ilhas coloniais a informação de que a Ordem Secreta tem alguma conexão com a [[Império Intis|República Intis]]; [[Klein Moretti|O Tolo]] valida o dado lembrando que [[Zaratul]] procurou o imperador em Trier, capital de Intis, e que a organização esteve envolvida no famoso incidente do país.
+
 ## Funcionamento e Regras
 
 Seus membros possuem grande capacidade de ocultamento e tendem a abandonar operações de resgate que consideram de alto risco se a recuperação do item não for extremamente vital, priorizando a própria sobrevivência.
