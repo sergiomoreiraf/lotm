@@ -109,4 +109,5 @@ tags:
 - O [[Embaixador da República Intis]] é ele próprio um Beyonder, ou há alguém ao seu redor capaz de canalizar espíritos por ele?
 - De quem são os olhos que aparecem no reflexo do espelho do banheiro ao lado de [[Klein Moretti]]?
 - Quem o [[Embaixador da República Intis]] enviará a [[Backlund]] ao confirmar a morte de [[Meursault]]?
-- Quem enviou a [[Xio Derecha]] o bilhete que a convida a conversar no escritório e o que ele teria de que ela precisa?
+- Quem é o [[Homem de Máscara Dourada]] que recruta [[Xio Derecha]] na [[Reunião Secreta de Backlund]] e a que grupo ele pertence?
+- Que relação tem o [[Homem de Colete Preto]] com os [[Zumbis]] que jogam pôquer na sala dos fundos do [[Bar dos Corajosos]]?

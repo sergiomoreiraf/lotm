@@ -5,8 +5,12 @@ tags:
 
 # Kaspars Kalinin
 
-Contato indicado por [[Ian]] a [[Klein Moretti|Sherlock Moriarty]] como quem pode fornecer armas e balas sem exigir licença de porte de arma de classe completa.
+Contato indicado por [[Ian]] a [[Klein Moretti|Sherlock Moriarty]] como quem pode fornecer armas e balas sem exigir licença de porte de arma de classe completa. Tem cerca de cinquenta anos, nariz grande e avermelhado de conhaque, uma cicatriz retorcida do canto do olho direito ao canto da boca e manca, apoiando-se em uma muleta.
 
 ## Evolução narrativa
 
 É apontado por [[Ian]] como o contato a procurar no [[Bar dos Corajosos]], na Rua Portão de Ferro, no distrito da Ponte de Backlund, em [[Backlund]], mediante a menção de que o Velhote apresentou o interessado.
+
+Recebe [[Klein Moretti|Sherlock Moriarty]] na sala de bilhar 3 do bar, cobra 3 libras e 10 solis por um revólver personalizado e cinquenta balas — preço acima do de uma loja comum, por incluir os riscos que assume —, confere a autenticidade das notas e entrega a encomenda.
+
+Concorda em apresentar a proposta de guarda-costas a um conhecido seu, avisando que não há garantia de aceitação, e conduz o detetive à sala de pôquer nos fundos do bar para o encontro com o candidato.

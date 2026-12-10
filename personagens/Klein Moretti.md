@@ -26,6 +26,7 @@ Zhou Mingrui transmigrou para o corpo de Klein Moretti, um cidadão do [[Reino L
 - [[A Denúncia e a Fé Declarada]] — Encobre a morte de Meursault, denuncia o caso à polícia e declara falsa fé no Deus do Vapor e da Maquinaria para evitar os Falcões Noturnos.
 - [[O Interrogatório de Sherlock Moriarty]] — Confirma suas declarações sob a pressão mental de um Interrogador, identifica o embaixador nas fotos e é liberado mediante fiança.
 - [[O Prejuízo da Defesa e o Advogado Fixo]] — Quita a fiança, contrata [[Jurgen Cooper|Jurgen]] como advogado fixo do contrato de investimento e planeja comprar uma arma e contratar um guarda-costas Beyonder.
+- [[A Compra do Revólver e os Zumbis]] — Compra um revólver no Bar dos Corajosos, pede um guarda-costas e encontra uma sala de pôquer de zumbis.
 
 ## Eventos Arquivados
 

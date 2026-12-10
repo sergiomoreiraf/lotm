@@ -8,6 +8,21 @@ tags:
 
 Estabelecimento situado na Rua Portão de Ferro, no distrito da Ponte de Backlund, em [[Backlund]], capital do [[Reino Loen]], indicado por [[Ian]] como ponto de contato para obter armas e balas sem licença completa de porte.
 
+## Estrutura e Funcionamento
+
+- **Entrada:** porta de madeira preta, aparentemente pesada, vigiada por um porteiro musculoso de quase dois metros de altura.
+- **Salão principal:** no horário de pico, é tomado por calor, cheiro forte de cerveja de malte e barulho.
+- **Palcos:** dois tablados no centro do salão, um para competições de isca de ratos com cães e outro para lutas de boxe.
+- **Balcão:** serve a cerveja Southville, apontada como a melhor produzida no reino, por cinco centavos o copo grande de madeira.
+- **Salas de bilhar:** salas privadas nos fundos, onde [[Kaspars Kalinin]] recebe [[Klein Moretti|Sherlock Moriarty]] na sala 3.
+- **Fundos:** atrás do ringue de boxe ficam a cozinha e, por uma porta, uma sala de jogos onde mais de dez homens jogam pôquer do Texas.
+
+## Eventos no Local
+
+- [[Klein Moretti|Sherlock Moriarty]] compra de [[Kaspars Kalinin]] um revólver personalizado e cinquenta balas e pergunta por um guarda-costas que exceda as limitações humanas.
+- A sala de pôquer é ocupada por jogadores de aura negra, identificados como [[Zumbis]], que param em silêncio quando o detetive entra no recinto.
+
 ## Proprietários e Frequentadores
 
 - [[Kaspars Kalinin]] — contato procurado no local por quem precisa de armamento.
+- [[Homem de Colete Preto]] — homem de camisa branca e colete preto que avalia [[Klein Moretti|Sherlock Moriarty]] para o serviço de guarda-costas.

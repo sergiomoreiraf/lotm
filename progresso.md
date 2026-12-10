@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of Mysteries
 
-- **Último Capítulo Processado:** Capítulo 231 - Perdas
+- **Último Capítulo Processado:** Capítulo 232 - O Bar dos Corajosos

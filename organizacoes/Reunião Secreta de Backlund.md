@@ -16,6 +16,8 @@ Durante a sessão de trocas, são negociadas fórmulas e ingredientes místicos 
 
 Em uma casa comum do Burgo Imperatriz, [[Xio Derecha]] adquire por 450 libras a fórmula de [[Seq 8 - Xerife|Xerife]] em um escritório do primeiro andar, encapuzada diante de um vendedor igualmente disfarçado, e anuncia um pedido de 30 libras por ajuda de especialistas em exorcismo, atendido por um [[Crente do Sol de Máscara Branca|crente do Sol]] em uma sala privada.
 
+Pouco depois, no mesmo escritório do primeiro andar, o [[Homem de Máscara Dourada]] recebe Xio e usa a reunião para lhe propor missões pagas, oferecendo em troca os ingredientes de [[Seq 8 - Xerife|Xerife]] que diz possuir.
+
 ## Funcionamento e Regras
 
 - **Acesso:** A porta da casa é aberta após três batidas longas e duas curtas.

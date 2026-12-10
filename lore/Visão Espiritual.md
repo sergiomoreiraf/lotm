@@ -43,3 +43,5 @@ As cores e brilhos observados na aura revelam o estado de saúde física e as em
 | Azul     | Sistema nervoso e garganta         | Frieza e quietude de pensamento         |
 | Branco   | Equilíbrio e saúde                 | Brilho e desejo de melhora              |
 | Escuro   | Doença ou fraqueza                 | Preocupação, tristeza e silêncio        |
+
+Os mortos comuns não exibem cor de aura; corpos sem vida que continuam agindo e apresentam aura negra são identificados como [[Zumbis]].

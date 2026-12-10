@@ -1,0 +1,14 @@
+---
+tags:
+  - personagem/xio
+---
+
+# A Proposta do Homem de Máscara Dourada (Xio)
+
+No escritório da [[Reunião Secreta de Backlund]], [[Xio Derecha]] recebe a proposta de um homem de máscara dourada que diz ter vendido em seu nome a fórmula de [[Seq 8 - Xerife|Xerife]] e possuir os dois ingredientes principais da poção.
+
+## Evolução narrativa
+
+Segue o atendente até o escritório, veste um roupão com capuz que lhe cobre todo o rosto e senta-se diante do homem de máscara dourada, que lhe oferece os olhos do [[Olhos do Terrível Verme Demoníaco|Terrível Verme Demoníaco]] e a palma direita do [[Palma do Urso de Guerra Prateado|Urso de Guerra Prateado]]; sem recursos para os dois ingredientes, ouve que ele os venderá quando ela reunir a quantia.
+
+Aceita receber missões avulsas — pagas com as recompensas correspondentes e recusáveis se lhe parecerem perigosas —, convencida de que assim pode obter o que precisa e de que não há perigo evidente, e concorda em decidir com ele os detalhes dos encontros futuros; percebe, aliviada, que ele parece desconhecer suas origens e sua reputação no Burgo Leste.
