@@ -19,3 +19,4 @@ Um dos caminhos Beyonder do divino. É o caminho mantido e controlado pela [[Igr
 
 - Conforme revelado por [[Fan Estin]] a [[Roselle Gustav]], este caminho é mutuamente compatível com o [[Caminho do Eremita]], possibilitando a [[Troca de Caminhos]] a partir da [[Semideus|Sequência 4]].
 - A [[Semideus|Sequência 4]] deste caminho é capaz de executar a técnica mística de Vida Alquímica para a criação de formas corporais.
+- [[Klein Moretti]] deduz que o Alquimista e o Sábio Arcano, Beyonders de alta sequência conhecidos por [[Roselle Gustav]], pertencem a este caminho, provavelmente nas Sequências 4 e 3, sem poder determinar qual é qual.

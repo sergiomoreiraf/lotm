@@ -57,6 +57,7 @@ tags:
 - Quem foi a entidade blasfemada que deu nome à [[Ardósia da Blasfêmia]] e quem a criou?
 - Qual a história e destino do [[Vingador Azul|Navio Fantasma da Era Tudor]] com a mensagem: "Todos morrerão, inclusive eu"?
 - Por que [[Zaratul]], líder da [[Ordem Secreta]], visitou [[Roselle Gustav]] repentinamente na véspera da rebelião de 1173 em [[Império Intis|Intis]], e o que o imperador descobriu ao mandar investigar a organização?
+- [[Zaratul]] é de fato um [[Seq 2 - Invocador de Milagres|Invocador de Milagres]], ou essa era apenas sua posição anterior?
 
 ## Cosmologia, Seitas e Sistema Beyonder
 
@@ -75,6 +76,8 @@ tags:
 - A Cidade de Prata desconhece as fórmulas de Sequência posteriores ao [[Seq 4 - Caçador de Demônios|Caçador de Demônios]]?
 - Há um espírito maligno de um Beyonder de Alta-Sequência entre as almas pastoreadas por [[Anciã Lovia]], e isso explica o comportamento cada vez mais estranho dela?
 - As características Beyonder fixadas na fonte pelas Leis da [[Lei da Indestrutibilidade das Características Beyonder|Indestrutibilidade]] e da [[Lei da Conservação das Características Beyonder|Conservação]] significam que tudo se originou de um Deus onipotente e onisciente, e [[Roselle Gustav]] ouviu essa expressão da organização secreta mais antiga anterior ao abandono da [[Terra Esquecida pelos Deuses|Terra Abandonada dos Deuses]]?
+- De onde vieram as primeiras características Beyonder — foram produzidas do nada ou pelo [[O Criador|Criador]] que criou tudo?
+- Por que a [[Escola de Pensamento da Vida]] cultua a lua sem adorar a [[Deusa da Noite Eterna]]?
 - Se até divindades podem enlouquecer como a [[Morte]], os chamados deuses malignos seriam divindades ortodoxas que perderam a sanidade?
 - A destruição da [[Nação da Noite Eterna]] decorreu da [[Lei da Conservação das Características Beyonder]], por enfraquecer a potência do caminho da [[Deusa da Noite Eterna]]?
 - Que horrores e perigos habitam atrás do [[Portão Chanis]] durante a noite para justificar a ordem de jamais abri-lo diante de ruídos externos?
@@ -113,3 +116,4 @@ tags:
 - Quem o [[Bakerland Jean Madan|embaixador da República Intis]] enviará a [[Backlund]] ao confirmar a morte de [[Meursault]]?
 - Quem é o [[Homem de Máscara Dourada]] que recruta [[Xio Derecha]] na [[Reunião Secreta de Backlund]] e a que grupo ele pertence?
 - Que relação tem o [[Maric|Homem de Colete Preto]] com os [[Zumbis]] que jogam pôquer na sala dos fundos do [[Bar dos Corajosos]]?
+- A longevidade de [[Nast|Nast Solomon]], com quase 160 anos, decorre de uma extensão de vida própria dos Beyonders de alta sequência?

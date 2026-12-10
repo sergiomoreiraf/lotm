@@ -19,3 +19,5 @@ Revelado no diário de [[Roselle Gustav]] como o líder da antiga organização 
 
 Visitou [[Roselle Gustav]] repentinamente na véspera da rebelião de 1173 em [[Império Intis|Intis]], levando o imperador posteriormente a enviar alguém para investigar a [[Ordem Secreta]] a fim de não ser mais manipulado por ele.
 
+Revelou a [[Roselle Gustav]] ser um [[Seq 2 - Invocador de Milagres|Invocador de Milagres]], Sequência 2 — posição que, na categorização das igrejas, corresponde à de um anjo, próxima de uma divindade —, e afirmou que o destino é apenas parte do [[Caminho do Vidente]], sendo o [[Caminho do Monstro]] o verdadeiro caminho do destino, cujas poções ele exemplificou com [[Seq 7 - Sortudo|Sortudo]], [[Seq 5 - Vencedor|Vencedor]], [[Seq 2 - Adivinho|Adivinho]] e [[Seq 1 - Serpente de Mercúrio]]. Também descreveu a [[Escola de Pensamento da Vida]] e seu culto à lua. Roselle, que o sentiu mais poderoso e misterioso que os Beyonders de alta sequência das igrejas, suspeitou que a Sequência 2 fosse apenas sua posição anterior ou que ele estivesse prestes a avançar.
+

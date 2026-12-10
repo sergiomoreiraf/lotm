@@ -32,6 +32,8 @@ Sua motivação de busca constante por relíquias da [[Família Antigonus]] é e
 
 Segundo o diário de [[Roselle Gustav]], seu líder [[Zaratul]] visitou o futuro imperador repentinamente na véspera da rebelião de 1173 em [[Império Intis|Intis]], levando Roselle posteriormente a ordenar uma investigação sobre a seita para compreender seus padrões e evitar ser manipulado.
 
+Em novas páginas do mesmo diário, [[Zaratul]] declara-se um [[Seq 2 - Invocador de Milagres|Invocador de Milagres]], Sequência 2 do [[Caminho do Vidente]].
+
 [[Klein Moretti|O Tolo]] passa a comprar com a explicação sobre a [[Sequência Semelhante]] as informações que [[Alger Wilson|O Enforcado]] e [[Audrey Hall|Justiça]] se comprometem a reunir sobre a organização, apostando que as pistas surgirão em [[Backlund]] e prometendo compensação extra caso o material exceda o valor da resposta.
 
 [[Alger Wilson|O Enforcado]] obtém nos canais de troca de informações mantidos pelos piratas nas ilhas coloniais a informação de que a Ordem Secreta tem alguma conexão com a [[Império Intis|República Intis]]; [[Klein Moretti|O Tolo]] valida o dado lembrando que [[Zaratul]] procurou o imperador em Trier, capital de Intis, e que a organização esteve envolvida no famoso incidente do país.

@@ -30,3 +30,4 @@ Uma das sete divindades ortodoxas do [[Continente Norte]].
 ## Relações Divinas
 
 - De acordo com as lendas da [[Terceira Época]], desceu sobre o mundo durante o [[Terceira Época|Cataclismo]] e auxiliou a humanidade a sobreviver junto com a [[Mãe Terra]], o [[Deus do Combate]], o [[Senhor das Tempestades]], o [[Eterno Sol Ardente]] e o [[Deus do Conhecimento e da Sabedoria]].
+- A [[Escola de Pensamento da Vida]] cultua a lua — o astro associado à Deusa — sem adorá-la; [[Klein Moretti]] não conseguiu esclarecer a razão da discrepância por falta de informação.
