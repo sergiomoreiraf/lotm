@@ -47,6 +47,8 @@ O primeiro teste é bem-sucedido: a bordo do [[Vingador Azul]], [[Alger Wilson|O
 
 Na reunião seguinte, [[Audrey Hall|Justiça]] é saudada por O Tolo como a nova [[Seq 8 - Telepata|Telepata]] do clube; [[Alger Wilson|O Enforcado]] entrega mais seis páginas do diário de [[Roselle Gustav]] e relata a conexão da [[Ordem Secreta]] com a [[Império Intis|República Intis]], informação que O Tolo permite ser ouvida por Justiça e por [[Derrick Berg|O Sol]].
 
+Na reunião seguinte, [[Klein Moretti|O Tolo]] emite a primeira missão formal do clube: o assassinato do embaixador da [[Império Intis|República Intis]] no [[Reino Loen]], [[Bakerland Jean Madan]], a pedido de outro de seus adoradores, recém-chegado a [[Backlund]] e impossibilitado de se mostrar. [[Audrey Hall|Justiça]] e [[Alger Wilson|O Enforcado]] aceitam a incumbência, ficando a compensação dela na fórmula e nos ingredientes de [[Seq 7 - Psiquiatra|Psiquiatra]] e a dele para ser definida após a conclusão.
+
 ## Estrutura e Hierarquia
 
 - [[Klein Moretti|O Tolo]] — Fundador e testemunha dos comércios do clube.

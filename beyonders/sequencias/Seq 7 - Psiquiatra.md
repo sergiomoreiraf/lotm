@@ -18,3 +18,4 @@ Uma poção de Sequência 7 do [[Caminho do Espectador]]. Era chamada na antigui
 ## Observações
 
 - Preservada nos arquivos da [[Cidade de Prata]] sob o título arcaico de Analista de Psique, retida desde os conflitos entre a corte do [[Rei Gigante]] e a raça dos Dragões.
+- **Compensação de Missão:** [[Audrey Hall|Justiça]] pede a [[Klein Moretti|O Tolo]] sua fórmula e os ingredientes correspondentes como pagamento pela missão de assassinar o embaixador da República Intis.

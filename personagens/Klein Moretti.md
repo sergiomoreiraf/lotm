@@ -30,6 +30,7 @@ Zhou Mingrui transmigrou para o corpo de Klein Moretti, um cidadão do [[Reino L
 - [[A Recusa de Maric e a Notificação Dourada]] — Tem o serviço de guarda-costas recusado, adivinha o paradeiro de Ian e descobre na Névoa Cinza a notificação de uma recitação.
 - [[A Trilha de Ian e o Papel Virado]] — Repete a adivinhação por sonho, localiza o telégrafo de Ian e a poção de Meursault e encontra a declaração girada por um intruso.
 - [[O Verme de Ferro e o Nome do Embaixador]] — Mantém a isca sobre Ian, assina o contrato de Leppard, identifica o embaixador como Bakerland Jean Madan e descobre o verme que virou o papel.
+- [[A Primeira Missão e a Imagem Divina]] — Assenta a fachada de potência divina restrita e emite a primeira missão formal do clube, o assassinato do embaixador da República Intis.
 
 ## Eventos Arquivados
 

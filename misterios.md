@@ -107,7 +107,7 @@ tags:
 - Que mensagem [[Ian]] levou ao escritório de telégrafo da Rua Bacardi?
 - Que item de grande importância envolve [[Ian]], a ponto de [[Bakerland Jean Madan|o embaixador da República Intis]] em [[Backlund]] exigir que o rapaz seja trazido vivo?
 - Quem matou [[Zreal Viktor Lee]] e lidou com seu espírito, impedindo a canalização de sua causa de morte?
-- O [[Bakerland Jean Madan|embaixador da República Intis]] é ele próprio um Beyonder, ou há alguém ao seu redor capaz de canalizar espíritos por ele?
+- O [[Bakerland Jean Madan|embaixador da República Intis]] é ele próprio um Beyonder, ou apenas comanda a rede de Beyonders da inteligência intis que o cerca?
 - De quem são os olhos que aparecem no reflexo do espelho do banheiro ao lado de [[Klein Moretti]]?
 - Qual Beyonder a serviço do [[Bakerland Jean Madan|embaixador da República Intis]] manipula o verme preto como ferro que entra no quarto de [[Klein Moretti]]?
 - Quem o [[Bakerland Jean Madan|embaixador da República Intis]] enviará a [[Backlund]] ao confirmar a morte de [[Meursault]]?

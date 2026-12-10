@@ -1,0 +1,12 @@
+---
+tags:
+  - resumo
+---
+
+# Resumo - Capítulo 236
+
+Acima da [[Névoa Cinza]], [[Klein Moretti|O Tolo]] encara [[Audrey Hall|Justiça]], [[Alger Wilson|O Enforcado]] e [[Derrick Berg|O Sol]] sem a antiga ansiedade: convencido de que as divindades deste mundo, por poderosas e bizarras que sejam, não são oniscientes nem onipotentes — condição que apenas o lendário [[O Criador|Criador]] preenche e que apenas a [[Cidade de Prata]] ainda adora —, passa a construir traços de caráter de uma potência restrita que não pode se mover livremente, mas é quase uma divindade, para poder admitir ignorância sem levantar suspeitas. É nesse tom que emite a primeira missão formal do [[Clube de Tarô]]: outro adorador seu chegou a [[Backlund]] e quer encerrar um assunto, e a tarefa é o assassinato do embaixador da [[Império Intis|República Intis]] no [[Reino Loen]], [[Bakerland Jean Madan]].
+
+[[Audrey Hall|Justiça]] reage com surpresa e receio de um conflito internacional, mas [[Alger Wilson|O Enforcado]] descreve o lado sombrio do embaixador — chefe da inteligência intis no reino, apoiador secreto do derramamento de sangue, autor de incidentes que romperam a relação entre nobreza e ricos e de rumores contra o governo, cercado por Beyonders e possivelmente um Beyonder ele mesmo — e lembra que a guerra depende apenas dos escalões superiores quererem ou não lutar. A hesitação cede: ela aceita a incumbência, contando que o [[Feysac|Império Feysac]], vitorioso na costa leste de [[Império Balam|Balam]] e nas [[Reino das Terras Altas|Terras Altas]], sirva de culpado verossímil, e, como [[Seq 8 - Telepata|Telepata]] não é de combate, planeja confirmar o posto do embaixador com o pai, membro da Câmara dos Lordes, e delegar a execução a [[Xio Derecha]], [[Fors Wall]] ou ao [[Sr. A]]. Alger também aceita, alegando que não precisa estar em Backlund para matá-lo, e revela que a rede de inteligência intis é influenciada pela [[Família Sauron]], controladora das Sequências iniciais do [[Caminho do Caçador]] e reduzida, desde o reinado de [[Roselle Gustav]], a disputar um assento no parlamento.
+
+A compensação de Justiça fica acertada na fórmula da poção de [[Seq 7 - Psiquiatra|Psiquiatra]] e nos ingredientes correspondentes, com a de O Enforcado adiada para depois da conclusão; o Tolo, avaliando o embaixador como mais valioso que [[Qilangos|o Contra-Almirante Furacão]], concorda e volta o olhar ao diário de [[Roselle Gustav]].
