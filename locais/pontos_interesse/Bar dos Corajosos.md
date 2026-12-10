@@ -21,8 +21,9 @@ Estabelecimento situado na Rua Portão de Ferro, no distrito da Ponte de Backlun
 
 - [[Klein Moretti|Sherlock Moriarty]] compra de [[Kaspars Kalinin]] um revólver personalizado e cinquenta balas e pergunta por um guarda-costas que exceda as limitações humanas.
 - A sala de pôquer é ocupada por jogadores de aura negra, identificados como [[Zumbis]], que param em silêncio quando o detetive entra no recinto.
+- [[Maric]] recebe o detetive na sala de pôquer, considera a missão de guarda-costas sem preço ao saber que o alvo tem um país por trás e o dispensa sem acordo.
 
 ## Proprietários e Frequentadores
 
 - [[Kaspars Kalinin]] — contato procurado no local por quem precisa de armamento.
-- [[Homem de Colete Preto]] — homem de camisa branca e colete preto que avalia [[Klein Moretti|Sherlock Moriarty]] para o serviço de guarda-costas.
+- [[Maric|Homem de Colete Preto]] — homem de camisa branca e colete preto que avalia [[Klein Moretti|Sherlock Moriarty]] para o serviço de guarda-costas.

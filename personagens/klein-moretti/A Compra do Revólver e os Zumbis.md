@@ -13,4 +13,4 @@ Passa o domingo comprando cadeiras e jogos de chá e consertando as roupas, com 
 
 À noite, vai de boné e casaco ao [[Bar dos Corajosos]], na Rua Portão de Ferro, em Ponte de Backlund, bebe uma cerveja Southville por cinco centavos e encontra [[Kaspars Kalinin]] na sala de bilhar 3, encomendando por 3 libras e 10 solis um revólver personalizado com cinquenta balas; em seguida pergunta por um guarda-costas que exceda as limitações humanas.
 
-É conduzido por Kaspars à sala de pôquer nos fundos do bar, onde um [[Homem de Colete Preto|homem de colete preto]] se levanta para avaliá-lo; ativando a [[Visão Espiritual]] ao tocar duas vezes o molar esquerdo, vê que os mais de dez jogadores têm aura negra e conclui que são [[Zumbis]].
+É conduzido por Kaspars à sala de pôquer nos fundos do bar, onde um [[Maric|homem de colete preto]] se levanta para avaliá-lo; ativando a [[Visão Espiritual]] ao tocar duas vezes o molar esquerdo, vê que os mais de dez jogadores têm aura negra e conclui que são [[Zumbis]].
