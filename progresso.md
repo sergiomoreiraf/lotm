@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of Mysteries
 
-- **Último Capítulo Processado:** Capítulo 233 - Um Homem Não Pode Ser Julgado por Sua Aparência
+- **Último Capítulo Processado:** Capítulo 234 - A Noite da Lua Cheia

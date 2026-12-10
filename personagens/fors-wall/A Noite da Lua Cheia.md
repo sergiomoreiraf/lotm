@@ -1,0 +1,14 @@
+---
+tags:
+  - personagem/fors
+---
+
+# A Noite da Lua Cheia
+
+Na noite de lua cheia, [[Fors Wall]] sofre com o agravamento dos murmúrios que a perseguem e admite que já não consegue esconder o próprio risco de perder o controle.
+
+## Evolução narrativa
+
+Em uma casa no Burgo Hillston de [[Backlund]], passa a noite se contorcendo e pressionando as orelhas contra os murmúrios, com o rosto retorcido, suor na testa e veias saltadas nas mãos, até arrancar um punhado do próprio cabelo castanho; ri de si mesma e admite que mentiu a [[Xio Derecha|Xio]] ao dizer que os murmúrios da lua cheia não a afetavam muito.
+
+Tenta se separar da [[Pulseira Mística de Fors|pulseira]] que permite o teletransporte pelo mundo espiritual, toma sedativos, canta o nome do [[Deus do Vapor e da Maquinaria]] e recorre à magia ritualística, sem que os murmúrios cessem; avalia que perderá o controle se o quadro continuar piorando e que talvez ouça mais claramente ao avançar para a Sequência 8, mas não encontra ninguém que venda a fórmula de [[Seq 8 - Mestre dos Truques|Mestre dos Truques]].

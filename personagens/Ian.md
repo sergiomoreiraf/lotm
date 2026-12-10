@@ -9,10 +9,18 @@ Adolescente de quinze ou dezesseis anos, de olhos vermelhos brilhantes, que usa 
 
 ## Evolução narrativa
 
+### A Contratação do Detetive
+
 Procura [[Klein Moretti|Sherlock Moriarty]] depois de ser seguido por alguém com más intenções e de suspeitar que o sumiço de [[Zreal Viktor Lee]] tenha relação com o próprio encontro; não obtém auxílio da polícia, por não ter sido atingido o prazo legal de desaparecimento, nem de detetives conhecidos do antigo empregador, que afirmam tê-lo visto na festa de um colega.
 
 Sustenta que os detetives viram o verdadeiro Zreal, mas em um estado controlado que o impedia de pedir socorro, e contrata Klein para confirmar sua condição atual, pagando cinco libras adiantadas e prometendo três favores fáceis depois da missão. Recusa informar como ser contatado, dizendo que aparecerá na hora certa, e omite as investigações recentes do detetive e as informações que ele fora instruído a coletar. Guarda o dinheiro em ordem impecável, com os retratos dos antigos reis voltados para cima. Os homens que o aguardavam na casa de Zreal respondem a [[Meursault]], carrasco da gangue [[Zmanger]].
 
+### O Cadáver no Esgoto
+
 Reconhece o cadáver mutilado de [[Zreal Viktor Lee]] no esgoto e, encerrada a missão, oferece saldar os favores devidos: indica [[Kaspars Kalinin]], no [[Bar dos Corajosos]] da Rua Portão de Ferro, como contato para armas e balas sem licença completa, instruindo o detetive a dizer que o Velhote o apresentou. Depois de se separar de [[Klein Moretti|Sherlock Moriarty]], retorna sozinho e cauteloso ao esgoto, onde desce novamente ao local do corpo.
 
+### O Item do Embaixador
+
 É acusado por [[Meursault]] de ter roubado um item importante dele, que o carrasco procura recuperar. O [[Embaixador da República Intis]], mandante de Meursault em [[Backlund]], ordena que o rapaz seja encontrado vivo e afirma que ele pode estar envolvido em um item de grande importância.
+
+A adivinhação por sonho de [[Klein Moretti|Sherlock Moriarty]] o mostra agachado diante do cadáver mutilado de [[Zreal Viktor Lee]] no esgoto, de onde arranca um dos dentes, e depois entrando num escritório de telégrafo de uma rua movimentada, na diagonal de uma entrada do [[Metrô de Backlund]]; o dente e o telegrama levam o detetive a concluir que ele e o antigo empregador tinham uma organização por trás, e não apenas uma dupla de investigadores em apuros.

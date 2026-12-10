@@ -95,18 +95,21 @@ tags:
 ## Pessoas e Conspirações
 
 - Qual a entidade ou presença secreta com quem [[Leonard Mitchell]] conversa, e qual a natureza de sua singularidade pessoal que o faz se equiparar a Klein?
-- O que representam os delírios misteriosos ouvidos por [[Fors Wall]] durante as noites de lua cheia e que perigos acarretam à sua sanidade?
+- O que representam os murmúrios ouvidos por [[Fors Wall]] nas noites de lua cheia, que se agravam a cada mês e ameaçam levá-la à perda de controle?
 - Quem encomendou a [[Qilangos]] o assassinato do [[Duque Negan]] e por que a paga seria uma carta?
 - Para onde fugiu a Instigadora [[Trissy]] (transformada em mulher) após saltar do trem a caminho de Backlund, agora que seu contato em Tingen, [[Madame Sharon]], foi eliminada?
 - Quem é o [[Senhor Z|Sr. Z]], destinatário das cartas de Sirius Arapis a quem foi prometido o massacre ritualístico dos habitantes de Tingen?
 - O líder da Reunião Secreta de Backlund, [[Sr. A]], é de fato um Oráculo da [[Ordem Aurora]]?
 - Qual a extensão das atividades e da rede de membros infiltrados dos [[Alquimistas da Psicologia]] em Backlund e Tingen?
 - O que [[Ian]] esconde sobre as investigações que [[Zreal Viktor Lee]] conduzia antes de morrer?
-- O que [[Ian]] foi procurar no cadáver de [[Zreal Viktor Lee]] ao voltar sozinho ao esgoto?
+- Por que [[Ian]] removeu um dos dentes da boca do cadáver de [[Zreal Viktor Lee]]?
+- Que organização está por trás de [[Ian]] e de [[Zreal Viktor Lee]]?
+- Que mensagem [[Ian]] levou ao escritório de telégrafo da Rua Bacardi?
 - Que item de grande importância envolve [[Ian]], a ponto de [[Embaixador da República Intis|o embaixador da República Intis]] em [[Backlund]] exigir que o rapaz seja trazido vivo?
 - Quem matou [[Zreal Viktor Lee]] e lidou com seu espírito, impedindo a canalização de sua causa de morte?
 - O [[Embaixador da República Intis]] é ele próprio um Beyonder, ou há alguém ao seu redor capaz de canalizar espíritos por ele?
 - De quem são os olhos que aparecem no reflexo do espelho do banheiro ao lado de [[Klein Moretti]]?
+- Quem — ou o que — virou o papel sobre a mesa de [[Klein Moretti]] enquanto ele dormia, sem que a adivinhação por moeda acusasse invasão do quarto?
 - Quem o [[Embaixador da República Intis]] enviará a [[Backlund]] ao confirmar a morte de [[Meursault]]?
 - Quem é o [[Homem de Máscara Dourada]] que recruta [[Xio Derecha]] na [[Reunião Secreta de Backlund]] e a que grupo ele pertence?
 - Que relação tem o [[Maric|Homem de Colete Preto]] com os [[Zumbis]] que jogam pôquer na sala dos fundos do [[Bar dos Corajosos]]?

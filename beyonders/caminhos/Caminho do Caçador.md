@@ -9,6 +9,7 @@ Caminho Beyonder controlado pelos governantes do [[Feysac|Império Feysac]], a [
 
 ## Sequências Descobertas
 
+- [[Seq 9 - Caçador]] — Sequência inicial, de entrada; combate corpo a corpo e rastreamento de alvos.
 - [[Seq 8 - Provocador]] — Sequência 8 do caminho.
 - [[Seq 7 - Piromaníaco]] — Sequência 7 do caminho.
 

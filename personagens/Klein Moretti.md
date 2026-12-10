@@ -28,6 +28,7 @@ Zhou Mingrui transmigrou para o corpo de Klein Moretti, um cidadão do [[Reino L
 - [[O Prejuízo da Defesa e o Advogado Fixo]] — Quita a fiança, contrata [[Jurgen Cooper|Jurgen]] como advogado fixo do contrato de investimento e planeja comprar uma arma e contratar um guarda-costas Beyonder.
 - [[A Compra do Revólver e os Zumbis]] — Compra um revólver no Bar dos Corajosos, pede um guarda-costas e encontra uma sala de pôquer de zumbis.
 - [[A Recusa de Maric e a Notificação Dourada]] — Tem o serviço de guarda-costas recusado, adivinha o paradeiro de Ian e descobre na Névoa Cinza a notificação de uma recitação.
+- [[A Trilha de Ian e o Papel Virado]] — Repete a adivinhação por sonho, localiza o telégrafo de Ian e a poção de Meursault e encontra a declaração girada por um intruso.
 
 ## Eventos Arquivados
 
