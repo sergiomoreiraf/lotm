@@ -18,6 +18,7 @@ Audrey Hall é uma jovem nobre, filha de um conde da influente família Hall, re
 - [[A Recompensa e a Orientação Imperceptível]] — Paga a recompensa da caçada e guia discretamente as leituras de Xio e Fors.
 - [[O Reconhecimento como Telepata]] — É saudada por O Tolo como a nova Telepata do clube e cobra do Enforcado as seis páginas da semana.
 - [[A Troca de Informações sobre Dragões]] — Propõe a O Sol uma troca de informações relacionadas a dragões.
+- [[A Dívida com o Tolo e o Baile]] — Planeja quitar as dívidas com O Tolo e observar Bakerland no baile da condessa Jaria.
 
 ## Eventos Arquivados
 
