@@ -16,3 +16,5 @@ Ao ouvir o relato, [[Klein Moretti]] especula se o deus surgido na [[Terceira É
 
 Durante o [[Clube de Tarô]], [[Derrick Berg]] menciona que seu povo fora governado pela família real dos gigantes e adorara o Rei Gigante Aurmir antes de ser salvo pelo Criador. [[Klein Moretti]] lembra-se de que mitos e lendas tratam Aurmir como uma existência grandiosa no nível de divindades, ainda cultuado em certos locais e dando nome a um famoso e caro vinho de uva da [[Império Intis|República Intis]] — supostamente pelo apreço do monarca a vinho semelhante a sangue. Notando que a [[Igreja do Deus do Combate]] detém o controle do Caminho do Guerreiro originário dos gigantes, Klein supõe que Aurmir tenha sido o antigo [[Deus do Combate]].
 
+Na tradição da [[Cidade de Prata]] relatada por [[Derrick Berg]], foi também destruído pelo [[O Criador|Criador]] depois que os dragões, seus inimigos mortais, caíram do céu.
+

@@ -14,6 +14,7 @@ Um artefato de nível extremamente perigoso (Grau 0) pertencente à [[Igreja da 
 - Tem a aparência física de uma pena (caneta de pena) comum.
 - Não necessita de tinta para escrever.
 - [[Klein Moretti]] deduz que provavelmente não possui capacidade de combate direto nem poder irrestrito, mas suspeita que possa induzir as pessoas — inclusive [[Megose]] — a agirem conforme o que é escrito sem que percebam, explicando as coincidências anômalas em [[Cidade Tingen|Tingen]].
+- [[Klein Moretti]] nota que os poderes atribuídos ao [[Ankewelt|Dragão da Imaginação]] — tornar realidade o futuro que declara — e ao [[Alzuhod|Dragão do Pesadelo]] — criar toda sorte de coincidências que empurram destinos à tragédia — se assemelham aos do artefato.
 
 ## Histórico e Aparições
 

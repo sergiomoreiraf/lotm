@@ -1,11 +1,13 @@
 ---
 tags:
   - caminho
+aliases:
+  - Caminho do Dragão
 ---
 
 # Caminho do Espectador
 
-Um dos caminhos Beyonder do divino, focado em habilidades da mente, observação e análise comportamental. Originou-se da raça dos Dragões, razão pela qual o símbolo astral do Dragão Gigante manifesta-se no espaldar da cadeira de [[Audrey Hall|Justiça]] no [[Clube de Tarô]].
+Um dos caminhos Beyonder do divino, focado em habilidades da mente, observação e análise comportamental. Originou-se dos Dragões da Mente, a linhagem mais comum da raça dos [[Dragões]], razão pela qual o símbolo astral do Dragão Gigante manifesta-se no espaldar da cadeira de [[Audrey Hall|Justiça]] no [[Clube de Tarô]].
 
 ## Sequências Descobertas
 
@@ -16,3 +18,4 @@ Um dos caminhos Beyonder do divino, focado em habilidades da mente, observação
 ## Observações
 
 - As fórmulas de Sequência 9, 8 e 7 deste caminho foram preservadas pela [[Cidade de Prata]] devido aos antigos conflitos travados entre o [[Rei Gigante]] e a raça dos Dragões.
+- É chamado de Caminho do Dragão pela [[Cidade de Prata]]; entre os Dragões da Mente, seu representante é o Rei Dragão [[Ankewelt]].

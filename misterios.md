@@ -58,6 +58,7 @@ tags:
 - Qual a história e destino do [[Vingador Azul|Navio Fantasma da Era Tudor]] com a mensagem: "Todos morrerão, inclusive eu"?
 - Por que [[Zaratul]], líder da [[Ordem Secreta]], visitou [[Roselle Gustav]] repentinamente na véspera da rebelião de 1173 em [[Império Intis|Intis]], e o que o imperador descobriu ao mandar investigar a organização?
 - [[Zaratul]] é de fato um [[Seq 2 - Invocador de Milagres|Invocador de Milagres]], ou essa era apenas sua posição anterior?
+- Qual é a verdadeira história da queda dos dragões e do [[Rei Gigante]] na [[Segunda Época]], já que o relato da [[Cidade de Prata]] diverge do das igrejas?
 
 ## Cosmologia, Seitas e Sistema Beyonder
 
@@ -88,6 +89,7 @@ tags:
 ## Itens e Artefatos
 
 - Qual a extensão dos poderes do [[Artefato Selado 0-08]]?
+- O [[Artefato Selado 0-08]] tem a mesma natureza do [[Ankewelt|Dragão da Imaginação]] e do [[Alzuhod|Dragão do Pesadelo]]?
 - Como o caderno em que [[Ince Zangwill]] registra e reescreve a história de Tingen se relaciona com os acontecimentos reais?
 - O que contém a carta com o mistério de Deus criado pelo Imperador [[Roselle Gustav]] prometida como paga a [[Qilangos]]?
 - Qual a origem da luva mágica [[Fome Rastejante]]?

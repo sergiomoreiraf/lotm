@@ -23,6 +23,7 @@ Cidade do [[Povo das Trevas]], situada em uma terra sem sol, lua ou estrelas, on
 - Com dois a três mil anos de história em um ambiente extremo, seus habitantes conhecem a [[Lei da Indestrutibilidade das Características Beyonder]] e utilizam as características dos restos mortais de seus predecessores para criar poções e preservar a herança da cidade.
 - Segundo suspeita de [[Klein Moretti]], a Sequência mais alta existente na cidade é a Sequência 4, o que limitaria a progressão de seus Beyonders pela escassez de ingredientes.
 - Segundo a crença local, quando havia um Sol brilhando sobre a terra nenhuma maldição era encontrada.
+- Seus livros didáticos e lendas preservam a história dos [[Dragões]] e do [[Rei Gigante]] de dois ou três mil anos atrás, sem garantia de autenticidade, e a cidade chama o [[Caminho do Espectador]] de Caminho do Dragão.
 
 ## História
 
