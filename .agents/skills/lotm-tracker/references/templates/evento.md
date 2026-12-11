@@ -1,12 +1,12 @@
 ---
 tags:
-  - historia/conflito # Ou historia/marco — ajuste conforme o tipo
+  - {{historia/conflito | historia/marco}}
 ---
 
-# [Nome]
+# {{nome}}
 
-<!-- Descrição do evento: era em que ocorreu, lados envolvidos, causas e consequências principais. -->
+{{Descrição do evento: era em que ocorreu, lados envolvidos, causas e consequências principais.}}
 
 ## Desdobramentos
 
-- <!-- Fases do evento reveladas ao longo da leitura, em parágrafos cronológicos e fluidos. Sem marcadores de capítulo. -->
+- {{Fases do evento reveladas ao longo da leitura, em parágrafos cronológicos e fluidos. Sem marcadores de capítulo.}}

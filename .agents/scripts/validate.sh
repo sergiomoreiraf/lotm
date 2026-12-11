@@ -2,24 +2,21 @@
 # validate.sh — Verificação determinística do vault (substitui checklists mentais do LLM).
 #
 # Uso:
-#   scripts/validate.sh            # apenas reporta
-#   scripts/validate.sh --fix-tmp  # reporta e remove buffers temporários órfãos
-#   scripts/validate.sh --brief    # só falhas e resultado (menos contexto)
+#   .agents/scripts/validate.sh            # relatório completo
+#   .agents/scripts/validate.sh --brief    # só falhas e resultado (menos contexto)
 #
 # Código de saída: 0 = limpo, 1 = problemas encontrados, 2 = erro de uso.
 set -uo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-VAULT="${LOTM_VAULT:-$(cd "$SCRIPT_DIR/../../../.." && pwd)}"
+VAULT="${LOTM_VAULT:-$(cd "$SCRIPT_DIR/../.." && pwd)}"
 
-FIX_TMP=0
 BRIEF=0
 for arg in "$@"; do
   case "$arg" in
-    --fix-tmp) FIX_TMP=1 ;;
     --brief) BRIEF=1 ;;
     -h|--help)
-      echo "uso: validate.sh [--fix-tmp]"
+      echo "uso: validate.sh [--brief]"
       exit 0
       ;;
     *)
@@ -34,15 +31,14 @@ if [ ! -d "$VAULT" ]; then
   exit 2
 fi
 
-python3 - "$VAULT" "$FIX_TMP" "$BRIEF" <<'PY'
+python3 - "$VAULT" "$BRIEF" <<'PY'
 import os
 import re
 import sys
 import unicodedata
 
 VAULT = sys.argv[1]
-FIX_TMP = sys.argv[2] == "1"
-BRIEF = sys.argv[3] == "1"
+BRIEF = sys.argv[2] == "1"
 
 SKIP_DIRS = {".git", ".obsidian", ".agents"}
 # Notas de controle cujo H1 difere legitimamente do nome do arquivo.
@@ -195,6 +191,7 @@ alias_links = []
 markers = []
 headings = []
 comments = []
+placeholders = []
 double_blanks = []
 missing_tags = []
 
@@ -264,6 +261,10 @@ for path in files:
         if "<!--" in line:
             comments.append((rel(path), line_no, line.strip()[:90]))
 
+    for line_no, line in enumerate(strip_code(raw).split("\n"), start=1):
+        if "{{" in line:
+            placeholders.append((rel(path), line_no, line.strip()[:90]))
+
     if "\n\n\n" in text:
         double_blanks.append(rel(path))
 
@@ -284,19 +285,6 @@ if os.path.exists(progress):
         # do primeiro resumo existente são política antiga, não erro.
         first = min(present) if present else 1
         missing_resumos = [n for n in range(first, last + 1) if n not in present]
-
-# buffers temporários
-tmp_dir = os.path.join(VAULT, ".agents", "tmp")
-stale_tmp = []
-if os.path.isdir(tmp_dir):
-    stale_tmp = sorted(
-        os.path.join(tmp_dir, f) for f in os.listdir(tmp_dir) if f.endswith(".md")
-    )
-
-if FIX_TMP:
-    for path in stale_tmp:
-        os.remove(path)
-
 
 # pastas de personagem (a pasta é o slug do título da MOC, nunca o handle da tag)
 def slugify(text):
@@ -354,15 +342,14 @@ def evo_paragraphs(text):
     return len([p for p in corpo if not p.startswith("###")])
 
 
-def section(title, rows, render, fixable=False):
+def section(title, rows, render):
     global problems
     if not rows:
         if not BRIEF:
             print(f"  ok   {title}")
         return
     problems += len(rows)
-    suffix = " (removidos com --fix-tmp)" if fixable else ""
-    print(f"  ERRO {title}: {len(rows)}{suffix}")
+    print(f"  ERRO {title}: {len(rows)}")
     limite = 3 if BRIEF else 25
     for row in rows[:limite]:
         print(f"         {render(row)}")
@@ -407,6 +394,11 @@ section(
 section(
     "Comentários HTML residuais (<!-- -->)",
     comments,
+    lambda r: f"{r[0]}:{r[1]}  {r[2]}",
+)
+section(
+    "Placeholders de template residuais ({{ }})",
+    placeholders,
     lambda r: f"{r[0]}:{r[1]}  {r[2]}",
 )
 section(
@@ -462,13 +454,6 @@ section(
     missing_resumos,
     lambda r: f"capítulo {r:04d}",
 )
-section(
-    "Buffers temporários órfãos em .agents/tmp/",
-    [] if FIX_TMP else stale_tmp,
-    lambda r: rel(r),
-    fixable=True,
-)
-
 print()
 if problems == 0:
     print("RESULTADO: vault limpo.")

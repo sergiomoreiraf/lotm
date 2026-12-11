@@ -9,19 +9,14 @@ Este arquivo de MOC (Map of Content) mapeia e estrutura a hierarquia e as relaç
 
 ## Continentes e Nações
 
-- [[Continente]]
-  - [[Império]]
-    - [[Condado]]
-      - [[Cidade]]
-    - [[Porto]]
-  - [[Reino]]
-    - [[Cidade]]
-  - [[República]]
+- [[{{continente}}]]
+  - [[{{país}}]]
+    - [[{{cidade}}]]
 
 ## Mares e Regiões Marítimas
 
-- [[Mar]]
+- [[{{mar}}]]
 
 ## Outras Regiões
 
-- [[Região]]
+- [[{{região}}]]

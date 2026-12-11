@@ -10,9 +10,6 @@ tags:
 >
 > **Regra de saída:** quando uma pergunta for respondida no texto, remova o item. O arquivo lista apenas dúvidas em aberto, não histórico.
 
-## [Categoria Temática 1 (ex: Klein e a Transmigração)]
-- [Pergunta ou dúvida misteriosa direta sem resposta]?
-- [Outra dúvida relacionada]?
+## {{Categoria temática}}
 
-## [Categoria Temática 2 (ex: Misticismo e Sistema Beyonder)]
-- [Pergunta ou dúvida misteriosa direta sem resposta]?
+- {{Pergunta direta sem resposta?}}

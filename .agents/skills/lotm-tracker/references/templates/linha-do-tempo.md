@@ -5,8 +5,8 @@ tags:
 
 # Linha do Tempo Histórica
 
-<!-- Cronologia geral dos eventos históricos documentados ao longo da leitura. -->
+{{Cronologia geral dos eventos históricos documentados ao longo da leitura.}}
 
-## [[Era ou Período]]
+## [[{{era ou período}}]]
 
-- **[[Evento]]:** <!-- Descrição do evento ocorrido, com links para personagens e locais envolvidos. -->
+- **[[{{evento}}]]:** {{Descrição do evento ocorrido, com links para personagens e locais envolvidos.}}

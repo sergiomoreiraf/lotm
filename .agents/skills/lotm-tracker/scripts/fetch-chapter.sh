@@ -1,0 +1,116 @@
+#!/usr/bin/env bash
+# fetch-chapter.sh — Baixa um capítulo e imprime só o texto limpo (título,
+# narrativa e notas de rodapé/tradutor). O HTML nunca chega ao contexto.
+#
+# ACOPLADO AO DOMÍNIO centralnovel.com: se o site mudar, revise este script.
+#
+# Uso:    fetch-chapter.sh <numero>
+# Saída:  stdout = "# <título>" + texto; erros em stderr.
+# Código: 0 = ok, 1 = capítulo não encontrado ou página fora do padrão, 2 = uso.
+set -uo pipefail
+
+N="${1:-}"
+if ! [[ "$N" =~ ^[0-9]+$ ]]; then
+  echo "uso: fetch-chapter.sh <numero>" >&2
+  exit 2
+fi
+N=$((10#$N))
+BASE="https://centralnovel.com/lord-of-mysteries-capitulo-$N"
+TMP="$(mktemp)"
+trap 'rm -f "$TMP"' EXIT
+
+ok=0
+for url in "$BASE/" "$BASE"; do
+  code="$(curl -sL -m 30 -A 'Mozilla/5.0' -o "$TMP" -w '%{http_code}' "$url" || true)"
+  if [ "$code" = "200" ]; then ok=1; break; fi
+done
+if [ "$ok" != "1" ]; then
+  echo "capítulo $N não encontrado (HTTP $code)" >&2
+  exit 1
+fi
+
+python3 - "$TMP" "$N" <<'PY'
+import html
+import re
+import sys
+from html.parser import HTMLParser
+
+path, num = sys.argv[1], int(sys.argv[2])
+raw = open(path, encoding="utf-8", errors="ignore").read()
+
+
+class Extractor(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.depth = 0          # profundidade de <div> dentro de .epcontent
+        self.inside = False
+        self.skip = 0           # dentro de script/style
+        self.parts = []
+        self.in_h1 = False
+        self.title = []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "h1" and "entry-title" in (a.get("class") or ""):
+            self.in_h1 = True
+        if not self.inside:
+            if tag == "div" and "epcontent" in (a.get("class") or "").split():
+                self.inside, self.depth = True, 1
+            return
+        if tag == "div":
+            self.depth += 1
+        elif tag in ("script", "style"):
+            self.skip += 1
+        elif tag == "br":
+            self.parts.append("\n")
+        elif tag == "hr":
+            self.parts.append("\n\n---\n\n")
+        elif tag in ("p", "h2", "h3", "h4"):
+            self.parts.append("\n\n")
+        elif tag in ("em", "i"):
+            self.parts.append("_")
+        elif tag in ("strong", "b"):
+            self.parts.append("**")
+
+    def handle_endtag(self, tag):
+        if tag == "h1":
+            self.in_h1 = False
+        if not self.inside:
+            return
+        if tag == "div":
+            self.depth -= 1
+            if self.depth == 0:
+                self.inside = False
+        elif tag in ("script", "style"):
+            self.skip -= 1
+        elif tag in ("em", "i"):
+            self.parts.append("_")
+        elif tag in ("strong", "b"):
+            self.parts.append("**")
+
+    def handle_data(self, data):
+        if self.in_h1:
+            self.title.append(data)
+        if self.inside and not self.skip:
+            self.parts.append(data)
+
+
+p = Extractor()
+p.feed(raw)
+title = re.sub(r"\s+", " ", "".join(p.title)).strip()
+text = "".join(p.parts)
+text = text.replace("\xa0", " ")
+text = re.sub(r"[ \t]*\[↩\]", "", text)          # âncoras de retorno das notas
+text = re.sub(r"[ \t]+\n", "\n", text)
+text = re.sub(r"\n{3,}", "\n\n", text).strip()
+
+if not title or len(text) < 800:
+    print("página fora do padrão esperado (título ou texto ausente/curto)", file=sys.stderr)
+    sys.exit(1)
+m = re.search(r"Cap[ií]tulo\s+(\d+)", title)
+if not m or int(m.group(1)) != num:
+    print(f"título não confere com o capítulo {num}: {title!r}", file=sys.stderr)
+    sys.exit(1)
+
+print(f"# {title}\n\n{text}")
+PY

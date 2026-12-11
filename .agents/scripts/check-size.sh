@@ -15,7 +15,7 @@
 set -uo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-VAULT="${LOTM_VAULT:-$(cd "$SCRIPT_DIR/../../../.." && pwd)}"
+VAULT="${LOTM_VAULT:-$(cd "$SCRIPT_DIR/../.." && pwd)}"
 
 python3 - "$VAULT" "$@" <<'PY'
 import os
@@ -96,14 +96,14 @@ if ARGS:
         print(
             f"{r}: {n} parágrafos — anexar mais um alcançaria o limite (5).\n"
             "Crie a nova subnota ativa com nome de arco descritivo, adicione o link no MOC\n"
-            "e deixe esta nota intocada para o lotm-archiver.",
+            "e deixe esta nota intocada (arquivamento manual posterior).",
             file=sys.stderr,
         )
         sys.exit(1)
     if raiz and n >= 5 and not tem_h3(texto):
         print(
             f"{r}: {n} parágrafos sem H3 — estruture em subseções H3 por fases\n"
-            "ou avalie a promoção a MOC com lotm-promoter.",
+            "ou avalie a promoção do personagem a MOC.",
             file=sys.stderr,
         )
         sys.exit(1)

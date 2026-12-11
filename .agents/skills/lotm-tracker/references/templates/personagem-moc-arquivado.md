@@ -3,9 +3,9 @@ tags:
   - personagem/moc/arquivado
 ---
 
-# [Nome] (Arquivado)
+# {{nome}} (Arquivado)
 
 ## Eventos Arquivados
 
-- **[[Arco Arquivado 1]]:** <!-- Resumo condensado de 1 a 3 frases dos eventos principais. -->
-- **[[Arco Arquivado 2]]:** <!-- Resumo condensado de 1 a 3 frases dos eventos principais. -->
+- **[[{{arco 1}}]]:** {{Resumo condensado de 1 a 3 frases dos eventos principais.}}
+- **[[{{arco 2}}]]:** {{Resumo condensado de 1 a 3 frases dos eventos principais.}}

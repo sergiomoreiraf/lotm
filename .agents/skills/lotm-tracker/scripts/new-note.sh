@@ -2,8 +2,9 @@
 # new-note.sh — Cria uma nota já no formato canônico (frontmatter + esqueleto),
 # a partir do template da skill, roteada para a pasta correta.
 #
-# Elimina a necessidade de ler todos os templates a cada capítulo: o agente
-# chama o script e recebe apenas o esqueleto da entidade que vai criar.
+# O agente não lê os templates: chama o script e recebe só o esqueleto do tipo
+# que vai criar. Trechos {{entre chaves duplas}} são instruções a substituir;
+# validate.sh acusa qualquer {{ }} residual.
 #
 # Uso:
 #   scripts/new-note.sh <tipo> "<Nome>"
@@ -19,6 +20,7 @@ set -uo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SKILL_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
+SHARED="$SCRIPT_DIR/../../../scripts"
 VAULT="${LOTM_VAULT:-$(cd "$SCRIPT_DIR/../../../.." && pwd)}"
 TEMPLATES="$SKILL_DIR/references/templates"
 
@@ -80,7 +82,7 @@ if [ -e "$TARGET" ]; then
 fi
 
 BASE="$(basename "$REL" .md)"
-if ! CHECK_OUT="$("$SCRIPT_DIR/check-name.sh" "$BASE" --exclude "$REL" 2>&1)"; then
+if ! CHECK_OUT="$("$SHARED/check-name.sh" "$BASE" --exclude "$REL" 2>&1)"; then
   echo "JÁ EXISTE nota com este nome no cofre (nomes são únicos):" >&2
   printf '%s\n' "$CHECK_OUT" >&2
   echo "Escolha um nome distinto; para arcos compartilhados, sufixe com o personagem (ex: \"A Purificação de Morse (Klein)\")." >&2
@@ -94,24 +96,21 @@ import re
 import sys
 
 template_path, target_path, name, title, chapter = sys.argv[1:6]
-with open(template_path, encoding="utf-8") as handle:
-    text = handle.read()
+text = open(template_path, encoding="utf-8").read()
 
-text = text.replace("[Nome]", name)
-if title:
-    text = text.replace("[Título do Capítulo]", title)
-    text = text.replace("[Número de 4 casas]", chapter)
+if title:  # resumo: NAME é o número; o título vem de TITLE
+    text = text.replace("{{capitulo}}", chapter).replace("{{titulo}}", title)
+else:
+    text = text.replace("{{nome}}", name)
 
-# Descarta aliases-exemplo do template ("- [Outros nomes...]") e remove a
-# chave `aliases:` se nada de real restar. O agente preenche depois.
-lines = text.split("\n")
-out, i = [], 0
+# `aliases:` só permanece se sobrar item real (o item-exemplo {{alias}} é descartado).
+lines, out, i = text.split("\n"), [], 0
 while i < len(lines):
     line = lines[i]
     if re.match(r"^aliases:[ \t]*$", line):
         j, kept = i + 1, []
         while j < len(lines) and re.match(r"^\s+-\s", lines[j]):
-            if not re.search(r"\[[^\]]*\]", lines[j]):
+            if "{{" not in lines[j]:
                 kept.append(lines[j])
             j += 1
         if kept:
@@ -123,18 +122,10 @@ while i < len(lines):
     i += 1
 text = "\n".join(out)
 
-with open(target_path, "w", encoding="utf-8") as handle:
-    handle.write(text)
-
-comments = text.count("<!--")
-placeholders = re.findall(r"(?<!\[)\[[^\[\]\n]{1,60}\](?!\])", text)
-stubs = re.findall(r"\[\[Seq X[^\]]*\]\]", text)
-if comments or placeholders or stubs:
-    print(
-        f"AVISO: restam {comments} comentário(s), {len(placeholders)} placeholder(s) "
-        f"e {len(stubs)} link(s)-exemplo do template — preencha ou remova antes de salvar; "
-        "validate.sh acusa resíduos e links fantasmas."
-    )
+open(target_path, "w", encoding="utf-8").write(text)
+restos = text.count("{{")
+if restos:
+    print(f"AVISO: {restos} placeholder(s) de chaves duplas a preencher ou remover antes de encerrar.")
 PY
 
 echo "criado: $REL"

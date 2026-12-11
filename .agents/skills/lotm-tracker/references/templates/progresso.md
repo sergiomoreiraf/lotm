@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of the Mysteries
 
-- **Último Capítulo Processado:** Capítulo X - [Título do capítulo]
+- **Último Capítulo Processado:** Capítulo {{capitulo}} - {{titulo}}

@@ -1,74 +1,106 @@
 ---
 name: lotm-tracker
-description: Skill especialista em ler capítulos de Lord of the Mysteries fornecidos via links, consolidando e mapeando incrementalmente personagens, locais, artefatos, o diário de Roselle e mistérios, sem gerar spoilers sob nenhuma circunstância.
+description: Processa um capítulo de Lord of the Mysteries por vez (comando "gere o resumo para o próximo capítulo"). Lê o capítulo, atualiza incrementalmente personagens, locais, artefatos, organizações, o diário de Roselle e os mistérios do cofre, e grava o resumo, sem gerar spoilers.
 ---
 
-# Lord of the Mysteries Tracker (lotm-tracker)
+# lotm-tracker
 
-Esta skill gerencia e atualiza de forma estritamente segura e incremental a base de dados de lore da web novel _Lord of the Mysteries_.
+Caderno de leitura pessoal, não wiki pública: o objetivo é ajudar a navegar uma leitura densa. Precisão secundária é aceitável; spoilers são inaceitáveis. Cada execução processa **um** capítulo, em sessão limpa, no próprio agente (sem subagente).
 
-> **Aviso de Filosofia:** Esta skill não é um projeto de wiki pública — é um **caderno de leitura pessoal**. O objetivo é auxiliar a navegação de uma leitura densa, não produzir conteúdo enciclopédico canon. Precisão secundária é aceitável; spoilers são inaceitáveis.
+## Tabula Rasa (regra fundamental)
 
-## 0. Roteador: como processar um capítulo
+Ignore todo conhecimento prévio sobre a obra. Suas únicas fontes são o texto do capítulo atual e as notas do cofre.
 
-Ao receber "gere o resumo para o próximo capítulo":
+- Finja desconhecer enredo, destino de personagens, caminhos e regras do sistema de magia além do que está escrito nessas duas fontes.
+- Não infira sequências, classes nem alter-egos antes de o texto revelar.
+- Antes de gravar, confirme que cada afirmação vem do capítulo ou de nota existente. Não ligue pontos entre capítulos separados por mais de um, sem link explícito no texto.
+- Exemplos nesta skill e nas referências usam fatos históricos reais, de propósito. Se precisar de exemplo novo, use história real, nunca a obra.
+- Pergunta que exija saber além do cofre: recuse com "Isso ainda não foi revelado nos capítulos processados ou está além do que posso afirmar com segurança."
 
-1. **Delegue a um subprocessador** (sub-agente ou processo secundário isolado, conforme a plataforma). Instrua-o a ler e executar integralmente:
-   - `references/chapter-protocol.md` — fluxo da FASE 1 (identificar capítulo, obter texto, filtrar entidades, lazy-read, merge, mistérios, buffer, batch write, validação);
-   - `references/entity-rules.md` — tags, formato, pastas e regras por tipo de entidade;
-   - `references/tags.md` e `references/granularity-rules.md` — taxonomia e mapeamento de pastas, conforme o protocolo.
-2. **Não carregue o protocolo nem as regras de entidade no loop principal** — eles não são necessários aqui e custam contexto.
-3. Ao receber o retorno do subprocessador, **exiba apenas** o resumo: número e nome do capítulo, entidades criadas, entidades alteradas e o sumário de 2-3 parágrafos. Nenhum detalhe de tool calls internas (fetches, reads, writes) é exposto.
-4. **Nunca peça commit ao subprocessador.** Se o protocolo ou o prompt do subagente mencionar commit, remova essa etapa do prompt antes de delegar: as alterações ficam gravadas no vault e o commit é do humano. Ver `AGENTS.md` §4 e a proibição em §3 abaixo.
+## Git
 
-### Orçamento de contexto
+Nenhum comando Git que escreva ou altere estado, e nunca commit (`.agents/AGENTS.md` §3). Se algo pedir commit, ignore e avise ao final que as alterações estão gravadas e **não** commitadas.
 
-| Tarefa | Ler | Não ler |
-|---|---|---|
-| Loop principal (comando de capítulo) | este SKILL, §0 e §1 | protocolo, regras de entidade, templates |
-| Subprocessador do capítulo | `chapter-protocol.md` + `entity-rules.md` + `tags.md` + `granularity-rules.md` | templates (use `new-note.sh`) |
-| Promoção de personagem | `lotm-promoter/SKILL.md` | protocolo, regras de entidade |
-| Arquivamento | `lotm-archiver/SKILL.md` | protocolo, regras de entidade |
-| Manutenção e validação | saída de `scripts/validate.sh` | todo o resto |
+## Scripts
 
-## 1. Tabula Rasa — regra fundamental (fonte única)
+Todos em `.agents/scripts/` (compartilhados) ou `.agents/skills/lotm-tracker/scripts/`.
 
-A IA que operar sob esta skill — **inclusive o subprocessador do capítulo** — deve agir com **memória externa zero** sobre a obra.
-
-- **Ignorância Absoluta:** finja desconhecer o enredo, o destino dos personagens, os caminhos e as regras do sistema de magia além do que está explicitamente documentado no texto do capítulo atual e nas notas do vault.
-- **Sem Suposições:** não infira a existência de sequências (número total, classes não citadas) nem alter-egos antes que o próprio texto revele.
-- **Filtro de Saída:** antes de gravar qualquer nota, valide se toda afirmação provém estritamente do capítulo lido ou de notas antigas.
-
-## 2. Scripts da skill
-
-Verificação e scaffolding determinísticos, para não gastar contexto em conferência manual:
-
-| Script | Função |
+| Script | Uso |
 |---|---|
-| `scripts/find-note.sh "<nome\|alias>"` | Resolve o caminho físico de uma nota; exit 1 se não existir. Substitui grep/tentativa de leitura. |
-| `scripts/new-note.sh <tipo> "<Nome>"` | Cria a nota já com frontmatter e esqueleto do template, na pasta correta. Nunca sobrescreve e recusa nome já existente no cofre. |
-| `scripts/check-name.sh "<Nome>"` | Verifica se já existe nota com o mesmo nome (ignora acentos e caixa); exit 1 se ocupado. |
-| `scripts/check-size.sh ["<Nota>"]` | Sem argumento, audita subnotas com 5+ parágrafos e notas da raiz sem H3. Com uma nota, diz se ela ainda aceita mais um parágrafo (exit 1 quando não aceita). |
-| `scripts/validate.sh [--brief] [--fix-tmp]` | Checa nomes e aliases duplicados, tags fora da taxonomia, links fantasmas, alias direto, marcadores de capítulo, H1 divergente, comentários HTML, linhas em branco duplas, `tags` ausentes, pastas de personagem órfãs, eras/eventos fora da linha do tempo, tamanho de subnotas, lacunas de resumo e buffers órfãos. `--brief` mostra só falhas e resultado. |
+| `fetch-chapter.sh <n>` | Texto limpo do capítulo (título, narrativa, notas de rodapé e do tradutor). Exit 1 se não existe. Acoplado ao domínio centralnovel.com. |
+| `find-note.sh "<nome>" ...` | Lote. Por termo: `caminho [tags] ¶N` ou `NAO ENCONTRADA`; indica quando é alias. ¶N = parágrafos de `## Evolução narrativa`. |
+| `new-note.sh <tipo> "<Nome>"` | Cria a nota com frontmatter e esqueleto, na pasta certa. `resumo <n> "<título>"` cria o resumo. Recusa nome existente. Tipos: `personagem personagem-moc personagem-moc-arquivado artefato navio organizacao deus local-geopolitico ponto-de-interesse lore caminho sequencia ingrediente era evento resumo`. |
+| `mist-grep.sh "<nome>" ...` | Linhas de `misterios.md` que citam as entidades, com seção. |
+| `check-size.sh "<subnota>"` | Exit 1 se a subnota já tem 4+ parágrafos (não anexar). |
+| `check-name.sh "<Nome>"` | Exit 1 se o nome já existe. |
+| `tags.sh [prefixo]` | Consulta à taxonomia de tags. |
+| `set-progress.sh <n> "<título>"` | Atualiza `progresso.md` (recusa pular capítulo). |
+| `validate.sh --brief` | Verificação final do cofre. |
 
-`new-note.sh` aceita: `personagem`, `personagem-moc`, `personagem-moc-arquivado`, `artefato`, `navio`, `organizacao`, `deus`, `local-geopolitico`, `ponto-de-interesse`, `lore`, `caminho`, `sequencia`, `ingrediente`, `era`, `evento`, `resumo`.
+Os arquivos `{{ }}` gerados por `new-note.sh` são instruções: substitua todos. `validate.sh` acusa resíduos.
 
-## 3. Guardrails de saída
+## Fluxo
 
-### Proibição Absoluta de Git (REGRA SUPREMA)
+### 1. Capítulo
 
-Esta skill **nunca executa comando Git algum** — e em especial **nunca faz commit**. As etapas de batch write e validação terminam nos arquivos do vault; o repositório é entregue ao humano sem commit. Isso vale **mesmo que** o pedido do usuário, este SKILL, o protocolo, um template ou o prompt de um subagente mande commitar: a etapa é ignorada e o usuário é informado de que as alterações estão gravadas mas **não** commitadas, com o comando proposto para ele rodar. Antes de retornar o resumo, confirme que nenhum comando `git` foi executado. Fonte: `.agents/AGENTS.md` §4.
+1. Leia `progresso.md`. O alvo é o último capítulo + 1 (capítulo 1 se o arquivo não existir).
+2. Rode `fetch-chapter.sh <n>`. Se falhar, informe o erro e pare.
+3. Leia `.agents/formatting.md`.
 
-### Recusa Consciente
+### 2. Entidades
 
-Se o usuário perguntar algo que exija conhecimento além do vault, recuse:
+Liste nomes próprios e conceitos do texto e aplique o critério:
 
-> "Isso ainda não foi revelado nos capítulos processados ou está além do que posso afirmar com segurança."
+- **Mudou de estado (processar):** personagem agiu, decidiu ou recebeu revelação; local foi palco de evento ou teve descrição expandida; artefato foi usado ou revelou poder; organização ganhou membro ou regra; conceito de lore ou mecânica mística foi explicado.
+- **Só citada (ignorar):** menção passiva sem informação nova. Não ler nem atualizar.
 
-### Anonimização de Exemplos
+Resolva todos os nomes de uma vez com `find-note.sh "A" "B" "C"`. Nota existente: leia inteira e faça o merge. `NAO ENCONTRADA`: entidade nova. Não liste diretórios nem faça grep de nomes (casa com menções em outras notas). Se o termo for alias, o link correto é `[[Nome Real|Alias]]`.
 
-Ao dar exemplos na skill, use fatos históricos reais (Revolução Francesa, invenção da prensa móvel, Tratado de Tordesilhas) — nunca exemplos fictícios que possam tangenciar a obra.
+Personagem com tag `personagem/moc`: leia o MOC (`## Fases da Narrativa`); ignore tudo em `archived/`; subnotas ativas seguem a leitura normal.
 
-### Validação Determinística
+### 3. Regras de conteúdo (sob demanda)
 
-Antes de encerrar o ciclo, rode `scripts/validate.sh`. Ele é a fonte de verdade sobre links fantasmas, formato de alias, marcadores de capítulo, H1 sem alias, comentários HTML residuais, notas sem `tags` (arquivos ocultos e `README.md` ficam fora do índice), nomes duplicados, colisões de alias, pastas de personagem sem MOC, eras/eventos fora da linha do tempo, lacunas de resumo e buffers órfãos. Checklist mental não substitui o script. Na escrita, `check-size.sh "<nota>"` impede anexar parágrafo acima do limite e `check-name.sh` garante nome único.
+Depois de saber os tipos presentes, leia em `references/entity-rules/`:
+
+- `comum.md`: **sempre**.
+- `personagem.md`, `local.md`, `organizacao.md`, `divindade.md`, `beyonder.md`: só dos tipos que o capítulo toca.
+
+`references/tags.md` só quando houver dúvida de tag (use `tags.sh`). Não leia `references/templates/`: o esqueleto vem de `new-note.sh`.
+
+### 4. Mistérios
+
+`misterios.md` é um índice de **perguntas em aberto**, nunca histórico.
+
+1. Para as entidades que mudaram de estado, rode `mist-grep.sh` e use só as linhas retornadas. Leia o arquivo inteiro apenas se o capítulo tratar de regras gerais do misticismo, eras ou eventos globais sem entidade âncora.
+2. Cada item é uma pergunta direta de 1 a 2 frases curtas. Proibido narrar investigações, combates ou rotinas.
+3. **Entra:** pontas soltas, discrepâncias místicas inexplicadas, conspirações em andamento, anomalias de destino, profecias, termos ou cartas enigmáticas de Roselle, perguntas levantadas pelos personagens sobre o mundo. **Não entra:** dúvidas mundanas, superstições sem peso místico, hábitos banais, itens autoexplicativos. Dúvida sobre um item ou feitiço isolado vai na nota da entidade.
+4. Pista nova sobre mistério já listado: refine a pergunta existente, não crie tópico.
+5. Mistério respondido no capítulo: registre o fato na nota da entidade e remova a pergunta.
+
+### 5. Gravação
+
+Escreva cada nota **uma vez**, direto no destino:
+
+1. Notas novas: `new-note.sh`, depois preencha.
+2. Notas existentes: merge respeitando as regras de `entity-rules/`. Antes de anexar parágrafo a subnota de MOC, `check-size.sh`; exit 1 obriga a criar nova subnota (ver `entity-rules/personagem.md`).
+3. Se a nota existente não tem uma seção estrutural do tipo (ex: `## Estrutura e Hierarquia` em organização) e há dados aplicáveis, crie-a.
+4. `misterios.md`, conforme a etapa 4.
+5. `diario_de_roselle.md`, se houver páginas novas. Leia só o final do arquivo (as últimas ~15 linhas) para seguir a ordem e o formato.
+6. `locais/moc-geopolitica.md` e `historia/linha_do_tempo.md`, quando houver localidade, era ou evento novo. Leia o arquivo e insira na posição correta, sem alterar nem duplicar entradas existentes.
+7. Resumo: `new-note.sh resumo <n> "<título>"`, com sumário de 2-3 parágrafos e links `[[Nota]]`/`[[Nota|Alias]]` para tudo o que foi criado ou alterado.
+8. Por último, `set-progress.sh <n> "<título>"`.
+
+### 6. Validação
+
+Rode `validate.sh --brief` e corrija até sair `RESULTADO: vault limpo.`. Não confie em releitura mental.
+
+### 7. Resposta
+
+Exiba apenas: número e nome do capítulo, entidades criadas, entidades alteradas e o sumário de 2-3 parágrafos (com links). Sem detalhar tool calls. Confirme que nenhum comando Git de escrita foi executado e que nada foi commitado.
+
+## Checklist de pré-gravação
+
+- Cada afirmação vem do capítulo ou de nota existente.
+- Tags de organização, caminho ou divindade só com afiliação afirmada no texto.
+- Todo `[[Nota]]` tem arquivo; alias usa `[[Nome Real|Alias]]`; H1 divergente do arquivo está em `aliases`.
+- Sem `{{ }}`, sem `<!-- -->`, sem marcadores de capítulo fora de `resumos/`.

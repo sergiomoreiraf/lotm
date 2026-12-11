@@ -1,123 +1,64 @@
 ---
 name: lotm-promoter
-description: Skill especialista em transformar manualmente um personagem de nota única (tag #personagem) para formato MOC (tag #personagem/moc), criando pasta dedicada com subnotas atômicas e reestruturando a nota principal como MOC.
+description: Promove manualmente um personagem de nota única (tag personagem) para o formato MOC (tag personagem/moc), com pasta dedicada e subnotas atômicas por fase da narrativa. Use quando o usuário pedir "promova o personagem <Nome>".
 ---
 
-# lotm-promoter: Promoção de Personagem para Formato MOC
+# lotm-promoter
 
-Esta skill converte um personagem que está em formato de **nota única** (narrativa inteira em uma nota com tag `#personagem`) para o **formato MOC** (tag `#personagem/moc`, pasta dedicada com subnotas atômicas).
+Converte um personagem em **nota única** (`#personagem`, narrativa inteira em `## Evolução narrativa`) para o **formato MOC** (`#personagem/moc`, pasta própria, subnotas atômicas). Acionamento manual: o usuário informa a nota do personagem.
 
-> **Acionamento:** Exclusivamente manual. O usuário fornece o caminho da nota do personagem a ser promovido.
+Regras de formatação: `.agents/formatting.md`. Regras de MOC (pasta, tags, limite de tamanho): `.agents/skills/lotm-tracker/references/entity-rules/personagem.md`, seção "Formato MOC".
 
-> [!danger] Proibição Absoluta de Git
-> Esta skill não executa nenhum comando Git e **nunca faz commit** — nem ao concluir a promoção, nem se o prompt ou o usuário pedir. As alterações ficam gravadas no vault; o commit é ato exclusivo do humano (`.agents/AGENTS.md` §4).
+## Git
 
-## Fail Fast (Validação de Pré-condições)
+Nenhum comando Git que escreva ou altere estado, e nunca commit, mesmo que o usuário peça (`.agents/AGENTS.md` §3). Avise ao final que as alterações estão gravadas e não commitadas.
 
-Antes de iniciar o fluxo, a skill DEVE validar rigidamente:
+## Pré-condições (interrompa e reporte se falhar)
 
-1. **A nota de destino existe?** Se o arquivo indicado não existir, interromper e reportar: _"Arquivo não encontrado no caminho informado."_
-2. **A nota é um personagem tag `#personagem`?** Se a nota não possuir a tag `#personagem` no frontmatter (incluindo verificar se já é `#personagem/moc`), interromper e reportar: _"A nota informada não é um personagem em formato de nota única (tag #personagem). Esta skill só opera em personagens que ainda não foram promovidos a MOC."_
-3. **A nota não é de outro tipo?** Se a tag for de artefato, local, organização ou qualquer outra classe, interromper com: _"A nota informada não é um personagem. Esta skill só aceita personagens (tag #personagem)."_
+1. **A nota existe?** Senão: "Arquivo não encontrado no caminho informado."
+2. **Tem a tag `personagem` exata no frontmatter?**
+   - Tag `personagem/moc` ou `personagem/moc/arquivado`: "A nota já está em formato MOC. Esta skill só promove personagens de nota única (tag personagem)."
+   - Qualquer outra tag: "A nota informada não é um personagem de nota única (tag personagem)."
 
-Se qualquer validação falhar, a skill não prossegue e reporta o erro ao usuário.
+## Fluxo
 
-## Fluxo de Execução
+1. **Ler** a nota inteira, incluindo `## Evolução narrativa` e as subseções H3.
+2. **Dividir em fases.** Use os H3 existentes como fases. Sem H3, proponha fases lógicas pelos eventos; o usuário ajusta depois.
+3. **Pasta:** `personagens/<slug>/`, com slug de `.agents/scripts/slug.sh "<Título da nota principal>"`.
+4. **Subnotas**, uma por fase, em `personagens/<slug>/`:
+   - Título descritivo do arco (ex: `A Fuga de Elba`).
+   - **Nome único:** rode `.agents/scripts/check-name.sh "<Título>"` antes de criar. Em colisão, sufixe com o personagem (`A Fuga de Elba (Napoleão)`) e use esse título no MOC.
+   - Cada subnota respeita o limite de 4 parágrafos em `## Evolução narrativa`; divida fases maiores antes de gravar. Confirme com `.agents/scripts/check-size.sh "<Título>"`.
+   - Formato:
 
-### 1. Ler a Nota do Personagem
+     ```markdown
+     ---
+     tags:
+       - personagem/<nome>
+     ---
 
-Ler o conteúdo completo da nota indicada pelo usuário, incluindo toda a seção `## Evolução narrativa` e eventuais subseções H3.
+     # <Título da subnota>
 
-### 2. Analisar a Evolução Narrativa
+     {{Descrição concisa do arco em 1-2 parágrafos: contexto, eventos principais, relevância. Links [[...]] para locais, organizações e personagens.}}
 
-Identificar as subseções H3 existentes (fases lógicas) na `## Evolução narrativa`. Se não houver H3, analisar o conteúdo narrativo e propor uma divisão por fases lógicas com base nos eventos do personagem. A divisão é sugestão da skill — o usuário pode ajustar posteriormente.
+     ## Evolução narrativa
 
-### 3. Criar a Pasta do Personagem
+     {{Parágrafos cronológicos: ações diretas, decisões cruciais, revelações. Sem marcadores de capítulo.}}
+     ```
 
-Criar o diretório `personagens/[slug-do-título]/`, onde o slug vem do título da nota principal em minúsculas com hífens (ex: `Velho Neil.md` → `personagens/velho-neil/`), nunca do handle curto da tag (ex: `#personagem/neil`).
+     `<nome>` é o handle curto do personagem (ex: `napoleao`), sempre `personagem/<nome>`, nunca `personagem` nem `personagem/moc`.
+5. **Reescrever a nota principal como MOC** (mesmo nome de arquivo):
+   - Tag `personagem/moc` no lugar de `personagem`; preserve `aliases` e o parágrafo introdutório.
+   - Remova `## Evolução narrativa` (o conteúdo migrou para as subnotas; remoção prevista por esta skill).
+   - Acrescente `## Fases da Narrativa`, uma linha por subnota: `- [[<Subnota>]] — <mini-descrição de 1 frase>`.
+   - Não crie `## Eventos Arquivados` nem o MOC arquivado: o `lotm-archiver` os cria sob demanda.
+6. **Links externos:** o arquivo mantém o nome, então `[[Personagem]]` continua válido. Não religue outras notas para subnotas.
+7. **Encadear o archiver:** se foram criadas **2 ou mais** fases, execute em seguida o fluxo de `.agents/skills/lotm-archiver/SKILL.md` para a nota MOC recém-gerada. Isso arquiva as fases antigas e deixa só a última ativa. Se o conteúdo das subnotas já está nesta sessão, os resumos podem ser escritos sem reler os arquivos.
 
-### 4. Criar Subnotas Atômicas
+## Verificação
 
-Para cada fase/subseção H3 identificada:
+Rode `.agents/scripts/validate.sh --brief` até sair "vault limpo" (cobre links fantasmas, pasta sem MOC, tag de subnota, placeholders `{{ }}`, tamanho). Confira ainda:
 
-- Criar uma subnota com o conteúdo daquela fase em `personagens/[pasta]/`.
-- O título da subnota deve ser descritivo do arco (ex: `Ingresso nos Falcões Noturnos.md`).
-- **Nome único:** antes de criar, rode `scripts/check-name.sh "<Título>"`. Se o título já existir em outro personagem, sufixe com o personagem — ex: `A Batalha do Edifício Alvo (Frye)` — e use esse título no link do MOC. Nomes de nota são únicos no cofre.
-- Adicionar frontmatter YAML com tag `#personagem/[nome]` (ex: `#personagem/klein`).
-- A descrição inicial deve ser concisa, contextualizando o arco.
-- Manter a seção `## Evolução narrativa` com o conteúdo daquela fase.
-
-### 5. Reescrever a Nota Principal como MOC
-
-A nota principal (mesmo nome de arquivo) é reescrita como MOC:
-
-- **Tag:** Alterar de `#personagem` para `#personagem/moc`.
-- **Seção `## Fases da Narrativa`:** Listar cada subnota criada com link `[[Sub-nota]]` e mini-descrição de 1 frase.
-- **Sem seção de arquivados:** Como não há notas arquivadas no momento da promoção, o MOC secundário de arquivados e o link para ele no MOC Principal **não** devem ser criados. Eles serão criados sob demanda posteriormente pela skill `lotm-archiver`.
-- **Remover** a seção `## Evolução narrativa` original (o conteúdo foi migrado para as subnotas).
-- **Preservar** a descrição introdutória do personagem.
-- **Preservar** o campo `aliases` no frontmatter, se existente.
-
-### 6. Preservar Links Externos
-
-Links de outras notas para `[[Personagem]]` continuam funcionando pois o arquivo mantém o mesmo nome. **Não** tentar relink automático de notas externas para subnotas específicas.
-
-### 7. Template do MOC
-
-```markdown
----
-tags:
-  - personagem/moc
-aliases:
-  - [Aliases anteriores, se houver]
----
-
-# [Nome do Personagem]
-
-<!-- Descrição introdutória do personagem em 1 parágrafo (preservada da nota original). -->
-
-## Fases da Narrativa
-
-- [[Subnota 1]] — <!-- Mini-descrição de 1 frase do arco. -->
-- [[Subnota 2]] — <!-- Mini-descrição de 1 frase do arco. -->
-```
-
-### 8. Template da Subnota
-
-```markdown
----
-tags:
-  - personagem/[nome]
----
-
-# [Título da Subnota]
-
-<!-- Descrição concisa do arco em 1-2 parágrafos: contexto, eventos principais, relevância para o personagem. Use [[links]] para conectar a locais, organizações e outros personagens. -->
-
-## Evolução narrativa
-
-<!-- Parágrafos cronológicos e fluidos relatando a evolução do personagem neste arco: ações diretas, decisões cruciais, revelações. Sem marcadores de capítulo. -->
-```
-
-### 9. Chamar Automaticamente a Skill lotm-archiver
-
-Após concluir com sucesso todos os passos de promoção (reescrita do MOC principal e criação de todas as subnotas atômicas), se houver mais de uma fase criada, o agente **DEVE** invocar imediatamente a skill `lotm-archiver` utilizando o caminho da nota principal MOC que acabou de ser gerada. 
-
-Isso garantirá que todas as fases mais antigas sejam automaticamente movidas para `archived/`, que seus resumos ordenados sejam gerados na nota de arquivados correspondente, e que a MOC principal mantenha apenas a última fase ativa, completando a estrutura final limpa do personagem de uma única vez.
-
-## Checklist de Verificação de Qualidade
-
-Após executar a promoção, o agente DEVE verificar mentalmente:
-
-- [ ] **MOC existe:** O arquivo principal (`[Personagem].md`) foi reescrito como MOC com tag `#personagem/moc`.
-- [ ] **Links corretos:** Os links no MOC usam `[[Subnota]]` sem caminho de pasta.
-- [ ] **Sem links fantasmas:** Cada `[[Subnota]]` no MOC aponta para um arquivo que foi criado fisicamente.
-- [ ] **Narrativa migrada:** O conteúdo da `## Evolução narrativa` original foi distribuído entre as subnotas, sem perda de informação relevante.
-- [ ] **Tags consistentes:** Subnotas usam `#personagem/[nome]` e não `#personagem` ou `#personagem/moc`.
-- [ ] **Aliases preservados:** Aliases do frontmatter original foram mantidos no MOC.
-- [ ] **Descrição introdutória preservada:** O parágrafo inicial do personagem não foi perdido.
-- [ ] **Pasta personagem foi criada:** `personagens/[pasta]/` existe com as subnotas dentro.
-- [ ] **Nomes únicos:** cada subnota criada passou por `scripts/check-name.sh`; colisões com outros personagens receberam o sufixo do personagem.
-- [ ] **Proibição de marcadores:** Nenhuma subnota contém "Capítulo X:" no texto narrativo.
-- [ ] **Chamar lotm-archiver:** A skill `lotm-archiver` foi invocada com sucesso em seguida para arquivar e resumir as fases anteriores (se houver mais de uma).
-- [ ] **Subnotas sob o limite:** cada subnota criada tem no máximo 4 parágrafos em `## Evolução narrativa`; fases maiores foram divididas antes da gravação (`scripts/check-size.sh`).
+- A narrativa original foi distribuída sem perda relevante.
+- Os links do MOC não têm caminho de pasta e cada subnota existe fisicamente.
+- Aliases e descrição introdutória foram preservados.
