@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 233
+# Capítulo 0233 - Um Homem Não Pode Ser Julgado por Sua Aparência
 
 No [[Bar dos Corajosos]], [[Klein Moretti|Sherlock Moriarty]] negocia o serviço de guarda-costas com [[Maric]], que o avalia em silêncio antes de ouvir a proposta. Klein recusa esconder a gravidade da missão e admite que ofendeu um figurão que pode ter um país inteiro por trás; o homem congela por quase um minuto, declara que o serviço não tem preço e o dispensa, voltando à mesa de pôquer onde joga cartas com mais de dez [[Zumbis]]. Fora da sala, [[Kaspars Kalinin]] atribui a recusa à dificuldade do caso, admite que não pode indicar outros contatos poderosos, despede-se com "que a Tempestade esteja com você" e aceita perguntar por candidatos mediante uma taxa.
 

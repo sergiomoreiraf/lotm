@@ -3,6 +3,7 @@ tags:
   - caminho/sequencia
 aliases:
   - Espreitador de Mistérios
+  - Espreitadores de Mistérios
 ---
 
 # Seq 9 - Espreitador de Mistérios

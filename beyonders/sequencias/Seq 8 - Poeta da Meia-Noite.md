@@ -1,6 +1,8 @@
 ---
 tags:
   - caminho/sequencia
+aliases:
+  - Poeta da Meia-Noite
 ---
 
 # Seq 8 - Poeta da Meia-Noite

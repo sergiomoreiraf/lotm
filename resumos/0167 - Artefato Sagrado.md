@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo: Capítulo 0167 - Artefato Sagrado
+# Capítulo 0167 - Artefato Sagrado
 
 Na [[Sala de Alquimia dos Falcões Noturnos]], o diácono de alto escalão [[Crestet Cesimir]] retira de uma mala prateada a [[Espada Sagrada de Osso]], cuja atração hipnótica e brilho branco puro exigem disciplina mental de [[Klein Moretti]]. Sob a condução do examinador, Klein apoia a mão sobre a lâmina de osso frio e realiza em [[Hermes]] um juramento sagrado de confidencialidade perante a [[Deusa da Noite Eterna]], comprometendo-se a jamais divulgar os segredos do [[Método de Atuação]] a quem não os conheça sob pena de punição divina.
 

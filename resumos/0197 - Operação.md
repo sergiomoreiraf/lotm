@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 197 - Operação
+# Capítulo 0197 - Operação
 
 Após a adivinhação indicar perigo moderado, [[Klein Moretti]] deduz que [[Madame Sharon]] continua em sua residência por não ter percebido que o cofre foi vasculhado em estado espiritual. Ciente de que a suspeita é uma integrante experiente da [[Seita Demoníaca]] com possíveis habilidades de evasão semelhantes às de [[Trissy]], [[Dunn Smith]] opta por uma abordagem cautelosa para não alertá-la nem colocar civis em risco. Apoiado na esquina da Rua Osna, o capitão utiliza seus poderes de [[Seq 7 - Pesadelo|Pesadelo]] para induzir a moradora a um sono profundo à distância de até cem metros, e puxa temporariamente Klein e [[Kenley]] para um sonho coletivo sob a lua carmesim para confirmar que o alvo adormeceu e autorizar a invasão.
 

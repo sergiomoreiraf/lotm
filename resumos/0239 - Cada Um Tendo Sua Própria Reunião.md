@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 239
+# Capítulo 0239 - Cada Um Tendo Sua Própria Reunião
 
 Em [[Backlund]], [[Audrey Hall|Justiça]] conclui que já não precisa do material das salamandras arco-íris e que pode dá-lo a [[Susie]] ou trocá-lo por outros ingredientes Beyonder. Sentindo-se em dívida com [[Klein Moretti|O Tolo]] pelas informações sobre a [[Ordem Secreta]], pela missão de assassinar o embaixador [[Bakerland Jean Madan]] e por um pedido de seu adorador, aceita o convite da condessa [[Condessa Jaria|Jaria]], esposa do conde Wolfe, para um baile com embaixadores de vários países no [[Reino Loen]] — entre eles Bakerland —, planejando observá-lo antes de procurar [[Xio Derecha|Xio]] e [[Fors Wall|Fors]].
 

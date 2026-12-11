@@ -1,0 +1,12 @@
+---
+tags:
+  - resumo
+---
+
+# Capítulo 0212 - Vingador
+
+No [[Jardim do Cemitério Raphael|Cemitério Rafael]], sob a brisa fria de setembro na parte norte do [[Reino Loen]], [[Klein Moretti]] recobra os sentidos e suspeita que sua transmigração oculta segredos que lhe permitem ressuscitar no máximo mais duas vezes. Constatando que manteve suas habilidades de [[Seq 8 - Palhaço|Palhaço]], lê o epitáfio deixado por [[Benson Moretti]] e [[Melissa Moretti]], fecha o caixão e cobre o próprio túmulo para não deixar rastros de sua ressurreição. Durante o processo, recupera o [[Apito de Cobre de Azik]] enterrado com ele, optando por não convocar o mensageiro de imediato, e usa seu pêndulo de topázio para localizar a sepultura de [[Dunn Smith]], onde chora em despedida diante do epitáfio do capitão.
+
+Em busca de respostas, Klein encontra um local isolado e ascende acima da [[Névoa Cinza]] para realizar adivinhações. Sua primeira visão revela a pessoa que o matou segurando as [[Cinzas de Santa Selena]]: [[Ince Zangwill]], ex-arcebispo da [[Igreja da Deusa da Noite Eterna]] que desertou com o [[Artefato Selado 0-08]]. Cruzando os fatos com a [[Lei da Indestrutibilidade das Características Beyonder|lei das características Beyonder]], o requisito de rituais de avanço para [[Semideus|Semideuses]] e as regras da [[Troca de Caminhos]] a partir da Sequência 5 [[Seq 5 - Porteiro|Porteiro]] do [[Caminho da Morte]] — com opções na Sequência 4 da própria Morte, do [[Caminho da Meia Noite|Caminho da Meia-Noite]] (ou [[Caminho do Sem Sono]]) ou do [[Caminho do Gigante|Caminho do Deus do Combate]] ([[Seq 4 - Caçador de Demônios|Caçador de Demônios]]) —, Klein confirma por meio do pêndulo que Zangwill foi o cérebro de toda a trama em [[Cidade Tingen|Tingen]] para obter os restos de [[Santa Selena]] e avançar à Sequência 4.
+
+Em seguida, Klein pondera sobre as possíveis restrições do [[Artefato Selado 0-08]] e suspeita que a pena faça as pessoas, inclusive [[Megose]], seguirem suas descrições sem perceber, embora sua tentativa de adivinhar essa hipótese falhe por falta de informações. Por fim, realiza uma adivinhação aproximada sobre a cidade onde [[Ince Zangwill]] se encontra atualmente e enxerga um rio largo cortado por uma ponte ladeada de portos, bairros industriais fumacentos a leste e castelos opulentos com torres de relógio góticas a oeste, reconhecendo o destino de seu inimigo como [[Backlund]], a Terra da Esperança e Cidade das Cidades.

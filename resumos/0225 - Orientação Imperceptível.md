@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 225
+# Capítulo 0225 - Orientação Imperceptível
 
 [[Klein Moretti|Sherlock Moriarty]] recua do esgoto sem tocar no corpo de [[Zreal Viktor Lee]] ao ouvir um som ecoar pelas galerias, volta ao quarto alugado no Burgo Leste para tirar o disfarce e só entra em casa, no Burgo Cherwood, depois de dar voltas e confirmar que ninguém o segue. Ao amanhecer, é [[Ian]] quem bate à porta, e o adolescente não se mostra muito surpreso ao ouvir que o detetive encontrou o cadáver, como se já esperasse o pior. Klein o leva de volta às galerias, onde o corpo está ainda mais consumido — falta-lhe um braço e metade das costelas, o que ele julga impossível para um rato —, e Ian reconhece o antigo empregador antes de encerrar a missão. Com os três favores prometidos ainda em aberto, Klein pede apenas um caminho para comprar armas e balas sem licença completa de porte, e Ian o manda ao [[Bar dos Corajosos]], na Rua Portão de Ferro do distrito da Ponte de Backlund, à procura de [[Kaspars Kalinin]], dizendo que o Velhote o apresentou.
 

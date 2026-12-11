@@ -2,6 +2,8 @@
 tags:
   - organizacao/oficial
   - regiao/continente-norte
+aliases:
+  - Império Tudor
 ---
 
 # Dinastia Tudor

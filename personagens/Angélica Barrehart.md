@@ -3,6 +3,7 @@ tags:
   - personagem
 aliases:
   - Madame Angélica
+  - Angélica
 ---
 
 # Angélica Barrehart

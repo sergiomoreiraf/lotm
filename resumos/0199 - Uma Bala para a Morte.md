@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 199 - Uma Bala para a Morte
+# Capítulo 0199 - Uma Bala para a Morte
 
 Após descarregar o revólver sem ferir a adversária, [[Klein Moretti]] utiliza cartas de tarô com a destreza física de [[Seq 8 - Palhaço|Palhaço]] para conter as rotas de fuga de [[Madame Sharon]]. Diante da sonolência induzida por [[Dunn Smith]], Klein arremessa o [[Artefato Selado 3-0217|Espelho do Médium Espiritual]] em direção à socialite; o reflexo monstruoso e em decomposição de seu próprio rosto horroriza Sharon, cobrindo sua pele de pus e obrigando-a a se encapsular em um caixão de gelo e chamas negras para expelir a aflição.
 

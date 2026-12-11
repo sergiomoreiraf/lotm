@@ -3,6 +3,7 @@ tags:
   - artefato
 aliases:
   - Blasphemy Slate
+  - Ardósias da Blasfêmia
 ---
 
 # Ardósia da Blasfêmia

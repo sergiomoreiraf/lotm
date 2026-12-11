@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# 0182 - O Viajante Klein
+# Capítulo 0182 - O Viajante Klein
 
 Sob a proteção térmica do [[Amuleto do Sol Ardente]], o [[Corpo Espiritual]] de [[Klein Moretti]] deixa sua residência e sobrevoa as ruas de [[Cidade Tingen|Tingen]], descobrindo que pessoas comuns não conseguem vê-lo e que sua percepção assume o estado permanente de uma [[Visão Espiritual]], permitindo-lhe enxergar auras emocionais e contornos etéreos de almas humanas. Durante o voo em direção à Rua Cruz de Ferro e às imediações do distrito fabril, Klein sente sua espiritualidade enfraquecer e cancela a invocação enquanto segura o amuleto; o puxão místico o arrasta de volta ao palácio divino acima da [[Névoa Cinza]], comprovando que objetos corpóreos do mundo físico podem ser introduzidos e armazenados com sucesso naquele espaço misterioso.
 

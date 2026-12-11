@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 221
+# Capítulo 0221 - O Clube do Tarô em um Nível Superior
 
 A bordo do [[Vingador Azul]], no [[Mar Sonia]], [[Alger Wilson|O Enforcado]] executa o ritual de sacrifício ensinado por [[Klein Moretti|O Tolo]]: desenha o símbolo do Olho Sem Pupila e das linhas contorcidas, arma duas velas em dualismo, limpa a mesa com água pura, cerca-a com a adaga de prata e recita o encantamento em antigo [[Hermes]]. Ao espalhar grãos com brilho metálico, a passagem se abre no palácio acima da [[Névoa Cinza]] e ele deposita a [[Glândula Pituitária Completa de Salamandra Arco-Íris Madura|glândula pituitária da Salamandra Arco-Íris]], ouvindo a aprovação do Tolo. Alger conclui que o Tolo ampliou seus meios de agir — primeiro puxando pessoas ao espaço misterioso, depois respondendo a orações e agora recebendo sacrifícios e doações — e suspeita que ele esteja se libertando passo a passo até entrar no mundo real, o que o assusta e o alegra.
 

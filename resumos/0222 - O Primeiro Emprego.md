@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 222
+# Capítulo 0222 - O Primeiro Emprego
 
 Na manhã de quinta-feira, a campainha da [[Residência de Sherlock Moriarty]] anuncia o primeiro cliente de [[Klein Moretti|Sherlock Moriarty]]: [[Madame Doris]], uma idosa do nº 58 da Rua Minsk, e seu neto [[Jurgen Cooper]], advogado, querem que ele encontre o gato preto Brody, sumido na noite anterior, e oferecem 5 solis. Klein abre a porta antes da segunda badalada com a premonição de [[Seq 8 - Palhaço|Palhaço]] e, embora ache o pedido aquém da carreira de detetive que imaginara, aceita o trabalho. Na casa escura da cliente, recolhe fios de pelo do gato da caixa e realiza uma [[Busca Radiestésica com Vara]] com a bengala incrustada de prata, disfarçando o gesto de observação; a bengala se inclina devagar e ele encontra Brody trancado no armário. Recebe a recompensa e a amizade da família.
 

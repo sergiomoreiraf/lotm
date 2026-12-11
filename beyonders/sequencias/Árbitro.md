@@ -1,6 +1,8 @@
 ---
 tags:
   - caminho/sequencia
+aliases:
+  - Árbitra
 ---
 
 # Árbitro

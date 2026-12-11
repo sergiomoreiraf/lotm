@@ -1,6 +1,8 @@
 ---
 tags:
   - caminho/sequencia
+aliases:
+  - Instigador
 ---
 
 # Seq 8 - Instigador

@@ -1,20 +1,21 @@
 #!/usr/bin/env bash
 # check-size.sh — Checagem determinística do limite de parágrafos das notas.
 #
-# Evita a repetição do problema das subnotas que crescem até 14 parágrafos:
-# o limite de 5 parágrafos em `## Evolução narrativa` deixa de ser uma regra
-# que o agente precisa lembrar e passa a ser verificável.
+# Evita subnotas que crescem sem limite: o teto de parágrafos em
+# `## Evolução narrativa` (limits.sh) passa a ser verificável.
 #
 # Uso:
 #   scripts/check-size.sh                 # auditoria do cofre inteiro
 #   scripts/check-size.sh "<Nota>"        # antes de anexar parágrafo a uma nota
 #
 # Na auditoria, o código de saída é 1 se houver qualquer violação.
-# Na checagem de uma nota, o código é 1 quando anexar mais um parágrafo
-# alcançaria o limite de 5 (ou seja, a nota já está com 4+).
+# Na checagem de uma nota, o código é 1 quando a nota já está no teto
+# (LOTM_MAX_SUBNOTA): o próximo parágrafo vai para uma nota nova.
+# Limites: limits.sh.
 set -uo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+. "$SCRIPT_DIR/limits.sh"
 VAULT="${LOTM_VAULT:-$(cd "$SCRIPT_DIR/../.." && pwd)}"
 
 python3 - "$VAULT" "$@" <<'PY'
@@ -26,6 +27,9 @@ import unicodedata
 VAULT = sys.argv[1]
 ARGS = sys.argv[2:]
 SKIP_DIRS = {".git", ".obsidian", ".agents"}
+MAX_SUB = int(os.environ["LOTM_MAX_SUBNOTA"])
+MAX_UNICA = int(os.environ["LOTM_MAX_NOTA_UNICA"])
+MAX_PAL = int(os.environ["LOTM_MAX_PALAVRAS"])
 
 
 def norm(text):
@@ -92,15 +96,15 @@ if ARGS:
     subnota = len(partes) == 3 and partes[0] == "personagens" and "archived" not in partes
     raiz = len(partes) == 2 and partes[0] == "personagens" and not is_moc(texto)
 
-    if subnota and n >= 4:
+    if subnota and n >= MAX_SUB:
         print(
-            f"{r}: {n} parágrafos — anexar mais um alcançaria o limite (5).\n"
-            "Crie a nova subnota ativa com nome de arco descritivo, adicione o link no MOC\n"
-            "e deixe esta nota intocada (arquivamento manual posterior).",
+            f"{r}: {n} parágrafos — no teto ({MAX_SUB}); o próximo vai para nota nova.\n"
+            "Crie-a com new-note.sh personagem-subnota (adiciona o link no MOC)\n"
+            "e deixe esta nota intocada.",
             file=sys.stderr,
         )
         sys.exit(1)
-    if raiz and n >= 5 and not tem_h3(texto):
+    if raiz and n > MAX_UNICA and not tem_h3(texto):
         print(
             f"{r}: {n} parágrafos sem H3 — estruture em subseções H3 por fases\n"
             "ou avalie a promoção do personagem a MOC.",
@@ -123,31 +127,31 @@ for path in arquivos():
     partes = r.split(os.sep)
     em_personagens = partes[0] == "personagens"
     arquivada = "archived" in partes
-    if em_personagens and len(partes) == 3 and not arquivada and n >= 5:
+    if em_personagens and len(partes) == 3 and not arquivada and n > MAX_SUB:
         subnotas.append((n, r))
     elif em_personagens and len(partes) == 2 and not is_moc(texto):
-        if n >= 5 and not tem_h3(texto):
+        if n > MAX_UNICA and not tem_h3(texto):
             raizes.append((n, r))
-        if len(texto.split()) > 800:
+        if len(texto.split()) > MAX_PAL:
             longas.append((len(texto.split()), r))
 
 print(f"check-size.sh — vault: {VAULT}\n")
 if subnotas:
-    print(f"  ERRO Subnotas ativas com 5+ parágrafos (dividir): {len(subnotas)}")
+    print(f"  ERRO Subnotas ativas acima de {MAX_SUB} parágrafos (dividir): {len(subnotas)}")
     for n, r in sorted(subnotas, reverse=True):
         print(f"         {n:2} parágrafos  {r}")
 else:
     print("  ok   Subnotas ativas dentro do limite")
 
 if raizes:
-    print(f"  ERRO Notas da raiz com 5+ parágrafos e sem H3: {len(raizes)}")
+    print(f"  ERRO Notas da raiz acima de {MAX_UNICA} parágrafos e sem H3: {len(raizes)}")
     for n, r in sorted(raizes, reverse=True):
         print(f"         {n:2} parágrafos  {r}")
 else:
     print("  ok   Notas da raiz dentro do limite estrutural")
 
 if longas:
-    print(f"  AVISO Notas acima de 800 palavras (avaliar promoção): {len(longas)}")
+    print(f"  AVISO Notas acima de {MAX_PAL} palavras (avaliar promoção): {len(longas)}")
     for n, r in sorted(longas, reverse=True):
         print(f"         {n:4} palavras  {r}")
 

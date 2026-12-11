@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 238
+# Capítulo 0238 - Dragão da Imaginação
 
 Na reunião do [[Clube de Tarô]], [[Audrey Hall|Justiça]] promete procurar a fórmula da Sequência 8 do caminho do [[Seq 9 - Bardo|Bardo]] que [[Derrick Berg|O Sol]] exige, mas [[Klein Moretti|O Tolo]] intervém e entrega a fórmula do [[Seq 8 - Suplicante da Luz|Suplicante da Luz]] — obtida do [[Eterno Sol Ardente]] — sem preço imediato, cobrando apenas auxílio futuro a seus adoradores; a pedido dela, ele isola [[Alger Wilson|O Enforcado]] e permite a conversa privada com O Sol, que relata o que sabe sobre os [[Dragões]]: a inimizade mortal com o [[Rei Gigante]], o domínio do céu, as habilidades de fogo, raios, corrosão e gelo e a linhagem mais comum, os Dragões da Mente, cujo representante é o Rei Dragão [[Ankewelt]], de quem se origina o [[Caminho do Espectador]] — chamado de Caminho do Dragão pela [[Cidade de Prata]].
 

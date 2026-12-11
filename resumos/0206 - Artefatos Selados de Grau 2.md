@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 206 - Artefatos Selados de Grau 2
+# Capítulo 0206 - Artefatos Selados de Grau 2
 
 No subsolo da [[Companhia de Segurança Espinho Negro]], [[Klein Moretti]] decide que os [[Artefatos Selados]] de Grau 3 do [[Portão Chanis]] não afetariam uma criatura lendária e ouve de [[Dunn Smith]], sob cláusula de emergência, a descrição dos três itens de Grau 2 de [[Cidade Tingen|Tingen]]: o [[Artefato Selado 2-030|Veneno Inesgotável]], que tenta os vivos a beber e os mata, o [[Artefato Selado 2-078|Porta da Morte]], que mata tudo o que atravessa e tenta escapar disfarçando-se de outras portas, e o [[Artefato Selado 2-105|Ladrão de Vasos Sanguíneos]], capaz de roubar por dez minutos uma habilidade do alvo. Klein escolhe o último, calculando elevar de cinco para dez por cento a chance de sucesso, e planeja entregá-lo a [[Leonard Mitchell]], pois ele mesmo carrega o [[Amuleto do Sol Ardente]] e o [[Apito de Cobre de Azik]].
 

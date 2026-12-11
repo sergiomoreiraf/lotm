@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 227
+# Capítulo 0227 - Inventor Leppard
 
 Em uma manhã nublada no nº 15 da Rua Minsk, em [[Backlund]], [[Klein Moretti|Sherlock Moriarty]] recebe a visita de [[Meursault]], o carrasco da gangue [[Zmanger]], que o procura para encontrar [[Ian|Ian Wright]] — descrito como um ladrão de olhos vermelhos que lhe roubou um item importante — e sobe a oferta de 10 para 50 libras. Klein recusa, alegando seu princípio de confidencialidade, e Meursault se retira com o olhar frio e feroz; o detetive percebe que a gangue tem boa inteligência por saber que Ian o procurara e decide por uma moeda jogada ao ar que sairá naquele dia.
 

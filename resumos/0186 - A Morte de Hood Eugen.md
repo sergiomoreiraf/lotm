@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo: Capítulo 186 - A Morte de Hood Eugen
+# Capítulo 0186 - A Morte de Hood Eugen
 
 No limiar da mediunidade dentro do mundo espiritual de [[Hood Eugen]], [[Klein Moretti]] percebe que sua alma está prestes a ser engolfada pela colossal sombra de uma cruz com um homem ensanguentado pregado de cabeça para baixo. Impulsionado pela força residual acumulada após sua recente fusão com o espaço misterioso acima da [[Névoa Cinza]], Klein rompe o mar ilusório em velocidade extrema e recupera os sentidos no quarto do [[Asilo Mental de Greenhill]]. Ao retornar à realidade física, depara-se imediatamente com escamas negras brotando na pele do paciente e com as pupilas deste se afinando em fendas gélidas e implacáveis. Antes que a perda de controle termine de transformá-lo em uma aberração viva, [[Dunn Smith]] intervém na retaguarda e descarrega cinco tiros de revólver à queima-roupa contra a cabeça de Hood Eugen, explodindo o crânio do homem para abatê-lo sumariamente.
 

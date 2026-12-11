@@ -4,6 +4,7 @@ tags:
 aliases:
   - Esposa do Deputado Maynard
   - Esposa de John Maynard
+  - Sra. Maynard
 ---
 
 # Viúva de Maynard

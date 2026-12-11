@@ -1,6 +1,8 @@
 ---
 tags:
   - lore
+aliases:
+  - Beyonders de alta sequência
 ---
 
 # Semideus

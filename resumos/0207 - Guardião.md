@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 207 - Guardião
+# Capítulo 0207 - Guardião
 
 [[Klein Moretti]] pressiona [[Dunn Smith]] até ouvir a [[Lei da Indestrutibilidade das Características Beyonder]]: as características nunca se destroem, apenas passam de um portador a outro, e os restos de um Beyonder morto normalmente equivalem a uma poção incompleta de sua sequência. O capitão revela que relatou a descoberta à [[Catedral da Serenidade|Santa Catedral]] e recebeu duas opções — fingir ignorância ou aceitar um ritual que permite consumir temporariamente características de mesmo caminho e nível igual ou inferior. Escolheu o ritual não por poder, mas para manter por perto os companheiros mortos, Adelaide, Dwayne, Hitte e [[Kenley]]; o acúmulo elevou suas habilidades oníricas às de um Beyonder de Sequência 6 e tornou mais lenta a digestão de sua poção.
 

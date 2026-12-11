@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 180 - O Ritual de Sacrifício
+# Capítulo 0180 - O Ritual de Sacrifício
 
 Durante a Reunião do [[Clube de Tarô]], [[Klein Moretti|O Tolo]] questiona [[Derrick Berg|O Sol]] sobre a adoração da [[Cidade de Prata]] ao [[O Criador|Criador]] e o abandono de seu povo. Derrick relata que foram governados pela família real dos gigantes e pelo [[Rei Gigante|Rei Gigante Aurmir]] antes de serem salvos pelo Senhor, e descreve detalhadamente seu ritual de sacrifício solene realizado a cada colheita de [[Grama-de-Cara-Preta]], no qual utilizam preces em [[Jotun]] e sacrificam monstros da escuridão (ou pecadores prisioneiros) para canalizar sangue e espiritualidade contaminada no altar.
 

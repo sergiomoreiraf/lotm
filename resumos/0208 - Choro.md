@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 208 - Choro
+# Capítulo 0208 - Choro
 
 Na recepção da [[Companhia de Segurança Espinho Negro]], [[Klein Moretti]] e [[Leonard Mitchell]] contam os segundos atrás da divisória enquanto [[Dunn Smith]] entra com a urna das cinzas de [[Santa Selena]]. Ao ver o capitão, [[Megose]] grita que querem matar seu filho, e a voz fere os três; Dunn abre a caixa e incontáveis fios negros e frios emergem da escuridão para enlaçá-la, indiferentes às chamas de praga e ao líquido sulfuroso que ela secreta. Ela o arremessa contra a parede, que racha e solta tijolos, mas ele não solta o relicário.
 

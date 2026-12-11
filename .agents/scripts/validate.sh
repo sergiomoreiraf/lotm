@@ -10,6 +10,7 @@ set -uo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 VAULT="${LOTM_VAULT:-$(cd "$SCRIPT_DIR/../.." && pwd)}"
+. "$SCRIPT_DIR/limits.sh"
 
 BRIEF=0
 for arg in "$@"; do
@@ -41,6 +42,7 @@ VAULT = sys.argv[1]
 BRIEF = sys.argv[2] == "1"
 
 SKIP_DIRS = {".git", ".obsidian", ".agents"}
+MAX_SUB = int(os.environ["LOTM_MAX_SUBNOTA"])
 # Notas de controle cujo H1 difere legitimamente do nome do arquivo.
 H1_EXEMPT = {
     "resumos",
@@ -197,7 +199,7 @@ missing_tags = []
 
 for path in files:
     raw = read(path)
-    text = strip_code(raw)
+    text = re.sub(r"\{\{.*?\}\}", " [placeholder] ", strip_code(raw), flags=re.S)
     body_start = raw.find("\n---", 3)
     body = raw[body_start + 4:] if body_start != -1 else raw
     front = parse_frontmatter(raw)
@@ -268,6 +270,38 @@ for path in files:
     if "\n\n\n" in text:
         double_blanks.append(rel(path))
 
+
+# nomes de arquivo ou pasta com caracteres que o Obsidian rejeita
+FORBIDDEN = re.compile(r'[\\:*?"<>|#^\[\]]')
+bad_names = []
+for path in files:
+    partes = rel(path).split(os.sep)
+    for i, parte in enumerate(partes):
+        nome = os.path.splitext(parte)[0] if i == len(partes) - 1 else parte
+        if FORBIDDEN.search(nome) or nome.startswith("."):
+            bad_names.append(rel(path))
+            break
+for dirpath, dirnames, _ in os.walk(VAULT):
+    dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
+    for d in dirnames:
+        if FORBIDDEN.search(d):
+            bad_names.append(rel(os.path.join(dirpath, d)) + "/")
+
+# padrão de resumos: arquivo "NNNN - Título.md" e H1 "# Capítulo NNNN - Título"
+resumo_nome = []
+for path in files:
+    r = rel(path)
+    if not r.startswith("resumos" + os.sep):
+        continue
+    base = os.path.splitext(os.path.basename(path))[0]
+    if not re.match(r"^\d{4} - \S", base):
+        resumo_nome.append((r, "nome fora do padrão 'NNNN - Título'"))
+        continue
+    m = re.search(r"^#\s+(.+)$", read(path), re.M)
+    esperado = f"Capítulo {base}"
+    if not m or m.group(1).strip() != esperado:
+        achado = m.group(1).strip() if m else "(sem H1)"
+        resumo_nome.append((r, f"H1 '{achado}' != '{esperado}'"))
 
 # cobertura de resumos
 missing_resumos = []
@@ -442,12 +476,22 @@ for path in files:
     partes = r.split(os.sep)
     if len(partes) == 3 and partes[0] == "personagens" and "archived" not in partes:
         n = evo_paragraphs(read(path))
-        if n >= 5:
+        if n > MAX_SUB:
             subnotes_over.append((n, r))
 warn(
-    "Subnotas ativas com 5+ parágrafos (dividir antes de arquivar)",
+    f"Subnotas ativas acima de {MAX_SUB} parágrafos (dividir antes de arquivar)",
     sorted(subnotes_over, reverse=True),
     lambda r: f"{r[0]:2} parágrafos  {r[1]}",
+)
+section(
+    "Nomes de arquivo/pasta com caracteres proibidos (\\ : * ? \" < > | # ^ [ ])",
+    bad_names,
+    lambda r: r,
+)
+section(
+    "Resumos com nome ou H1 fora do padrão",
+    resumo_nome,
+    lambda r: f"{r[0]}: {r[1]}",
 )
 section(
     "Resumos ausentes até o capítulo processado",

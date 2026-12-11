@@ -11,4 +11,4 @@ aliases:
 
 ## Evolução narrativa
 
-{{Frases cronológicas relatando a evolução do personagem: fatos secos e relevantes (mudanças de estado, revelações, decisões cruciais). Proibido detalhar rotinas cotidianas, trajetos ou minúcias. Máximo de 1-2 frases curtas por capítulo/evento. Sem marcadores de capítulo.}}
+{{Frases cronológicas relatando a evolução do personagem: fatos secos e relevantes (mudanças de estado, revelações, decisões cruciais). Proibido detalhar rotinas cotidianas, trajetos ou minúcias. Máximo de 1-2 frases curtas por evento. Sem marcadores de capítulo.}}

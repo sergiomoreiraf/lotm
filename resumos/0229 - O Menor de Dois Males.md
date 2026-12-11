@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 229
+# Capítulo 0229 - O Menor de Dois Males
 
 Em [[Backlund]], o cadáver de [[Meursault]] permanece na [[Residência de Sherlock Moriarty]] e [[Klein Moretti|Sherlock Moriarty]] precisa escolher entre denunciar o caso, sumir com o corpo ou abandonar a identidade de detetive. A adivinhação com o pêndulo espiritual confirma apenas o boletim de ocorrência como resposta positiva, e ele prepara a cena: crava a adaga na ferida da garganta e na mão do morto para destruir o formato original do ferimento, remove a parede de espiritualidade e envia acima da [[Névoa Cinza]] a característica Beyonder, os amuletos, as cartas de tarô, o contrato manchado de sangue e o papel da adivinhação, mantendo ali também o [[Apito de Cobre de Azik]]. A intenção é que qualquer Beyonder que investigue o caso só encontre informações vagas, pois uma hora já terá passado desde a morte e a própria Névoa Cinza interfere nas adivinhações.
 

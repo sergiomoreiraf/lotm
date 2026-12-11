@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 181 - Estado Diferente
+# Capítulo 0181 - Estado Diferente
 
 Isolando seu quarto com uma parede de espiritualidade, [[Klein Moretti]] realiza o ritual de convocação direcionado ao seu próprio nome honorífico, unindo encantamentos em [[Jotun]] e [[Hermes]] com ingredientes de boa sorte para criar um vórtice acinzentado sobre a mesa. Ao subir ao palácio divino acima da [[Névoa Cinza]] com o ritual dos quatro passos, Klein canaliza sua espiritualidade estabilizada de [[Seq 8 - Palhaço|Palhaço]] para materializar e destrancar a [[Porta da Invocação]], sendo sugado através da escuridão cósmica e projetado no mundo físico diante de seu próprio corpo material inerte.
 

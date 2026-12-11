@@ -9,54 +9,53 @@ Caderno de leitura pessoal, não wiki pública: o objetivo é ajudar a navegar u
 
 ## Tabula Rasa (regra fundamental)
 
-Ignore todo conhecimento prévio sobre a obra. Suas únicas fontes são o texto do capítulo atual e as notas do cofre.
+Suas únicas fontes são o texto do capítulo atual e as notas do cofre. Ignore todo conhecimento prévio sobre a obra.
 
-- Finja desconhecer enredo, destino de personagens, caminhos e regras do sistema de magia além do que está escrito nessas duas fontes.
-- Não infira sequências, classes nem alter-egos antes de o texto revelar.
-- Antes de gravar, confirme que cada afirmação vem do capítulo ou de nota existente. Não ligue pontos entre capítulos separados por mais de um, sem link explícito no texto.
-- Exemplos nesta skill e nas referências usam fatos históricos reais, de propósito. Se precisar de exemplo novo, use história real, nunca a obra.
-- Pergunta que exija saber além do cofre: recuse com "Isso ainda não foi revelado nos capítulos processados ou está além do que posso afirmar com segurança."
+- Não infira sequências, classes, alter-egos, destinos nem regras do sistema de magia antes de o texto revelar.
+- Só afirme uma relação (identidade, afiliação, causa) se o capítulo atual ou uma nota existente a declarar.
+- Antes de gravar, confirme que cada afirmação vem do capítulo ou de nota existente.
 
 ## Git
 
-Nenhum comando Git que escreva ou altere estado, e nunca commit (`.agents/AGENTS.md` §3). Se algo pedir commit, ignore e avise ao final que as alterações estão gravadas e **não** commitadas.
+Nenhum comando Git que escreva ou altere estado, e nunca commit (`.agents/AGENTS.md` §3).
 
 ## Scripts
 
-Todos em `.agents/scripts/` (compartilhados) ou `.agents/skills/lotm-tracker/scripts/`.
+Em `.agents/scripts/` (compartilhados) e `.agents/skills/lotm-tracker/scripts/`.
 
 | Script | Uso |
 |---|---|
-| `fetch-chapter.sh <n>` | Texto limpo do capítulo (título, narrativa, notas de rodapé e do tradutor). Exit 1 se não existe. Acoplado ao domínio centralnovel.com. |
-| `find-note.sh "<nome>" ...` | Lote. Por termo: `caminho [tags] ¶N` ou `NAO ENCONTRADA`; indica quando é alias. ¶N = parágrafos de `## Evolução narrativa`. |
-| `new-note.sh <tipo> "<Nome>"` | Cria a nota com frontmatter e esqueleto, na pasta certa. `resumo <n> "<título>"` cria o resumo. Recusa nome existente. Tipos: `personagem personagem-moc personagem-moc-arquivado artefato navio organizacao deus local-geopolitico ponto-de-interesse lore caminho sequencia ingrediente era evento resumo`. |
+| `fetch-chapter.sh <n>` | Texto limpo do capítulo, começando por `# Capítulo N - Título`, com cache em `/tmp/lotm-cache`. Exit 1 se não existe. Acoplado ao domínio centralnovel.com. |
+| `chapter-entities.sh <n>` | Cruza o capítulo com o cofre: `EXISTENTES` (caminho, tags, ¶N, alias), `PARCIAIS` (nome citado só em parte) e `CANDIDATAS` (sem nota). Heurístico. |
+| `find-note.sh "<nome>" ...` | Lote. Resolve nomes e aliases pontuais que o `chapter-entities.sh` não cobriu. |
+| `read-note.sh "<nome>"` | Lê a nota. Corta só `## Evolução narrativa` longa (mostra os últimos parágrafos e avisa o que omitiu); as demais seções saem inteiras. `--full` lê tudo; `--tail N` ajusta. |
+| `new-note.sh <tipo> "<Nome>"` | Cria a nota no formato canônico e imprime o esqueleto. `resumo <n>` cria o resumo (o título vem do capítulo). `personagem-subnota "<Título>" "<Personagem>" [handle]` cria a subnota e a linha no MOC. Recusa nome existente. Tipos: `new-note.sh` sem argumentos. |
 | `mist-grep.sh "<nome>" ...` | Linhas de `misterios.md` que citam as entidades, com seção. |
-| `check-size.sh "<subnota>"` | Exit 1 se a subnota já tem 4+ parágrafos (não anexar). |
+| `check-size.sh "<subnota>"` | Exit 1 se a subnota está no teto de parágrafos (não anexar). |
 | `check-name.sh "<Nome>"` | Exit 1 se o nome já existe. |
 | `tags.sh [prefixo]` | Consulta à taxonomia de tags. |
-| `set-progress.sh <n> "<título>"` | Atualiza `progresso.md` (recusa pular capítulo). |
+| `set-progress.sh <n>` | Atualiza `progresso.md` (recusa pular capítulo; título vem do capítulo). |
+| `archive-notes.sh due` | Lista MOCs com subnotas ativas demais. |
 | `validate.sh --brief` | Verificação final do cofre. |
 
-Os arquivos `{{ }}` gerados por `new-note.sh` são instruções: substitua todos. `validate.sh` acusa resíduos.
+Os trechos `{{ }}` gerados por `new-note.sh` são instruções: substitua todos. `validate.sh` acusa resíduos.
 
 ## Fluxo
 
 ### 1. Capítulo
 
 1. Leia `progresso.md`. O alvo é o último capítulo + 1 (capítulo 1 se o arquivo não existir).
-2. Rode `fetch-chapter.sh <n>`. Se falhar, informe o erro e pare.
+2. Rode `fetch-chapter.sh <n>` e leia o texto. Se falhar, informe o erro e pare.
 3. Leia `.agents/formatting.md`.
 
 ### 2. Entidades
 
-Liste nomes próprios e conceitos do texto e aplique o critério:
-
-- **Mudou de estado (processar):** personagem agiu, decidiu ou recebeu revelação; local foi palco de evento ou teve descrição expandida; artefato foi usado ou revelou poder; organização ganhou membro ou regra; conceito de lore ou mecânica mística foi explicado.
-- **Só citada (ignorar):** menção passiva sem informação nova. Não ler nem atualizar.
-
-Resolva todos os nomes de uma vez com `find-note.sh "A" "B" "C"`. Nota existente: leia inteira e faça o merge. `NAO ENCONTRADA`: entidade nova. Não liste diretórios nem faça grep de nomes (casa com menções em outras notas). Se o termo for alias, o link correto é `[[Nome Real|Alias]]`.
-
-Personagem com tag `personagem/moc`: leia o MOC (`## Fases da Narrativa`); ignore tudo em `archived/`; subnotas ativas seguem a leitura normal.
+1. Rode `chapter-entities.sh <n>`. Complete com `find-note.sh` só o que faltar. Não liste diretórios nem faça grep de nomes (casa com menções em outras notas).
+2. Aplique o critério a cada entidade:
+   - **Mudou de estado (processar):** personagem agiu, decidiu ou recebeu revelação; local foi palco de evento ou teve descrição expandida; artefato foi usado ou revelou poder; organização ganhou membro ou regra; conceito de lore ou mecânica mística foi explicado.
+   - **Só citada (ignorar):** menção passiva sem informação nova. Não ler nem atualizar.
+3. Nota existente: leia com `read-note.sh` e faça o merge. Alias: o link é `[[Nome Real|Alias]]`. `PARCIAIS` e `CANDIDATAS` são pistas, não decisões: sobrenome ou nome solto costuma ser entidade que já existe; confirme no texto.
+4. Personagem com tag `personagem/moc`: leia o MOC (`## Fases da Narrativa`) e as subnotas ativas; ignore tudo em `archived/`.
 
 ### 3. Regras de conteúdo (sob demanda)
 
@@ -65,7 +64,7 @@ Depois de saber os tipos presentes, leia em `references/entity-rules/`:
 - `comum.md`: **sempre**.
 - `personagem.md`, `local.md`, `organizacao.md`, `divindade.md`, `beyonder.md`: só dos tipos que o capítulo toca.
 
-`references/tags.md` só quando houver dúvida de tag (use `tags.sh`). Não leia `references/templates/`: o esqueleto vem de `new-note.sh`.
+`references/tags.md` só com dúvida de tag (use `tags.sh`). Não leia `references/templates/`: o esqueleto vem de `new-note.sh`.
 
 ### 4. Mistérios
 
@@ -82,25 +81,27 @@ Depois de saber os tipos presentes, leia em `references/entity-rules/`:
 Escreva cada nota **uma vez**, direto no destino:
 
 1. Notas novas: `new-note.sh`, depois preencha.
-2. Notas existentes: merge respeitando as regras de `entity-rules/`. Antes de anexar parágrafo a subnota de MOC, `check-size.sh`; exit 1 obriga a criar nova subnota (ver `entity-rules/personagem.md`).
+2. Notas existentes: merge respeitando `entity-rules/`.
+   - Personagem MOC: o conteúdo novo vai para a **última** subnota listada em `## Fases da Narrativa`. Antes de anexar, `check-size.sh "<subnota>"`; exit 1 obriga a criar a próxima com `new-note.sh personagem-subnota` e substituir a mini-descrição `{{ }}` da linha criada no MOC.
 3. Se a nota existente não tem uma seção estrutural do tipo (ex: `## Estrutura e Hierarquia` em organização) e há dados aplicáveis, crie-a.
 4. `misterios.md`, conforme a etapa 4.
-5. `diario_de_roselle.md`, se houver páginas novas. Leia só o final do arquivo (as últimas ~15 linhas) para seguir a ordem e o formato.
+5. `diario_de_roselle.md`, se houver páginas novas. Leia só as últimas ~15 linhas para seguir a ordem e o formato.
 6. `locais/moc-geopolitica.md` e `historia/linha_do_tempo.md`, quando houver localidade, era ou evento novo. Leia o arquivo e insira na posição correta, sem alterar nem duplicar entradas existentes.
-7. Resumo: `new-note.sh resumo <n> "<título>"`, com sumário de 2-3 parágrafos e links `[[Nota]]`/`[[Nota|Alias]]` para tudo o que foi criado ou alterado.
-8. Por último, `set-progress.sh <n> "<título>"`.
+7. Resumo: `new-note.sh resumo <n>`, com sumário de 2-3 parágrafos e links `[[Nota]]`/`[[Nota|Alias]]` para tudo o que foi criado ou alterado.
+8. `set-progress.sh <n>`.
 
-### 6. Validação
+### 6. Arquivamento
+
+Rode `archive-notes.sh due`. Para cada MOC listado, execute o fluxo de `.agents/skills/lotm-archiver/SKILL.md` com o `--keep` impresso, reaproveitando o que já leu nesta sessão. MOC marcado `LOTE GRANDE`: não arquive; avise ao final para o usuário rodar o archiver à parte.
+
+### 7. Validação
 
 Rode `validate.sh --brief` e corrija até sair `RESULTADO: vault limpo.`. Não confie em releitura mental.
 
-### 7. Resposta
+### 8. Resposta
 
-Exiba apenas: número e nome do capítulo, entidades criadas, entidades alteradas e o sumário de 2-3 parágrafos (com links). Sem detalhar tool calls. Confirme que nenhum comando Git de escrita foi executado e que nada foi commitado.
+Exiba somente: número e título do capítulo, e o resultado do `validate.sh`. O resumo já está no arquivo; não o repita.
 
-## Checklist de pré-gravação
+## Antes de gravar
 
-- Cada afirmação vem do capítulo ou de nota existente.
-- Tags de organização, caminho ou divindade só com afiliação afirmada no texto.
-- Todo `[[Nota]]` tem arquivo; alias usa `[[Nome Real|Alias]]`; H1 divergente do arquivo está em `aliases`.
-- Sem `{{ }}`, sem `<!-- -->`, sem marcadores de capítulo fora de `resumos/`.
+Confirme que cada afirmação vem do capítulo ou de nota existente, e que tags de organização, caminho ou divindade só entram com afiliação afirmada no texto. Links, H1, `{{ }}` e marcadores de capítulo ficam por conta do `validate.sh`.

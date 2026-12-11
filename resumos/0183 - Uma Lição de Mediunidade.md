@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo: Capítulo 183 - Uma Lição de Mediunidade
+# Capítulo 0183 - Uma Lição de Mediunidade
 
 Durante uma tranquila noite na residência da família Moretti, enquanto [[Benson Moretti]] e [[Melissa Moretti]] se dedicam aos estudos e à preparação acadêmica, as lâmpadas a gás da sala de estar oscilam e escurecem abruptamente. Aproveitando a distração dos irmãos diante da falha temporária da iluminação, [[Klein Moretti]] é tocado de surpresa pelo bizarro espírito mensageiro enviado por [[Daly|Daly Simone]] — que manifesta cinco dedos pálidos crescendo na ponta de uma língua guarnecida de dentes afiados. Klein recolhe a carta confidencial sob uma pilha de jornais e observa brevemente pela [[Visão Espiritual]] o espírito se retrair e desaparecer através do chão antes que as luzes se restabeleçam normalmente.
 

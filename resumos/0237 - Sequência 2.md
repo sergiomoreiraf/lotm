@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 237
+# Capítulo 0237 - Sequência 2
 
 Acima da [[Névoa Cinza]], [[Klein Moretti|O Tolo]] conclui a leitura do diário de [[Roselle Gustav]]: [[Zaratul]], líder da [[Ordem Secreta]], revela ser um [[Seq 2 - Invocador de Milagres|Invocador de Milagres]], Sequência 2 — posição de anjo, próxima de uma divindade —, e afirma que o destino é apenas uma das partes do [[Caminho do Vidente]], nem mesmo seu foco principal, pois o verdadeiro caminho do destino é o [[Caminho do Monstro]], cujas poções ele exemplifica com [[Seq 7 - Sortudo|Sortudo]], [[Seq 5 - Vencedor|Vencedor]], [[Seq 2 - Adivinho|Adivinho]] e [[Seq 1 - Serpente de Mercúrio|Serpente de Mercúrio]], também chamada Serpente do Destino. Ele descreve ainda a [[Escola de Pensamento da Vida]] — detentora de partes do caminho do [[Seq 9 - Boticário|Boticário]], especializada em astromancia que busca eliminar leituras estelares desfavoráveis por remédios, música, luz, vinho e fragrâncias, defensora de que desastres e doenças vêm da perda de equilíbrio entre o homem, a natureza e a própria mente, e cultuadora da lua. Klein aprende ali os primeiros nomes de Sequência 1 e 2 que conhece, aceita que o destino não é o foco do Vidente e decide não tomá-lo como premissa de atuação, além de deduzir que o Alquimista e o Sábio Arcano ocupam as sequências superiores do [[Caminho do Erudito]].
 

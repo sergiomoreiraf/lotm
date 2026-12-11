@@ -11,7 +11,7 @@ Regras de formatação: `.agents/formatting.md`. Regras de MOC (pasta, tags, lim
 
 ## Git
 
-Nenhum comando Git que escreva ou altere estado, e nunca commit, mesmo que o usuário peça (`.agents/AGENTS.md` §3). Avise ao final que as alterações estão gravadas e não commitadas.
+Nenhum comando Git que escreva ou altere estado, e nunca commit (`.agents/AGENTS.md` §3).
 
 ## Pré-condições (interrompa e reporte se falhar)
 
@@ -22,38 +22,24 @@ Nenhum comando Git que escreva ou altere estado, e nunca commit, mesmo que o usu
 
 ## Fluxo
 
-1. **Ler** a nota inteira, incluindo `## Evolução narrativa` e as subseções H3.
-2. **Dividir em fases.** Use os H3 existentes como fases. Sem H3, proponha fases lógicas pelos eventos; o usuário ajusta depois.
-3. **Pasta:** `personagens/<slug>/`, com slug de `.agents/scripts/slug.sh "<Título da nota principal>"`.
-4. **Subnotas**, uma por fase, em `personagens/<slug>/`:
-   - Título descritivo do arco (ex: `A Fuga de Elba`).
-   - **Nome único:** rode `.agents/scripts/check-name.sh "<Título>"` antes de criar. Em colisão, sufixe com o personagem (`A Fuga de Elba (Napoleão)`) e use esse título no MOC.
-   - Cada subnota respeita o limite de 4 parágrafos em `## Evolução narrativa`; divida fases maiores antes de gravar. Confirme com `.agents/scripts/check-size.sh "<Título>"`.
-   - Formato:
-
-     ```markdown
-     ---
-     tags:
-       - personagem/<nome>
-     ---
-
-     # <Título da subnota>
-
-     {{Descrição concisa do arco em 1-2 parágrafos: contexto, eventos principais, relevância. Links [[...]] para locais, organizações e personagens.}}
-
-     ## Evolução narrativa
-
-     {{Parágrafos cronológicos: ações diretas, decisões cruciais, revelações. Sem marcadores de capítulo.}}
-     ```
-
-     `<nome>` é o handle curto do personagem (ex: `napoleao`), sempre `personagem/<nome>`, nunca `personagem` nem `personagem/moc`.
-5. **Reescrever a nota principal como MOC** (mesmo nome de arquivo):
+1. **Ler** a nota inteira (`read-note.sh "<Nome>" --full`), incluindo `## Evolução narrativa` e as subseções H3.
+2. **Dividir em fases.** Use os H3 existentes como fases. Sem H3, proponha fases lógicas pelos eventos; o usuário ajusta depois. Cada fase respeita o limite de parágrafos de `check-size.sh`; divida as maiores.
+3. **Reescrever a nota principal como MOC** (mesmo nome de arquivo), antes de criar as subnotas:
    - Tag `personagem/moc` no lugar de `personagem`; preserve `aliases` e o parágrafo introdutório.
-   - Remova `## Evolução narrativa` (o conteúdo migrou para as subnotas; remoção prevista por esta skill).
-   - Acrescente `## Fases da Narrativa`, uma linha por subnota: `- [[<Subnota>]] — <mini-descrição de 1 frase>`.
-   - Não crie `## Eventos Arquivados` nem o MOC arquivado: o `lotm-archiver` os cria sob demanda.
-6. **Links externos:** o arquivo mantém o nome, então `[[Personagem]]` continua válido. Não religue outras notas para subnotas.
-7. **Encadear o archiver:** se foram criadas **2 ou mais** fases, execute em seguida o fluxo de `.agents/skills/lotm-archiver/SKILL.md` para a nota MOC recém-gerada. Isso arquiva as fases antigas e deixa só a última ativa. Se o conteúdo das subnotas já está nesta sessão, os resumos podem ser escritos sem reler os arquivos.
+   - Remova `## Evolução narrativa` (o conteúdo migra para as subnotas; remoção prevista por esta skill), mas guarde o texto desta sessão.
+   - Acrescente `## Fases da Narrativa` vazia (só o cabeçalho). Não crie `## Eventos Arquivados` nem o MOC arquivado: o `lotm-archiver` os cria.
+4. **Criar uma subnota por fase**, em ordem cronológica:
+
+   ```bash
+   .agents/skills/lotm-tracker/scripts/new-note.sh personagem-subnota "<Título do arco>" "<Nome do personagem>" [handle]
+   ```
+
+   - O handle (ex: `napoleao`) só é obrigatório na primeira subnota; depois o script o infere. A tag é sempre `personagem/<handle>`.
+   - O script cria `personagens/<slug>/<Título>.md`, acrescenta a linha em `## Fases da Narrativa` e imprime o esqueleto. Substitua a mini-descrição `{{ }}` (1 frase) da linha no MOC e preencha a subnota.
+   - Em colisão de nome, sufixe com o personagem (`A Fuga de Elba (Napoleão)`).
+   - Confirme o tamanho com `check-size.sh "<Título>"`.
+5. **Links externos:** o arquivo mantém o nome, então `[[Personagem]]` continua válido. Não religue outras notas para subnotas.
+6. **Encadear o archiver:** se foram criadas **2 ou mais** fases, execute o fluxo de `.agents/skills/lotm-archiver/SKILL.md` para o MOC recém-gerado (`--keep 1`). Se o conteúdo das subnotas já está nesta sessão, os resumos podem ser escritos sem reler os arquivos.
 
 ## Verificação
 

@@ -3,6 +3,7 @@ tags:
   - caminho/sequencia
 aliases:
   - Pastor
+  - Pastora
 ---
 
 # Seq 5 - Pastor

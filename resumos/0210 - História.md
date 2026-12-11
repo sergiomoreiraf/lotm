@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 210 - História
+# Capítulo 0210 - História
 
 Em uma casa de subúrbio de [[Cidade Tingen|Tingen]] com chaminé carmesim, [[Ince Zangwill]] folheia um caderno comum de capa marrom que registra a trajetória do [[Caderno da Família Antigonus]]: vendido por Regence como livro antigo, passou pelos membros da [[Ordem Aurora]] [[Sirius Arapis]] e [[Hanass Vincent]], que copiaram fórmulas de poções e o venderam a [[Welch McGovern]], até chegar a [[Ray Bieber]]. As páginas narram como [[Sirius Arapis]] recrutou [[Lanevus]] na [[Biblioteca de Deweyville]], informando-o do ritual de orar ao [[O Criador|Verdadeiro Criador]] para entregar Sua prole ao mundo.
 

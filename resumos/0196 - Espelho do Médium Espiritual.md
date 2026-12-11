@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 196 - Espelho do Médium Espiritual
+# Capítulo 0196 - Espelho do Médium Espiritual
 
 [[Klein Moretti]] sai em retirada do cofre pesado e só se acalma quando percebe que tudo parecia normal. Uma premonição sinistra o leva à janela de padrões complicados, de onde vê uma carruagem chegar ao portão sob a luz dos postes de gás e conclui que [[Madame Sharon]] voltou. Como [[Trissy]] só se tornou mulher após a [[Seq 8 - Instigador|Sequência 8]], ele estima que a socialite — ativa nos círculos de Tingen por muitos anos — seja uma Sequência 7 mais forte que a Instigadora, e decide não gastar o [[Amuleto do Sol Ardente]] nem arriscar o [[Apito de Cobre de Azik]], cujo mensageiro pode não ter capacidade de luta. Encerra a auto-convocação, retorna ao corpo, desfaz a parede de espiritualidade e deixa a [[Residência de Madame Sharon]] pelo cano de água e pelo muro oposto. Ao chegar, Madame Sharon dispensa as servas e encontra os fios quase invisíveis da parede de espiritualidade rasgados no chão, voltando os olhos para o cofre de metal cinza.
 

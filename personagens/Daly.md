@@ -6,6 +6,7 @@ aliases:
   - Especialista em Mediunidade
   - A Especialista
   - Daly Simone
+  - Madame Daly
 ---
 
 # Daly

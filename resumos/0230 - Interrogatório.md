@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 230
+# Capítulo 0230 - Interrogatório
 
 Em uma casa comum do Burgo Imperatriz, [[Xio Derecha]] e [[Fors Wall]] participam da [[Reunião Secreta de Backlund]]. Xio encontra no quadro-negro a fórmula de [[Seq 8 - Xerife|Xerife]] por 450 libras e calcula que as 400 libras recebidas da divisão somadas às suas 150 de economias cobrem o preço, ainda que o ingrediente principal exija muito mais; reflete sobre o controle do [[Caminho do Árbitro]] pela família real e pelos militares, a raridade de Beyonders dessa linha em [[Backlund]] e a sorte pior de Fors, que segue sem fórmulas posteriores de [[Seq 9 - Aprendiz|Aprendiz]]. Em um escritório do primeiro andar, encapuzada diante de um vendedor igualmente disfarçado, Xio compra a fórmula e lê os ingredientes principais: um par de olhos do [[Olhos do Terrível Verme Demoníaco|Terrível Verme Demoníaco]] e a palma direita do [[Palma do Urso de Guerra Prateado|Urso de Guerra Prateado]].
 

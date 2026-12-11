@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 236
+# Capítulo 0236 - Comissão Interna
 
 Acima da [[Névoa Cinza]], [[Klein Moretti|O Tolo]] encara [[Audrey Hall|Justiça]], [[Alger Wilson|O Enforcado]] e [[Derrick Berg|O Sol]] sem a antiga ansiedade: convencido de que as divindades deste mundo, por poderosas e bizarras que sejam, não são oniscientes nem onipotentes — condição que apenas o lendário [[O Criador|Criador]] preenche e que apenas a [[Cidade de Prata]] ainda adora —, passa a construir traços de caráter de uma potência restrita que não pode se mover livremente, mas é quase uma divindade, para poder admitir ignorância sem levantar suspeitas. É nesse tom que emite a primeira missão formal do [[Clube de Tarô]]: outro adorador seu chegou a [[Backlund]] e quer encerrar um assunto, e a tarefa é o assassinato do embaixador da [[Império Intis|República Intis]] no [[Reino Loen]], [[Bakerland Jean Madan]].
 

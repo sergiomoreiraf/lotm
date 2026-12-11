@@ -1,6 +1,8 @@
 ---
 tags:
   - caminho/sequencia
+aliases:
+  - Porteiro
 ---
 
 # Seq 5 - Porteiro

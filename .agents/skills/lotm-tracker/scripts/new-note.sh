@@ -1,21 +1,26 @@
 #!/usr/bin/env bash
 # new-note.sh — Cria uma nota já no formato canônico (frontmatter + esqueleto),
-# a partir do template da skill, roteada para a pasta correta.
+# a partir do template da skill, roteada para a pasta correta, e imprime o
+# esqueleto criado (o agente não precisa reler o arquivo nem ler templates).
 #
-# O agente não lê os templates: chama o script e recebe só o esqueleto do tipo
-# que vai criar. Trechos {{entre chaves duplas}} são instruções a substituir;
-# validate.sh acusa qualquer {{ }} residual.
+# Trechos {{entre chaves duplas}} são instruções a substituir; validate.sh
+# acusa qualquer {{ }} residual.
 #
 # Uso:
-#   scripts/new-note.sh <tipo> "<Nome>"
-#   scripts/new-note.sh resumo <numero> "<título do capítulo>"
+#   new-note.sh <tipo> "<Nome>"
+#   new-note.sh resumo <numero>
+#       O título vem do capítulo (chapter-title.sh, com cache); nunca digitado.
+#   new-note.sh personagem-subnota "<Título do arco>" "<Personagem>" [handle]
+#       Cria personagens/<slug>/<Título>.md e acrescenta a linha em
+#       "## Fases da Narrativa" do MOC. O handle (tag personagem/<handle>) é
+#       lido das subnotas já existentes; só é obrigatório na primeira subnota.
 #
-# Tipos: personagem, personagem-moc, personagem-moc-arquivado, artefato,
-#        navio, organizacao, deus, local-geopolitico, ponto-de-interesse, lore,
-#        caminho, sequencia, ingrediente, era, evento, resumo
+# Tipos: personagem, personagem-subnota, artefato, navio, organizacao, deus,
+#        local-geopolitico, ponto-de-interesse, lore, caminho, sequencia,
+#        ingrediente, era, evento, resumo
 #
-# Nunca sobrescreve arquivo existente. Código de saída: 0 = criado, 1 = existe,
-# 2 = erro de uso.
+# Nunca sobrescreve arquivo existente. Código de saída: 0 = criado, 1 = existe
+# ou pré-condição falhou, 2 = erro de uso.
 set -uo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -26,17 +31,20 @@ TEMPLATES="$SKILL_DIR/references/templates"
 
 TYPE="${1:-}"
 NAME="${2:-}"
-TITLE="${3:-}"
+ARG3="${3:-}"
+ARG4="${4:-}"
+
+TIPOS="personagem, personagem-subnota, artefato, navio, organizacao, deus, local-geopolitico, ponto-de-interesse, lore, caminho, sequencia, ingrediente, era, evento, resumo"
 
 if [ -z "$TYPE" ] || [ -z "$NAME" ]; then
-  echo "uso: new-note.sh <tipo> \"<Nome>\"   |   new-note.sh resumo <numero> \"<título>\"" >&2
+  echo "uso: new-note.sh <tipo> \"<Nome>\"   |   resumo <numero>   |   personagem-subnota \"<Título>\" \"<Personagem>\" [handle]" >&2
+  echo "tipos: $TIPOS" >&2
   exit 2
 fi
 
 case "$TYPE" in
   personagem)                DIR="personagens" ;;
-  personagem-moc)            DIR="personagens" ;;
-  personagem-moc-arquivado)  DIR="personagens" ;;
+  personagem-subnota)        DIR="personagens" ;;  # refinado abaixo (pasta do MOC)
   artefato)                  DIR="artefatos" ;;
   navio)                     DIR="navios" ;;
   organizacao)               DIR="organizacoes" ;;
@@ -52,10 +60,20 @@ case "$TYPE" in
   resumo)                    DIR="resumos" ;;
   *)
     echo "tipo inválido: $TYPE" >&2
-    echo "tipos: personagem, personagem-moc, personagem-moc-arquivado, artefato, navio, organizacao, deus, local-geopolitico, ponto-de-interesse, lore, caminho, sequencia, ingrediente, era, evento, resumo" >&2
+    echo "tipos: $TIPOS" >&2
     exit 2
     ;;
 esac
+
+# Nomes de nota não podem ter caracteres que o Obsidian rejeita nem separadores de pasta.
+nome_invalido() {
+  python3 -c 'import re,sys; n=sys.argv[1]; sys.exit(0 if (re.search(r"[\\/:*?\"<>|#^\[\]]", n) or n.startswith(".") or not n.strip()) else 1)' "$1"
+}
+if [ "$TYPE" != "resumo" ] && nome_invalido "$NAME"; then
+  echo "nome inválido: $NAME" >&2
+  echo "não use: \\ / : * ? \" < > | # ^ [ ] nem começar com ponto." >&2
+  exit 2
+fi
 
 TEMPLATE="$TEMPLATES/$TYPE.md"
 if [ ! -f "$TEMPLATE" ]; then
@@ -63,14 +81,58 @@ if [ ! -f "$TEMPLATE" ]; then
   exit 2
 fi
 
+CHAPTER=""
+TITLE=""
+HANDLE=""
+MOC_REL=""
+
 if [ "$TYPE" = "resumo" ]; then
-  if [ -z "$TITLE" ]; then
-    echo "resumo exige número e título: new-note.sh resumo 131 \"título do capítulo\"" >&2
+  if ! [[ "$NAME" =~ ^[0-9]+$ ]]; then
+    echo "resumo exige o número do capítulo: new-note.sh resumo 131" >&2
+    exit 2
+  fi
+  if ! TITLE="$("$SHARED/chapter-title.sh" "$NAME")" || [ -z "$TITLE" ]; then
+    echo "não foi possível obter o título do capítulo $NAME." >&2
+    exit 1
+  fi
+  if nome_invalido "$TITLE"; then
+    echo "título com caracteres inválidos: $TITLE" >&2
     exit 2
   fi
   CHAPTER="$(printf '%04d' "$((10#$NAME))")"
-  SLUG="$(printf '%s' "$TITLE" | tr '[:upper:]' '[:lower:]')"
-  REL="$DIR/$CHAPTER - $SLUG.md"
+  REL="$DIR/$CHAPTER - $TITLE.md"
+elif [ "$TYPE" = "personagem-subnota" ]; then
+  PERSONAGEM="$ARG3"
+  if nome_invalido "$PERSONAGEM"; then
+    echo "nome de personagem inválido: $PERSONAGEM" >&2
+    exit 2
+  fi
+  if [ -z "$PERSONAGEM" ]; then
+    echo "personagem-subnota exige o personagem: new-note.sh personagem-subnota \"<Título>\" \"<Personagem>\" [handle]" >&2
+    exit 2
+  fi
+  MOC_REL="personagens/$PERSONAGEM.md"
+  if [ ! -f "$VAULT/$MOC_REL" ] || ! grep -Eq '^\s+-\s+personagem/moc\s*$' "$VAULT/$MOC_REL"; then
+    echo "MOC não encontrado ou sem a tag personagem/moc: $MOC_REL" >&2
+    exit 1
+  fi
+  SLUG="$("$SHARED/slug.sh" "$PERSONAGEM")"
+  DIR="personagens/$SLUG"
+  REL="$DIR/$NAME.md"
+  # handle: o argumento, ou o das subnotas já existentes (ativas ou arquivadas)
+  HANDLE="$ARG4"
+  if [ -z "$HANDLE" ] && [ -d "$VAULT/$DIR" ]; then
+    HANDLE="$(grep -rhE '^\s+-\s+personagem/[^/[:space:]]+\s*$' "$VAULT/$DIR" --include='*.md' 2>/dev/null \
+      | sed -E 's|^\s+-\s+personagem/||; s|\s+$||' | grep -vx 'moc' | sort | uniq -c | sort -rn | head -1 | awk '{print $2}')"
+  fi
+  if [ -n "$HANDLE" ] && ! [[ "$HANDLE" =~ ^[a-z0-9-]+$ ]]; then
+    echo "handle inválido: $HANDLE (use minúsculas, dígitos e hífen)" >&2
+    exit 2
+  fi
+  if [ -z "$HANDLE" ]; then
+    echo "sem subnotas de referência: informe o handle (ex: napoleao) como 4º argumento." >&2
+    exit 2
+  fi
 else
   REL="$DIR/$NAME.md"
 fi
@@ -85,23 +147,25 @@ BASE="$(basename "$REL" .md)"
 if ! CHECK_OUT="$("$SHARED/check-name.sh" "$BASE" --exclude "$REL" 2>&1)"; then
   echo "JÁ EXISTE nota com este nome no cofre (nomes são únicos):" >&2
   printf '%s\n' "$CHECK_OUT" >&2
-  echo "Escolha um nome distinto; para arcos compartilhados, sufixe com o personagem (ex: \"A Purificação de Morse (Klein)\")." >&2
+  echo "Escolha um nome distinto; para arcos compartilhados, sufixe com o personagem (ex: \"A Campanha do Egito (Napoleão)\")." >&2
   exit 1
 fi
 
 mkdir -p "$(dirname "$TARGET")"
 
-python3 - "$TEMPLATE" "$TARGET" "$NAME" "$TITLE" "${CHAPTER:-}" <<'PY'
+python3 - "$TEMPLATE" "$TARGET" "$NAME" "$TITLE" "$CHAPTER" "$HANDLE" <<'PY'
 import re
 import sys
 
-template_path, target_path, name, title, chapter = sys.argv[1:6]
+template_path, target_path, name, title, chapter, handle = sys.argv[1:7]
 text = open(template_path, encoding="utf-8").read()
 
 if title:  # resumo: NAME é o número; o título vem de TITLE
     text = text.replace("{{capitulo}}", chapter).replace("{{titulo}}", title)
 else:
     text = text.replace("{{nome}}", name)
+if handle:
+    text = text.replace("{{handle}}", handle)
 
 # `aliases:` só permanece se sobrar item real (o item-exemplo {{alias}} é descartado).
 lines, out, i = text.split("\n"), [], 0
@@ -120,12 +184,31 @@ while i < len(lines):
         continue
     out.append(line)
     i += 1
-text = "\n".join(out)
-
-open(target_path, "w", encoding="utf-8").write(text)
-restos = text.count("{{")
-if restos:
-    print(f"AVISO: {restos} placeholder(s) de chaves duplas a preencher ou remover antes de encerrar.")
+open(target_path, "w", encoding="utf-8").write("\n".join(out))
 PY
 
+if [ -n "$MOC_REL" ]; then
+  python3 - "$VAULT/$MOC_REL" "$NAME" <<'PY'
+import re
+import sys
+
+path, nome = sys.argv[1:3]
+text = open(path, encoding="utf-8").read()
+linha = f"- [[{nome}]] — {{{{Mini-descrição de 1 frase do arco.}}}}"
+m = re.search(r"^## Fases da Narrativa\s*$(.*?)(?=^## |\Z)", text, re.S | re.M)
+if not m:
+    text = text.rstrip("\n") + f"\n\n## Fases da Narrativa\n\n{linha}\n"
+else:
+    bloco = m.group(0).rstrip("\n")
+    resto = text[m.end():].lstrip("\n")
+    sep = "\n\n" if bloco.strip() == "## Fases da Narrativa" else "\n"
+    text = text[:m.start()] + bloco + sep + linha + "\n" + ("\n" + resto if resto else "")
+open(path, "w", encoding="utf-8").write(text)
+PY
+  echo "MOC atualizado: $MOC_REL (substitua a mini-descrição {{ }})"
+fi
+
 echo "criado: $REL"
+echo "---"
+cat "$TARGET"
+echo

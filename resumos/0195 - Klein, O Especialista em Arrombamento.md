@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 195 - Klein, O Especialista em Arrombamento
+# Capítulo 0195 - Klein, O Especialista em Arrombamento
 
 Com a Visão Espiritual ativa, [[Klein Moretti]] examina o quarto de [[Madame Sharon]] na [[Residência de Madame Sharon]] e encontra uma pintura a óleo inacabada da moradora nua, ladeada por telas, paletas, pincéis e um espelho de corpo inteiro revestido de prata. Mantendo as luvas negras e memorizando a posição de cada objeto, como orientado por [[Leonard Mitchell]] e [[Frye]], revistam o quarto, o escritório, a sala e a estufa por vinte minutos sem nenhuma pista; o cofre de aço de um metro de altura no canto do quarto não se abre, e a adivinhação de pêndulo sobre uma sala secreta ou partição oculta dá resultado negativo.
 

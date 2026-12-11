@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 220
+# Capítulo 0220 - O Teste Sacrificial de Klein
 
 Acima da [[Névoa Cinza]], [[Klein Moretti|O Tolo]] explica por que fala em uma _tentativa_: lembra a [[Alger Wilson|O Enforcado]] o ritual de sacrifício descrito por [[Derrick Berg|O Sol]] e propõe que o Enforcado lhe ofereça o material Beyonder por essa cerimônia, para que ele mesmo o entregue a [[Audrey Hall|Justiça]]. O procedimento é simples: um altar simples e grosseiro, gravado com o símbolo do Olho Sem Pupila e as linhas contorcidas, sem ervas adicionais nem óleo sagrado e sem restrição de horário, com a oração recitada em antigo [[Hermes]] ou [[Jotun]] — "Seu servo dedicado ora por sua atenção; eu rezo para que você aceite suas ofertas; eu rezo para que você abra os portões do seu Reino". Depois da prece, os materiais portadores de espiritualidade são combinados com o poder natural do encantamento; se a etapa falhar, trocam-se por materiais Beyonder e recomeça-se. Segundo [[Magia Ritualística|a mecânica ritualística]] que ele adaptou, a passagem ilusória formada acima da névoa, análoga à [[Porta da Invocação]], existe por muito pouco tempo, o que o obrigará a esperar ali antes do horário combinado; ele calcula 90% de chance de sucesso e transfere o custo do teste aos dois membros.
 

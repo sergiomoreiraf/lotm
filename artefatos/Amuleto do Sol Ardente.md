@@ -1,6 +1,8 @@
 ---
 tags:
   - artefato
+aliases:
+  - Amuletos do Sol Ardente
 ---
 
 # Amuleto do Sol Ardente

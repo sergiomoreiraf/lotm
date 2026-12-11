@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 226
+# Capítulo 0226 - A Xio Aterrorizada
 
 No nº 15 da Rua Minsk, no Burgo Cherwood, [[Klein Moretti]] folheia os anúncios de um jornal e circula um pedido de investimento em um novo tipo de veículo de transporte quando ouve uma prece ilusória. Ao subir à [[Névoa Cinza]], encontra a luz ondulante de uma oração e vê [[Xio Derecha]] lendo o papel com [[Símbolos Especiais de Roselle]]; reconhece nela uma das duas Beyonders que [[Audrey Hall|Justiça]] indicara para o [[Clube de Tarô]] e, sem responder formalmente, planeja testar à noite sua reação, atitude e modo de lidar com as coisas, sem forçá-la a ingressar.
 

@@ -3,6 +3,7 @@ tags:
   - caminho/sequencia
 aliases:
   - Vidente
+  - Videntes
 ---
 
 # Seq 9 - Vidente

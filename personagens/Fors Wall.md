@@ -4,6 +4,7 @@ tags:
 aliases:
   - Madame Fors
   - Srta. Fors Wall
+  - Fors
 ---
 
 # Fors Wall

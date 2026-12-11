@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 234
+# Capítulo 0234 - A Noite da Lua Cheia
 
 [[Klein Moretti]] repete a adivinhação por sonho sobre [[Ian]] e vê mais do que antes: o rapaz dormindo no beliche, depois agachado diante do cadáver mutilado de [[Zreal Viktor Lee]] no esgoto, de onde arranca um dos dentes, e por fim entrando num escritório de telégrafo de uma rua movimentada, na diagonal de uma entrada do [[Metrô de Backlund]]. O dente e o telegrama o levam a concluir que os dois detetives não são apenas uma dupla que se meteu em encrenca — há uma organização por trás deles.
 

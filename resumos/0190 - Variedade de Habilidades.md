@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 190 - Variedade de Habilidades
+# Capítulo 0190 - Variedade de Habilidades
 
 ## Sumário
 

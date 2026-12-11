@@ -3,6 +3,7 @@ tags:
   - personagem/moc
 aliases:
   - O Enforcado
+  - Enforcado
 ---
 
 # Alger Wilson

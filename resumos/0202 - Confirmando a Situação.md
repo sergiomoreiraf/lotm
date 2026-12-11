@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 202 - Confirmando a Situação
+# Capítulo 0202 - Confirmando a Situação
 
 [[Klein Moretti]] envia pelo mensageiro de osso branco do [[Apito de Cobre de Azik]] a carta sobre o sangue na boca de [[Dunn Smith]] e, acima da [[Névoa Cinza]], realiza uma [[Adivinhação]] sobre o capitão. A afirmação "A anormalidade de Dunn Smith me colocaria em perigo" retorna com rotação horária ampla e rápida, confirmando perigo significativo; a tentativa seguinte, sobre o motivo da anormalidade, falha por falta de informações, restando apenas névoa cinzenta. Exausto, ele passa a noite tendo pesadelos com [[Kenley]] e Dunn.
 

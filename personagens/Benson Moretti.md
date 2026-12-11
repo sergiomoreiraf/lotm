@@ -1,6 +1,8 @@
 ---
 tags:
   - personagem
+aliases:
+  - Benson
 ---
 
 # Benson Moretti

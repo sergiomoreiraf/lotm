@@ -4,7 +4,7 @@
 # Substitui N greps (e a leitura do arquivo inteiro) por uma chamada. A busca
 # ignora acentos e caixa; cada linha vem com número e a seção H2 a que pertence.
 #
-# Uso:    mist-grep.sh "Klein Moretti" "Welch McGovern"
+# Uso:    mist-grep.sh "Napoleão Bonaparte" "Horatio Nelson"
 # Saída:  L<n> [<seção>] <linha>      (sem resultado: "nenhuma menção")
 # Código: 0 = ok, 2 = uso.
 set -uo pipefail

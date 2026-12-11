@@ -2,6 +2,9 @@
 tags:
   - local/cidade
   - regiao/continente-norte
+aliases:
+  - Cidade de Tingen
+  - Tingen
 ---
 
 # Cidade Tingen

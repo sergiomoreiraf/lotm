@@ -1,6 +1,9 @@
 ---
 tags:
   - caminho/sequencia
+aliases:
+  - Espectador
+  - Espectadora
 ---
 
 # Seq 9 - Espectador

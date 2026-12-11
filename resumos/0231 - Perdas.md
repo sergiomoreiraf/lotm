@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 231
+# Capítulo 0231 - Perdas
 
 Liberado mediante fiança, [[Klein Moretti|Sherlock Moriarty]] paga as dez libras no escritório da delegacia e ouve de [[Jurgen Cooper|Jurgen]] que o valor lhe será devolvido quando o caso for encerrado, ainda que a polícia não avise por iniciativa própria, e que talvez exista compensação pelo patrimônio da outra parte. O detetive calcula o prejuízo da defesa — móveis e jogos de chá destruídos, roupas e carruagens — contra as cinco libras recebidas de [[Ian]], mas considera que a característica Beyonder deixada por [[Meursault]] vale algum dinheiro. Jurgen recusa honorários, tratando a ajuda como pro-bono, e oferece-se como advogado fixo do detetive; Klein o contrata por duas libras para redigir um contrato de investimento de cem libras, com direito de preferência e direitos de veto, a ser entregue na segunda-feira.
 

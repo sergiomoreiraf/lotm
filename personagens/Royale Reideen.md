@@ -3,6 +3,7 @@ tags:
   - personagem
 aliases:
   - Madame Reideen
+  - Royale
 ---
 
 # Royale Reideen

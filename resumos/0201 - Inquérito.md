@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 201 - Inquérito
+# Capítulo 0201 - Inquérito
 
 Após ver [[Dunn Smith]] ajoelhado ao lado do corpo de [[Kenley]] com sangue carmesim na boca, [[Klein Moretti]] desce a escada e retorna com passos pesados, encontrando o capitão a embrulhar o [[Artefato Selado 3-0217|Espelho do Médium Espiritual]] no pano preto, com o rosto limpo e expressão séria, como se nada tivesse ocorrido. Dunn admite ter cometido muitos erros naquela noite, usa o poder de [[Seq 7 - Pesadelo|Pesadelo]] para confirmar que as servas continuam dormindo — algumas perto de acordar — e ordena a limpeza da cena, o chamado da delegacia mais próxima e a busca de [[Frye]]. Klein percebe que foi afastado de propósito, examina os corpos e nota o empalidecimento rápido da pele e manchas azul-escuras, com a impressão de que algo indefinível lhes foi retirado.
 

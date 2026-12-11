@@ -2,7 +2,7 @@
 # slug.sh — Calcula o slug da pasta de um personagem MOC a partir do título.
 # Mesma regra do validate.sh: sem acentos, minúsculas, não alfanuméricos viram "-".
 #
-# Uso:    slug.sh "Klein Moretti"   ->  klein-moretti
+# Uso:    slug.sh "Napoleão Bonaparte"   ->  napoleao-bonaparte
 # Código: 0 = ok, 2 = uso.
 set -uo pipefail
 [ -n "${1:-}" ] || { echo 'uso: slug.sh "<título>"' >&2; exit 2; }

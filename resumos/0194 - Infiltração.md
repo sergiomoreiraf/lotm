@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 194 - Infiltração
+# Capítulo 0194 - Infiltração
 
 Na [[Companhia de Segurança Espinho Negro]], [[Dunn Smith]] ouve da irmã de [[John Maynard|Maynard]] que [[Madame Sharon]] é uma criminosa protegida por amantes que pressionaram o departamento de polícia a declarar que o parlamentar morrera de bebida em excesso e de indulgência contínua no prazer sexual; a [[Viúva de Maynard]] promete compensar a companhia por qualquer dano e oferece cinquenta libras por duas semanas de vigilância, mais duzentas caso apareçam provas, pagando vinte de depósito. Depois de saber que o pedido veio por indicação do comerciante [[Vickroy]], Dunn aceita o contrato redigido por [[Rozanne]] e transfere a missão a [[Klein Moretti]], que calcula ao menos vinte e cinco libras de renda e até cento e vinte e cinco com provas.
 

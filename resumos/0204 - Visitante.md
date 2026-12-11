@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 204 - Visitante
+# Capítulo 0204 - Visitante
 
 [[Klein Moretti]] e [[Leonard Mitchell]] examinam a carta deixada por [[Lanevus]] no nº 62 da Rua Howes: nela o golpista anuncia uma "bomba" plantada em [[Cidade Tingen|Tingen]], que ficaria mais forte com o tempo e reduziria a cidade a ruínas se não fosse encontrada e desativada. Os dois interpretam a ameaça como um ritual místico alimentado pelo ressentimento dos trabalhadores fabris e retornam à [[Companhia de Segurança Espinho Negro]], onde [[Dunn Smith]] classifica Lanevus como um lunático de Sequência 8, no máximo 7, e envia um telegrama à [[Catedral da Serenidade|Santa Catedral]] pedindo um especialista em misticismo.
 

@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 228
+# Capítulo 0228 - O Mandante
 
 Em [[Backlund]], [[Klein Moretti|Sherlock Moriarty]] escapa por instinto de uma flecha de penas pretas e é atacado dentro de casa por [[Meursault]], o carrasco da gangue [[Zmanger]], que une força descomunal e agilidade e não lhe deixa espaço para sacar cartas de tarô ou amuletos. Rolar, esquivar-se e usar os móveis como obstáculo mantêm o detetive vivo, mas a diferença de força é evidente e a sala termina com cadeiras quebradas, mesa de centro partida e porcelana espalhada pelo chão.
 

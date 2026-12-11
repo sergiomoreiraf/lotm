@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 223
+# Capítulo 0223 - Três Coisas
 
 Na [[Residência de Sherlock Moriarty]], [[Klein Moretti|Sherlock Moriarty]] interroga [[Ian]] sobre o sumiço de [[Zreal Viktor Lee]]: o rapaz acredita que os detetives viram o verdadeiro Zreal, mas em um estado controlado que o impedia de pedir socorro, e o contrata para confirmar sua condição atual. O acordo sai por cinco libras adiantadas e três favores fáceis depois da missão, com contrato assinado e impressão digital; Ian recusa fornecer meio de contato e diz que aparecerá na hora certa. Klein percebe que ele omitiu as investigações recentes do detetive e, ao tentar uma [[Adivinhação|adivinhação]] com moeda de cobre para saber se há elementos Beyonder no caso, a moeda escapa de sua mão — a informação é escassa demais para qualquer resultado, mesmo vago.
 

@@ -2,6 +2,8 @@
 tags:
   - local/pais
   - regiao/continente-norte
+aliases:
+  - Loen
 ---
 
 # Reino Loen

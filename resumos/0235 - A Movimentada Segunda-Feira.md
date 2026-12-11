@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 235
+# Capítulo 0235 - A Movimentada Segunda-Feira
 
 Em [[Backlund]], [[Klein Moretti|Sherlock Moriarty]] decide manter sobre a mesa, à vista, a declaração verdadeira sobre [[Ian]]: os homens do embaixador seguiriam a trilha sem motivo para vingança e o departamento especial do exército desviaria o foco para o rapaz, o que lhe dá a corrida contra o tempo para encontrar Ian primeiro e a certeza de estar mais seguro. Segue para o café da manhã na casa de [[Jurgen Cooper|Jurgen]], que lhe entrega o contrato de investimento já redigido, com o pagamento a [[Leppard]] dividido em três parcelas conforme o progresso — 50 libras, 30 libras em duas semanas e o restante depois —, e paga os dois libras de honorários. Em seguida, assina o acordo formal com o inventor na Rua Sird, no Burgo St. George, e entrega as primeiras 50 libras, ficando com 21 libras e 8 solis.
 

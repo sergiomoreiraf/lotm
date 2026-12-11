@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 198 - Apropriando-se da Singularidade
+# Capítulo 0198 - Apropriando-se da Singularidade
 
 Paralisado pela trama de fios invisíveis de [[Madame Sharon]], [[Klein Moretti]] joga aos próprios pés um retangular [[Amuletos Místicos|Amuleto do Sono]], cuja detonação em chamas carmesins espalha uma onda sonífera por todo o quarto. Sabendo de sua singularidade pessoal que lhe permite manter lucidez mesmo sob invasões e induções oníricas — algo já comprovado perante os poderes de [[Dunn Smith]] e [[Daly]] —, Klein força o próprio despertar, queima os fios com chamas espirituais e dispara duas [[Balas Antidemônios|balas de caça-demônio]] para sinalizar reforços. No entanto, o corpo de camisola da socialite se estilhaça como um reflexo na água e fragmenta o espelho de corpo inteiro do cômodo, revelando uma técnica de substituição mística do [[Caminho do Assassino|Caminho da Demônia]].
 

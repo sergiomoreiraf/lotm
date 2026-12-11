@@ -1,6 +1,6 @@
 # Taxonomia de Tags
 
-Fonte única das tags do cofre. Consulta pontual: `.agents/scripts/tags.sh <prefixo>`. Regra de tag-folha e coexistência de eixos: `.agents/formatting.md` §1. Mapa tipo → pasta: `entity-rules/comum.md`.
+Fonte única das tags do cofre. Consulta pontual: `.agents/scripts/tags.sh <prefixo>`. Regra de tag-folha e coexistência de eixos: `.agents/formatting.md` §1. Mapa tipo → tag: `entity-rules/comum.md`.
 
 ## Tags
 

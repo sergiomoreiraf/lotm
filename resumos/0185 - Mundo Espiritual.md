@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo: Capítulo 185 - Mundo Espiritual
+# Capítulo 0185 - Mundo Espiritual
 
 Na cela do [[Asilo Mental de Greenhill]], [[Hood Eugen]] tem um surto violento acusando [[Klein Moretti]] de ter roubado seu bolo e salta da cama para mordê-lo. Demonstrando a agilidade e os reflexos aprimorados de [[Seq 8 - Palhaço|Palhaço]], Klein esquiva-se e atinge o abdômen do interno com um golpe de ombro; antes que prossiga no contra-ataque, [[Dunn Smith]] intervém na retaguarda e usa suas habilidades de [[Seq 7 - Pesadelo|Pesadelo]] para arrastar a mente de Hood a um sonho profundo, constatando em seguida que os pensamentos do psiquiatra insano formam um mar de caos impossível de guiar conscientemente. Aproveitando o momento de torpor, Klein ergue uma barreira de espiritualidade no quarto e acende velas com extrato de Amanta para acalmar o paciente, entregando-lhe as [[Cartas de Tarô de Prata]] para quebrar sua desconfiança residual. Ao ver Hood entretido virando a carta d'[[Alger Wilson|O Enforcado]], Klein pinga a poção Olho do Espírito na chama para aprofundar seu transe hipnótico e ingere o Agente Sedativo para blindar sua própria mente.
 

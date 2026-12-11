@@ -2,6 +2,8 @@
 tags:
   - local/cidade
   - regiao/continente-norte
+aliases:
+  - Enmat Harbor
 ---
 
 # Porto de Enmat

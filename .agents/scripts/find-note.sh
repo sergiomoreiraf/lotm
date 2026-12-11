@@ -5,7 +5,7 @@
 # resultado entra no contexto. Aceita vários nomes numa única chamada.
 #
 # Uso:
-#   find-note.sh "Cullen" "O Tolo" "Tingen"
+#   find-note.sh "Nelson" "O Imperador" "Lyon"
 #
 # Saída, uma linha por nota encontrada:
 #   <termo> => <caminho> [tags] ¶N   (via alias "X": link [[Real|X]])

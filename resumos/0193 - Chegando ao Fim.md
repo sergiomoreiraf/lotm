@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 193 - Chegando ao Fim
+# Capítulo 0193 - Chegando ao Fim
 
 A notícia da morte de [[Qilangos]] chega a [[Cidade Tingen|Tingen]] na manhã seguinte, e [[Klein Moretti]] lê na carruagem pública que o pirata teria caído pelas mãos do guarda-costas do [[Duque Negan]], atribuindo a rapidez da circulação ao telégrafo e às contribuições do Imperador [[Roselle Gustav]]. Concluído o caso, ele deduz que o ferimento de [[Azik]] não deve ser grave e decide usar o [[Apito de Cobre de Azik]] para enviar uma carta de investigação caso o professor e os membros do [[Clube de Tarô]] permaneçam em silêncio, enquanto os passageiros comentam a recompensa de dez mil libras e a inédita queda de um dos [[Sete Grandes Piratas Almirantes]] diante de um governo.
 

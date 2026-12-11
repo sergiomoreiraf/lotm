@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 205 - Arranjo Urgente
+# Capítulo 0205 - Arranjo Urgente
 
 Na recepção da [[Companhia de Segurança Espinho Negro]], [[Klein Moretti]] percebe que a frieza do [[Apito de Cobre de Azik]] sumiu, como se abafada por um poder invisível, enquanto o [[Amuleto do Sol Ardente]] permanece quente. [[Megose]] pede um copo de água morna e afirma que foi o próprio filho quem lhe contou que os investigadores sabem muito sobre [[Lanevus]]. Klein entra em meia [[Cogitação]], deixa [[Leonard Mitchell]] encarregado de mantê-la calma e corre ao gabinete de [[Dunn Smith]], onde relata o bloqueio da [[Visão Espiritual]] e conclui que o feto é uma criatura lendária; em seguida, formula a hipótese de que Lanevus obteve de um membro da [[Ordem Aurora]] uma magia ritualística ligada ao [[O Criador|Verdadeiro Criador]] e, com [[Hood Eugen]], transformou Megose em recipiente para gerar um poder que cresce com o ressentimento e a melancolia das fábricas.
 

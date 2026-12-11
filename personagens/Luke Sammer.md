@@ -3,6 +3,7 @@ tags:
   - personagem
 aliases:
   - Sr. Sammer
+  - Sammer
 ---
 
 # Luke Sammer

@@ -1,6 +1,8 @@
 ---
 tags:
   - personagem
+aliases:
+  - Ian Wright
 ---
 
 # Ian

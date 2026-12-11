@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 232
+# Capítulo 0232 - O Bar dos Corajosos
 
 Na [[Reunião Secreta de Backlund]], [[Xio Derecha]] é surpreendida por um bilhete que a chama de Senhorita Árbitra e demonstra saber que ela comprou a fórmula de [[Seq 8 - Xerife|Xerife]]; sem ver ninguém a observá-la com desconfiança, consulta [[Fors Wall]], que a incentiva a ir, e é conduzida a um escritório do primeiro andar, onde veste um roupão de capuz e encontra um [[Homem de Máscara Dourada|homem de máscara dourada]] de olhos castanhos-claros e voz rouca. Ele revela que a fórmula foi vendida em seu nome e que possui os dois ingredientes principais — os olhos do [[Olhos do Terrível Verme Demoníaco|Terrível Verme Demoníaco]] e a palma direita do [[Palma do Urso de Guerra Prateado|Urso de Guerra Prateado]] —, e propõe missões avulsas pagas com as recompensas correspondentes, recusáveis se forem perigosas, para assuntos que seu grupo não deseja tratar diretamente. Xio aceita, mantendo o direito de recusar e de decidir os detalhes dos encontros, e percebe que ele não conhece suas origens.
 

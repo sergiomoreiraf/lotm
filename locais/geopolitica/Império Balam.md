@@ -2,6 +2,8 @@
 tags:
   - local/pais
   - regiao/continente-sul
+aliases:
+  - Balam
 ---
 
 # Império Balam

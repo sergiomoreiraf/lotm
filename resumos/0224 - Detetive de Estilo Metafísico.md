@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo - Capítulo 224
+# Capítulo 0224 - Detetive de Estilo Metafísico
 
 Na sala escura da [[Residência de Zreal]], coberta pelo luar carmesim, [[Klein Moretti|Sherlock Moriarty]] adormece os três homens e realiza uma adivinhação por sonho com os fios de cabelo do detetive. A visão mostra [[Zreal Viktor Lee]] morto em um canto de esgoto, com metade dos lábios arrancados, o rosto parcialmente descarnado e larvas brancas; Klein conclui que o corpo será roído em poucos dias.
 

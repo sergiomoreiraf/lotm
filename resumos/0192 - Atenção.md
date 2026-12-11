@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 192 - Atenção
+# Capítulo 0192 - Atenção
 
 [[Audrey Hall|Justiça]] conclui que o assassino de [[Qilangos]] é o adorador do [[Klein Moretti|Sr. Tolo]]: apenas ela, o pai e o Tolo sabiam do disfarce, e a surpresa do [[Conde Hall]] mostra que o autor do feito não estava entre as forças que ele esperava. Ela avalia que derrubar um [[Seq 6 - Abençoado pelo Vento|Abençoado pelo Vento]] armado com a [[Fome Rastejante]] exigiria um [[Semideus]] ou um [[Artefatos Selados|Artefato Selado]] de imenso perigo e trata a morte como a primeira missão do [[Clube de Tarô]]. Advertida pelo pai a não se envolver com misticismo, recebe a notícia de que será apresentada pela Rainha à cena social de [[Backlund]] e o balanço da recompensa: dez mil libras do [[Reino Loen]], cerca de vinte mil convertidas de prêmios da [[Império Intis|República Intis]], do [[Feysac|Império Feysac]] e de outras organizações, além da propriedade de férias do [[Duque Negan]] na [[Baía de Desi]], com uma grande plantação de seringueiras — quase quarenta mil libras somadas à herança.
 

@@ -4,8 +4,15 @@
 #
 # ACOPLADO AO DOMÍNIO centralnovel.com: se o site mudar, revise este script.
 #
+# Cache: o texto limpo fica em ${LOTM_CACHE:-/tmp/lotm-cache}/capitulo-<n>.txt
+# (fora do repositório); chapter-entities.sh lê dali, sem reenviar o texto.
+#
+# Título: vem do bloco `cat-series` da página, normalizado para nome de nota
+# (sem caracteres proibidos no Obsidian, maiúsculas de título em português).
+# Sem esse bloco, o título é "Sem Título" e um aviso vai para stderr.
+#
 # Uso:    fetch-chapter.sh <numero>
-# Saída:  stdout = "# <título>" + texto; erros em stderr.
+# Saída:  stdout = "# Capítulo <n> - <Título>" + texto; erros em stderr.
 # Código: 0 = ok, 1 = capítulo não encontrado ou página fora do padrão, 2 = uso.
 set -uo pipefail
 
@@ -16,8 +23,15 @@ if ! [[ "$N" =~ ^[0-9]+$ ]]; then
 fi
 N=$((10#$N))
 BASE="https://centralnovel.com/lord-of-mysteries-capitulo-$N"
+CACHE_DIR="${LOTM_CACHE:-/tmp/lotm-cache}"
+CACHE="$CACHE_DIR/capitulo-$N.txt"
+if [ -s "$CACHE" ] && head -1 "$CACHE" | grep -Eq '^# Capítulo [0-9]+ - .+'; then
+  cat "$CACHE"
+  exit 0
+fi
+mkdir -p "$CACHE_DIR"
 TMP="$(mktemp)"
-trap 'rm -f "$TMP"' EXIT
+trap 'rm -f "$TMP" "$CACHE.part"' EXIT
 
 ok=0
 for url in "$BASE/" "$BASE"; do
@@ -29,7 +43,7 @@ if [ "$ok" != "1" ]; then
   exit 1
 fi
 
-python3 - "$TMP" "$N" <<'PY'
+python3 - "$TMP" "$N" > "$CACHE.part" <<'PY'
 import html
 import re
 import sys
@@ -48,11 +62,15 @@ class Extractor(HTMLParser):
         self.parts = []
         self.in_h1 = False
         self.title = []
+        self.in_cat = False
+        self.cat = []
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag == "h1" and "entry-title" in (a.get("class") or ""):
             self.in_h1 = True
+        if tag == "div" and "cat-series" in (a.get("class") or "").split():
+            self.in_cat = True
         if not self.inside:
             if tag == "div" and "epcontent" in (a.get("class") or "").split():
                 self.inside, self.depth = True, 1
@@ -75,6 +93,8 @@ class Extractor(HTMLParser):
     def handle_endtag(self, tag):
         if tag == "h1":
             self.in_h1 = False
+        if tag == "div":
+            self.in_cat = False
         if not self.inside:
             return
         if tag == "div":
@@ -91,6 +111,8 @@ class Extractor(HTMLParser):
     def handle_data(self, data):
         if self.in_h1:
             self.title.append(data)
+        if self.in_cat:
+            self.cat.append(data)
         if self.inside and not self.skip:
             self.parts.append(data)
 
@@ -112,5 +134,32 @@ if not m or int(m.group(1)) != num:
     print(f"título não confere com o capítulo {num}: {title!r}", file=sys.stderr)
     sys.exit(1)
 
-print(f"# {title}\n\n{text}")
+MINUSCULAS = {"a", "o", "as", "os", "de", "da", "do", "das", "dos", "e", "em", "no", "na",
+              "nos", "nas", "por", "para", "com", "ao", "à", "ou", "pelo", "pela"}
+
+
+def titulo_de_nota(bruto):
+    """Título do site -> nome de nota: sem caracteres proibidos, maiúsculas de título."""
+    s = re.sub(r"[“”\"«»]", "", bruto)
+    s = re.sub(r"[:\\/<>|*?#^\[\]]", " ", s)
+    s = re.sub(r"\s+", " ", s).strip(" .")
+    palavras = []
+    for i, w in enumerate(s.split(" ")):
+        if w.islower() and (i == 0 or w not in MINUSCULAS):
+            w = "-".join(p[:1].upper() + p[1:] for p in w.split("-"))
+        palavras.append(w)
+    return " ".join(palavras)
+
+
+nome = titulo_de_nota(re.sub(r"\s+", " ", "".join(p.cat)).strip())
+if not nome:
+    print(f"aviso: capítulo {num} sem título na página; usando 'Sem Título'", file=sys.stderr)
+    nome = "Sem Título"
+print(f"# Capítulo {num} - {nome}\n\n{text}")
 PY
+rc=$?
+if [ "$rc" -ne 0 ]; then
+  exit "$rc"
+fi
+mv "$CACHE.part" "$CACHE"
+cat "$CACHE"

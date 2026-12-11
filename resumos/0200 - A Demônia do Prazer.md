@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 200 - A Demônia do Prazer
+# Capítulo 0200 - A Demônia do Prazer
 
 Enquanto observa as memórias espirituais de [[Madame Sharon]], [[Klein Moretti]] tenta identificar o caminho correlato ao da [[Seita Demoníaca]] descrito como sinônimo de guerra e reduz as possibilidades a cinco: o [[Caminho do Árbitro]], com a [[Seq 7 - Interrogador|Sequência 7 Interrogador]] sob o controle das famílias [[Família Augustus|Augustus]] e [[Família Castiya|Castiya]]; o [[Caminho do Imperador das Trevas]], cuja [[Seq 9 - Advogado|Sequência 9 Advogado]] remonta ao [[Império Solomon]]; o [[Caminho do Caçador]], com a [[Seq 8 - Provocador|Sequência 8 Provocador]] e a [[Seq 7 - Piromaníaco|Sequência 7 Piromaníaco]], controlado pela [[Família Einhorn]], pela [[Família Sauron]] e pela [[Ordem da Cruz de Ferro e Sangue]]; o [[Caminho do Criminoso]], cuja classe é [[Criminoso]] e pertence à [[Seita Santificadora de Sangue]]; e o [[Caminho do Prisioneiro]], cuja classe é [[Prisioneiro]] e pertence à [[Escola de Pensamento Rosa]]. O Caminho do Deus do Combate é descartado por parecer mais ligado a batalhas individuais do que à guerra.
 

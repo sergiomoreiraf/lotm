@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 187 - Aviso de Azik
+# Capítulo 0187 - Aviso de Azik
 
 Após a entrega do mensageiro esquelético, [[Klein Moretti]] guarda a correspondência e retorna discretamente à [[Residência da Família Moretti]] na Rua Daffodil, destrancando seu quarto com uma carta de tarô para não despertar a atenção dos familiares. Em seus aposentos, abre a carta do professor [[Azik]], que relata suas buscas por memórias de vidas passadas em [[Backlund]] e confessa ter sentido profunda familiaridade com os poderes de [[Seq 5 - Pastor|Pastor]] atribuídos a [[Qilangos]]. O professor alerta enfaticamente sobre os riscos mortais da [[Magia Ritualística]] voltada a sacrifícios, advertindo que deuses ou demônios malignos costumam assumir disfarces inofensivos para ludibriar ritualistas descuidados e transformar suas próprias almas no sacrifício.
 

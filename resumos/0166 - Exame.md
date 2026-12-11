@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo: Capítulo 0166 - Exame
+# Capítulo 0166 - Exame
 
 [[Dunn Smith]] conduz [[Klein Moretti]] para o exame de promoção supervisionado pela [[Catedral da Serenidade|Santa Catedral]], revelando que o avaliador é [[Crestet Cesimir]], um dos nove diáconos de alto escalão dos [[Falcões Noturnos]], conhecido como [[Crestet Cesimir|Espada da Deusa]] e detentor de um item sagrado com poder equiparável ao de uma recém-avançada [[Semideus|Sequência 4]]. Na [[Sala de Alquimia dos Falcões Noturnos]], Cesimir impõe a Klein um teste de domínio da poção envolvendo escuridão súbita e exaustão, seguido por uma prova de estabilidade mental com melodias dissonantes e ruídos enlouquecedores, que Klein supera demonstrando controle equilibrado.
 

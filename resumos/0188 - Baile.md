@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Capítulo 188 - Baile
+# Capítulo 0188 - Baile
 
 ## Sumário
 

@@ -3,7 +3,7 @@ tags:
   - resumo
 ---
 
-# Resumo: Capítulo 184 - Atrás do Portão
+# Capítulo 0184 - Atrás do Portão
 
 Na manhã de terça-feira na [[Companhia de Segurança Espinho Negro]], [[Klein Moretti]] encontra [[Dunn Smith]] tomando café da manhã e relata as informações obtidas com [[Daxter Guderian]]: o golpista [[Lanevus]] visitou com frequência [[Hood Eugen]] no [[Asilo Mental de Greenhill]] antes do colapso mental do interno. Embora Dunn admita não guardar detalhes de perdas financeiras, ele recorda com precisão o perfil místico da via do [[Seq 9 - Saqueador|Saqueador]] e da [[Seq 8 - Trapaceiro|Sequência 8: Vigarista]], esclarecendo que a jurisdição do inquérito coube aos [[Punidores Mandatários]] por ter ocorrido no sul com vítimas de diversas crenças. Ciente do perigo de contaminação ao contatar a mente de um paciente insano, Klein solicita permissão para realizar um ritual de mediunidade com compostos sedativos para desvendar a ligação entre Lanevus e a loucura de Hood. Dunn autoriza a solicitação formal e planeja a abordagem para o amanhecer seguinte em seu próprio turno de monitoramento, evitando levantar suspeitas caso os [[Alquimistas da Psicologia]] mantenham espiões no asilo.
 
