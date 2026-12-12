@@ -115,7 +115,8 @@ tags:
 - O [[Bakerland Jean Madan|embaixador da República Intis]] é ele próprio um Beyonder, ou apenas comanda a rede de Beyonders da inteligência intis que o cerca?
 - De quem são os olhos que aparecem no reflexo do espelho do banheiro ao lado de [[Klein Moretti]]?
 - Qual Beyonder — possivelmente do [[Caminho do Vidente]] — a serviço do [[Bakerland Jean Madan|embaixador da República Intis]] manipula o verme preto como ferro que entra no quarto de [[Klein Moretti]]?
-- Quem são os mascarados de ferro reunidos na casa próxima ao [[Bar dos Corajosos]]?
+- Quem são os demais mascarados de ferro reunidos na casa próxima ao [[Bar dos Corajosos]], além do [[Olho da Sabedoria]] e de [[Cobra Negra]]?
+- O [[Cobra Negra]] é de fato membro da [[Ordem Aurora]], e o item místico que vendeu a [[Klein Moretti]] foi deixado por um [[Seq 8 - Ouvinte|Ouvinte]] que perdeu o controle?
 - Quem o [[Bakerland Jean Madan|embaixador da República Intis]] enviará a [[Backlund]] ao confirmar a morte de [[Meursault]]?
 - Quem é o [[Homem de Máscara Dourada]] que recruta [[Xio Derecha]] na [[Reunião Secreta de Backlund]] e a que grupo ele pertence?
 - Que relação tem o [[Maric|Homem de Colete Preto]] com os [[Zumbis]] que jogam pôquer na sala dos fundos do [[Bar dos Corajosos]]?

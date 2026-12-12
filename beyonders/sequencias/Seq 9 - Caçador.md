@@ -24,3 +24,4 @@ A Sequência 9, de entrada, do [[Caminho do Caçador]]. Foi a poção entregue p
 ## Observações
 
 - [[Klein Moretti]] nota que Meursault não armou armadilhas com antecedência nem usou suas vantagens, em parte por não saber que o adversário também era um Beyonder de [[Seq 8 - Palhaço|Sequência 8]].
+- A característica deixada por Meursault, uma geleia carmesim, é vendida por 400 libras ao [[Olho da Sabedoria]] em uma [[Reunião dos Mascarados de Ferro|reunião de mascarados]] em [[Backlund]], com Klein omitindo que se tratava de uma característica Beyonder e que poderia substituir o ingrediente principal da poção.

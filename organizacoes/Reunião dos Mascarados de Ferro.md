@@ -1,0 +1,27 @@
+---
+tags:
+  - organizacao/secreta
+  - regiao/continente-norte
+---
+
+# Reunião dos Mascarados de Ferro
+
+Círculo informal de Beyonders que se reúne em uma casa escura a que se chega pelo beco atrás do [[Bar dos Corajosos]], em [[Backlund]]. Cerca de dez participantes usam túnica com capuz e máscara de ferro, e as transações correm em voz alta na sala, diante de um ancião que dá testemunho dos acordos.
+
+## Evolução narrativa
+
+Na noite em que [[Klein Moretti|Sherlock Moriarty]] é levado por [[Kaspars Kalinin]], o círculo negocia a limpeza dos ratos dos esgotos, uma espada de aço inscrita da [[Igreja do Eterno Sol Ardente]], um Cutelo Serrato, um Acessório da Fortuna e a característica Beyonder trazida pelo detetive.
+
+## Funcionamento e Regras
+
+- **Acesso:** por intermédio de um contato — o detetive chega conduzido por [[Kaspars Kalinin]], que cobra duas libras pela apresentação e lhe entrega uma máscara de ferro que cobre metade do rosto.
+- **Anonimato:** os participantes escondem o rosto sob capuzes e máscaras de ferro, e quem oferece algo disfarça a voz.
+- **Testemunho:** os acordos são fechados diante do [[Olho da Sabedoria]], que dá testemunho, e o adiantamento é exigido na hora.
+- **Pagamento:** em libras ou em poções — a mulher encapuzada aceita 500 libras ou a poção de Sequência 8: Bárbaro pela espada que vende.
+- **Limite de força:** o círculo reúne Beyonders de baixa sequência, e pedidos que envolvem Sequência 6 ou 5 não encontram quem os aceite.
+
+## Estrutura e Hierarquia
+
+- [[Olho da Sabedoria]] — Ancião que testemunha as transações e leva para casa itens comprados no círculo.
+- [[Cobra Negra]] — Vendedor de itens místicos de risco e executor de comissões.
+- [[Boticário Suspeito]] — Frequentador que contratou a limpeza dos esgotos ao redor da Ponte de Backlund.
