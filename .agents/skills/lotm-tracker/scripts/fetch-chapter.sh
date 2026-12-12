@@ -4,27 +4,46 @@
 #
 # ACOPLADO AO DOMÍNIO centralnovel.com: se o site mudar, revise este script.
 #
-# Cache: o texto limpo fica em ${LOTM_CACHE:-/tmp/lotm-cache}/capitulo-<n>.txt
-# (fora do repositório); chapter-entities.sh lê dali, sem reenviar o texto.
+# Cache: o texto limpo fica em ${LOTM_CACHE:-<vault>/.agents/tmp/cache}/capitulo-<n>.txt
+# (fora do Git, transitório); chapter-entities.sh lê dali. O tracker apaga com
+# `fetch-chapter.sh --clean <n>` ao fim do capítulo.
 #
 # Título: vem do bloco `cat-series` da página, normalizado para nome de nota
 # (sem caracteres proibidos no Obsidian, maiúsculas de título em português).
 # Sem esse bloco, o título é "Sem Título" e um aviso vai para stderr.
 #
 # Uso:    fetch-chapter.sh <numero>
+#         fetch-chapter.sh --clean <numero>
 # Saída:  stdout = "# Capítulo <n> - <Título>" + texto; erros em stderr.
 # Código: 0 = ok, 1 = capítulo não encontrado ou página fora do padrão, 2 = uso.
 set -uo pipefail
 
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+VAULT="${LOTM_VAULT:-$(cd "$SCRIPT_DIR/../../../.." && pwd)}"
+CACHE_DIR="${LOTM_CACHE:-$VAULT/.agents/tmp/cache}"
+
+CLEAN=0
+if [ "${1:-}" = "--clean" ]; then
+  CLEAN=1
+  shift
+fi
 N="${1:-}"
 if ! [[ "$N" =~ ^[0-9]+$ ]]; then
-  echo "uso: fetch-chapter.sh <numero>" >&2
+  echo "uso: fetch-chapter.sh [--clean] <numero>" >&2
   exit 2
 fi
 N=$((10#$N))
 BASE="https://centralnovel.com/lord-of-mysteries-capitulo-$N"
-CACHE_DIR="${LOTM_CACHE:-/tmp/lotm-cache}"
 CACHE="$CACHE_DIR/capitulo-$N.txt"
+if [ "$CLEAN" = "1" ]; then
+  if [ -f "$CACHE" ] || [ -f "$CACHE.part" ]; then
+    rm -f "$CACHE" "$CACHE.part"
+    echo "cache removido: capitulo-$N"
+  else
+    echo "nada a limpar: capitulo-$N"
+  fi
+  exit 0
+fi
 if [ -s "$CACHE" ] && head -1 "$CACHE" | grep -Eq '^# Capítulo [0-9]+ - .+'; then
   cat "$CACHE"
   exit 0

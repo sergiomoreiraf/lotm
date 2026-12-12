@@ -34,7 +34,7 @@ Notas-mestras: `misterios.md` (`misterio`), `diario_de_roselle.md` (`diario`), `
 ## Links e nomes
 
 - **Criação obrigatória:** todo `[[Nota]]` escrito precisa de arquivo ao fim do ciclo. Link fantasma é proibido.
-- **Nome único no cofre:** o Obsidian resolve links pelo nome do arquivo. `new-note.sh` recusa duplicata (via `check-name.sh`) e `validate.sh` acusa duplicatas e colisões de alias. Arco vivido por mais de um personagem leva o personagem como sufixo: `A Campanha do Egito (Napoleão)` e `A Campanha do Egito (Nelson)`.
+- **Nome único no cofre:** o Obsidian resolve links pelo nome do arquivo. `new-note.sh` recusa duplicata (via `check-name.sh`) e `validate.sh` acusa duplicatas, aliases repetidos e alias que colide com o nome de outra nota. Arco vivido por mais de um personagem leva o personagem como sufixo: `A Campanha do Egito (Napoleão)` e `A Campanha do Egito (Nelson)`.
 - **Nome provisório:** sem nome próprio, crie a nota com uma descrição marcante (`[[Homem de Casaco Vermelho]]`). Revelado o nome real, renomeie o arquivo, mova o nome antigo para `aliases`, busque o nome antigo no cofre e atualize os links para `[[Nome Real|Nome Antigo]]`. Se a nota antiga tiver conteúdo substancial, faça merge em vez de renomear.
 - **Entidade-pai implícita:** nome composto (`Universidade de Lyon`, `Diário da Família Medici`) exige a nota da entidade-pai (`Lyon`, `Família Medici`), criada ou atualizada no mesmo ciclo.
 - **Seções canônicas:** não crie sinônimos de seção que o template já define.

@@ -37,6 +37,7 @@ aliases:
 
 ## Brevidade
 
-- H2 acima de ~300 palavras: subdividir (H3) ou extrair para notas filhas. Nota acima do teto de palavras (`limits.sh`): avaliar divisão ou promoção.
+- H2 acima de ~300 palavras: subdividir (H3) ou extrair para notas filhas.
+- Nota acima do teto de palavras (`limits.sh`): o `validate.sh` emite AVISO (não bloqueia). Trate no merge: condense `## Evolução narrativa` (fatos de estado, sem rotina) e, se a nota não tiver Evolução, avalie dividir por H2 em notas filhas. O `read-note` avisa e corta a Evolução longa.
 - Isentas do teto de palavras: notas-mestras (`misterios.md`, `diario_de_roselle.md`, `historia/linha_do_tempo.md`), MOCs (`personagem/moc`, `moc-geopolitica.md`) e índices arquivados (`personagem/moc/arquivado`).
 - Limites de parágrafos de personagem: `entity-rules/personagem.md`. Se der para dizer em menos palavras, use menos.

@@ -1,7 +1,7 @@
 ---
 tags:
-  - {{local/continente | pais | condado | cidade | bairro | mar | rio | montanha | ilha | arquipelago | regiao}}
-  - {{regiao/continente-norte | regiao/continente-sul}}
+  - {{local/continente | local/pais | local/condado | local/cidade | local/bairro | local/mar | local/rio | local/montanha | local/ilha | local/arquipelago | local/regiao}}
+  - {{regiao/continente-norte | regiao/continente-sul; omitir se sem base conhecida}}
 ---
 
 # {{nome}}

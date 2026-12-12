@@ -1,7 +1,11 @@
 #!/usr/bin/env bash
 # read-note.sh — Lê uma nota inteira, exceto `## Evolução narrativa` quando ela
-# é longa: nesse caso mostra só os últimos parágrafos (o merge é sempre no fim).
-# Todas as demais seções saem por inteiro.
+# é longa (mais de LOTM_LEITURA_LIMIAR parágrafos ou LOTM_LEITURA_PALAVRAS
+# palavras): nesse caso mostra só os últimos LOTM_LEITURA_TAIL parágrafos (o
+# merge é sempre no fim). As demais seções saem inteiras.
+#
+# Nota acima do teto de palavras (limits.sh): imprime um aviso para condensar ou
+# dividir no merge. O aviso não altera a nota.
 #
 # Uso:
 #   read-note.sh "<nome|alias|caminho>"            # trunca acima do limiar (limits.sh)
@@ -11,6 +15,7 @@
 # O corte avisa quantos parágrafos foram omitidos e lista os H3 omitidos.
 # Código: 0 = ok, 1 = não encontrada ou ambígua, 2 = uso.
 set -uo pipefail
+export PYTHONDONTWRITEBYTECODE=1
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 VAULT="${LOTM_VAULT:-$(cd "$SCRIPT_DIR/../.." && pwd)}"
 . "$SCRIPT_DIR/limits.sh"
@@ -32,10 +37,12 @@ PYTHONPATH="$SCRIPT_DIR" python3 - "$VAULT" "$TERM_" "$MODE" "$TAIL" <<'PY'
 import os
 import sys
 
-from _vault import count_paragraphs, evo_blocks, is_heading, read, resolve
+from _vault import count_paragraphs, evo_blocks, evo_words, is_heading, read, resolve
 
 vault, term, mode, tail = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4])
 LIMIAR = int(os.environ["LOTM_LEITURA_LIMIAR"])
+LIMIAR_PAL = int(os.environ["LOTM_LEITURA_PALAVRAS"])
+MAX_PAL = int(os.environ["LOTM_MAX_PALAVRAS"])
 
 hits = resolve(vault, term)
 if not hits:
@@ -50,8 +57,22 @@ if len(hits) > 1:
 rel = hits[0]
 text = read(os.path.join(vault, rel))
 n = count_paragraphs(text)
+palavras = evo_words(text)
+total = len(text.split())
 print(f"<!-- {rel} -->")
-if mode == "--full" or n is None or n <= max(LIMIAR, tail):
+if total > MAX_PAL:
+    print(
+        f"[aviso: nota com {total} palavras (teto {MAX_PAL}, limits.sh); "
+        "condense ou divida no merge]"
+    )
+if mode == "--full" or n is None:
+    print(text.rstrip("\n"))
+    sys.exit(0)
+
+# `--tail N` explícito manda no N; o modo padrão usa o limiar de parágrafos.
+# Em ambos, uma seção acima do teto de palavras também é cortada.
+longa = n > (tail if mode == "--tail" else max(LIMIAR, tail)) or palavras > LIMIAR_PAL
+if not longa or n <= tail:
     print(text.rstrip("\n"))
     sys.exit(0)
 

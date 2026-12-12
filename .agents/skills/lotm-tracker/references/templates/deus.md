@@ -1,7 +1,7 @@
 ---
 tags:
   - {{deus/ortodoxo | deus/herege | deus/antigo}}
-  - {{regiao/continente-norte | regiao/continente-sul}}
+  - {{regiao/continente-norte | regiao/continente-sul; omitir se sem base conhecida}}
 ---
 
 # {{nome}}

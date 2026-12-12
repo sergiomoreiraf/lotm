@@ -2,5 +2,9 @@ workspace.json
 .prompt*.md
 .obsidian/workspace.json
 
-# Buffer temporário de processamento de capítulos (lotm-tracker)
+# Artefatos transitórios do tracker/promoter (cache do capítulo, backups)
 .agents/tmp/
+
+# Bytecode Python gerado pelos scripts que importam _vault.py
+__pycache__/
+*.pyc

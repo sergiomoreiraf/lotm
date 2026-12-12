@@ -21,7 +21,9 @@ export LOTM_MANTER_ATIVAS=2
 # "LOTE GRANDE" e o arquivamento fica para o usuário rodar à parte.
 export LOTM_ARQUIVAR_LOTE_MAX=6
 
-# read-note.sh: só corta `## Evolução narrativa` com mais parágrafos que o
-# limiar, e então mostra os LOTM_LEITURA_TAIL últimos.
+# read-note.sh: corta `## Evolução narrativa` quando ela passa de
+# LOTM_LEITURA_LIMIAR parágrafos OU de LOTM_LEITURA_PALAVRAS palavras, e então
+# mostra os LOTM_LEITURA_TAIL últimos parágrafos.
 export LOTM_LEITURA_LIMIAR=6
 export LOTM_LEITURA_TAIL=4
+export LOTM_LEITURA_PALAVRAS=700

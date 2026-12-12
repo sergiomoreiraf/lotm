@@ -21,7 +21,7 @@ Nenhum comando Git que escreva ou altere estado, e nunca commit (`.agents/AGENTS
    .agents/scripts/archive-notes.sh plan "<caminho do MOC>" [--keep N]
    ```
 
-   O script valida as pré-condições e imprime as subnotas a arquivar (em ordem) e as que permanecem. Ele interrompe com mensagem própria se: o MOC não existe, não tem a tag `personagem/moc`, há fases ativas em número menor ou igual a N, alguma subnota falta na pasta, ou algum nome colide com nota de outro personagem. Em caso de erro, reporte-o e pare.
+   O script valida as pré-condições e imprime as subnotas a arquivar (título e caminho, em ordem) e as que permanecem. Ele interrompe com mensagem própria se: o MOC não existe, não tem a tag `personagem/moc`, há fases ativas em número menor ou igual a N, alguma subnota falta na pasta, ou algum nome colide com nota de outro personagem. Em caso de erro, reporte-o e pare.
 
 2. **Resumir.** Leia cada subnota a arquivar com `read-note.sh` (pule a releitura se o conteúdo já está nesta sessão) e escreva um resumo de 1 a 3 frases da sua `## Evolução narrativa`:
    - Só mudanças de estado, revelações e eventos estruturantes; síntese ultra-condensada.

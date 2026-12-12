@@ -1,8 +1,6 @@
 ---
 tags:
   - caminho
-aliases:
-  - Árbitro
 ---
 
 # Caminho do Árbitro

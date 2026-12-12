@@ -61,6 +61,12 @@ def count_paragraphs(text):
     return None if r is None else len([b for b in r[2] if not is_heading(b)])
 
 
+def evo_words(text):
+    """Palavras do corpo de `## Evolução narrativa` (0 se não existir)."""
+    r = evo_blocks(text)
+    return 0 if r is None else len(" ".join(r[2]).split())
+
+
 def iter_notes(vault, include_archived=False):
     """Gera (rel, base, text) das notas do cofre (sem ocultas)."""
     for dirpath, dirnames, filenames in os.walk(vault):

@@ -8,11 +8,15 @@
 #   scripts/check-size.sh                 # auditoria do cofre inteiro
 #   scripts/check-size.sh "<Nota>"        # antes de anexar parágrafo a uma nota
 #
-# Na auditoria, o código de saída é 1 se houver qualquer violação.
-# Na checagem de uma nota, o código é 1 quando a nota já está no teto
-# (LOTM_MAX_SUBNOTA): o próximo parágrafo vai para uma nota nova.
+# Na auditoria, o código de saída é 1 se houver violação estrutural (subnota
+# ativa acima do teto ou nota da raiz acima do limite sem H3). Notas acima do
+# teto de palavras (LOTM_MAX_PALAVRAS) são AVISO e não mudam o código de saída.
+# Na checagem de uma nota, o código é 1 quando a subnota já está no teto
+# (LOTM_MAX_SUBNOTA) ou quando a nota única passou de LOTM_MAX_NOTA_UNICA sem H3:
+# o próximo parágrafo vai para uma nota nova ou a nota precisa de H3.
 # Limites: limits.sh.
 set -uo pipefail
+export PYTHONDONTWRITEBYTECODE=1
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 . "$SCRIPT_DIR/limits.sh"
@@ -115,16 +119,40 @@ if ARGS:
     sys.exit(0)
 
 # ---------------------------------------------------------------- auditoria
+EXEMPT_WORDS = {
+    "misterios.md",
+    "diario_de_roselle.md",
+    "linha_do_tempo.md",
+    "moc-geopolitica.md",
+    "progresso.md",
+    "README.md",
+}
+
+
+def isento_palavras(texto, partes):
+    """Notas-mestras, MOCs e índices arquivados não entram no teto de palavras."""
+    if partes[-1] in EXEMPT_WORDS:
+        return True
+    if "archived" in partes:
+        return True
+    if partes[0] == "personagens" and len(partes) == 2 and is_moc(texto):
+        return True
+    return False
+
+
 subnotas = []
 raizes = []
 longas = []
 for path in arquivos():
     texto = ler(path)
+    r = rel(path)
+    partes = r.split(os.sep)
+    palavras = len(texto.split())
+    if not isento_palavras(texto, partes) and palavras > MAX_PAL:
+        longas.append((palavras, r))
     n = paragrafos(texto)
     if n is None:
         continue
-    r = rel(path)
-    partes = r.split(os.sep)
     em_personagens = partes[0] == "personagens"
     arquivada = "archived" in partes
     if em_personagens and len(partes) == 3 and not arquivada and n > MAX_SUB:
@@ -132,8 +160,6 @@ for path in arquivos():
     elif em_personagens and len(partes) == 2 and not is_moc(texto):
         if n > MAX_UNICA and not tem_h3(texto):
             raizes.append((n, r))
-        if len(texto.split()) > MAX_PAL:
-            longas.append((len(texto.split()), r))
 
 print(f"check-size.sh — vault: {VAULT}\n")
 if subnotas:
@@ -151,7 +177,7 @@ else:
     print("  ok   Notas da raiz dentro do limite estrutural")
 
 if longas:
-    print(f"  AVISO Notas acima de {MAX_PAL} palavras (avaliar promoção): {len(longas)}")
+    print(f"  AVISO Notas acima de {MAX_PAL} palavras (condensar/dividir): {len(longas)}")
     for n, r in sorted(longas, reverse=True):
         print(f"         {n:4} palavras  {r}")
 
@@ -159,6 +185,12 @@ print()
 if subnotas or raizes:
     print(f"RESULTADO: {len(subnotas) + len(raizes)} nota(s) precisam de divisão estrutural.")
     sys.exit(1)
+if longas:
+    print(
+        f"RESULTADO: estrutura ok; {len(longas)} nota(s) acima de {MAX_PAL} palavras "
+        "(aviso, não bloqueia)."
+    )
+    sys.exit(0)
 print("RESULTADO: limites de tamanho respeitados.")
 sys.exit(0)
 PY

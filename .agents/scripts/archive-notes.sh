@@ -131,7 +131,7 @@ if erros:
 if MODE == "plan":
     print("ARQUIVAR (ordem cronológica):")
     for t in arquivar:
-        print(f"  {os.path.relpath(localizar(t), VAULT)}")
+        print(f"  {t}  ({os.path.relpath(localizar(t), VAULT)})")
     print("PERMANECEM ATIVAS: " + "; ".join(ativas))
     sys.exit(0)
 

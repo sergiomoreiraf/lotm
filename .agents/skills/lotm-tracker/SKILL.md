@@ -14,6 +14,7 @@ Suas únicas fontes são o texto do capítulo atual e as notas do cofre. Ignore 
 - Não infira sequências, classes, alter-egos, destinos nem regras do sistema de magia antes de o texto revelar.
 - Só afirme uma relação (identidade, afiliação, causa) se o capítulo atual ou uma nota existente a declarar.
 - Antes de gravar, confirme que cada afirmação vem do capítulo ou de nota existente.
+- Exemplos nas skills e referências usam fatos históricos reais, de propósito; se precisar de exemplo novo, use história real, nunca a obra.
 
 ## Git
 
@@ -25,18 +26,18 @@ Em `.agents/scripts/` (compartilhados) e `.agents/skills/lotm-tracker/scripts/`.
 
 | Script | Uso |
 |---|---|
-| `fetch-chapter.sh <n>` | Texto limpo do capítulo, começando por `# Capítulo N - Título`, com cache em `/tmp/lotm-cache`. Exit 1 se não existe. Acoplado ao domínio centralnovel.com. |
+| `fetch-chapter.sh <n>` | Texto limpo do capítulo, começando por `# Capítulo N - Título`, com cache transitório em `.agents/tmp/cache`. `--clean <n>` apaga o cache (use ao final). Exit 1 se não existe. Acoplado ao domínio centralnovel.com. |
 | `chapter-entities.sh <n>` | Cruza o capítulo com o cofre: `EXISTENTES` (caminho, tags, ¶N, alias), `PARCIAIS` (nome citado só em parte) e `CANDIDATAS` (sem nota). Heurístico. |
-| `find-note.sh "<nome>" ...` | Lote. Resolve nomes e aliases pontuais que o `chapter-entities.sh` não cobriu. |
-| `read-note.sh "<nome>"` | Lê a nota. Corta só `## Evolução narrativa` longa (mostra os últimos parágrafos e avisa o que omitiu); as demais seções saem inteiras. `--full` lê tudo; `--tail N` ajusta. |
+| `find-note.sh "<nome>" ...` | Lote. Resolve nomes e aliases pontuais que o `chapter-entities.sh` não cobriu. Exit 1 = algum termo não encontrado (candidato a nota nova), não é falha. |
+| `read-note.sh "<nome>"` | Lê a nota. Corta `## Evolução narrativa` quando ela passa de 6 parágrafos ou 700 palavras (mostra os últimos e avisa o que omitiu); as demais seções saem inteiras. Avisa se a nota passou do teto de palavras. `--full` lê tudo; `--tail N` ajusta. |
 | `new-note.sh <tipo> "<Nome>"` | Cria a nota no formato canônico e imprime o esqueleto. `resumo <n>` cria o resumo (o título vem do capítulo). `personagem-subnota "<Título>" "<Personagem>" [handle]` cria a subnota e a linha no MOC. Recusa nome existente. Tipos: `new-note.sh` sem argumentos. |
 | `mist-grep.sh "<nome>" ...` | Linhas de `misterios.md` que citam as entidades, com seção. |
-| `check-size.sh "<subnota>"` | Exit 1 se a subnota está no teto de parágrafos (não anexar). |
+| `check-size.sh "<nota>"` | Exit 1 se a subnota está no teto de parágrafos (não anexar) ou se a nota única passou do limite sem H3. |
 | `check-name.sh "<Nome>"` | Exit 1 se o nome já existe. |
 | `tags.sh [prefixo]` | Consulta à taxonomia de tags. |
 | `set-progress.sh <n>` | Atualiza `progresso.md` (recusa pular capítulo; título vem do capítulo). |
 | `archive-notes.sh due` | Lista MOCs com subnotas ativas demais. |
-| `validate.sh --brief` | Verificação final do cofre. |
+| `validate.sh --brief` | Verificação final. ERRO bloqueia; AVISO (tamanho, seção vazia, órfão arquivado) não bloqueia. |
 
 Os trechos `{{ }}` gerados por `new-note.sh` são instruções: substitua todos. `validate.sh` acusa resíduos.
 
@@ -83,6 +84,7 @@ Escreva cada nota **uma vez**, direto no destino:
 1. Notas novas: `new-note.sh`, depois preencha.
 2. Notas existentes: merge respeitando `entity-rules/`.
    - Personagem MOC: o conteúdo novo vai para a **última** subnota listada em `## Fases da Narrativa`. Antes de anexar, `check-size.sh "<subnota>"`; exit 1 obriga a criar a próxima com `new-note.sh personagem-subnota` e substituir a mini-descrição `{{ }}` da linha criada no MOC.
+   - Personagem de nota única: antes de anexar, `check-size.sh "<Nome>"`; exit 1 obriga a estruturar `## Evolução narrativa` em H3 por fases (não crie subnota). Se o `read-note` avisou que a nota passou do teto de palavras, condense a `## Evolução narrativa` no merge (fatos de estado, sem rotina) antes de anexar.
 3. Se a nota existente não tem uma seção estrutural do tipo (ex: `## Estrutura e Hierarquia` em organização) e há dados aplicáveis, crie-a.
 4. `misterios.md`, conforme a etapa 4.
 5. `diario_de_roselle.md`, se houver páginas novas. Leia só as últimas ~15 linhas para seguir a ordem e o formato.
@@ -96,11 +98,12 @@ Rode `archive-notes.sh due`. Para cada MOC listado, execute o fluxo de `.agents/
 
 ### 7. Validação
 
-Rode `validate.sh --brief` e corrija até sair `RESULTADO: vault limpo.`. Não confie em releitura mental.
+Rode `validate.sh --brief` e corrija os ERRO até sair `RESULTADO: vault limpo` (com ou sem avisos). Os AVISO — tamanho de nota, seção vazia, órfão arquivado — não bloqueiam, mas registre os principais na resposta. Não confie em releitura mental.
 
-### 8. Resposta
+### 8. Limpeza e resposta
 
-Exiba somente: número e título do capítulo, e o resultado do `validate.sh`. O resumo já está no arquivo; não o repita.
+1. Apague o cache do capítulo: `.agents/skills/lotm-tracker/scripts/fetch-chapter.sh --clean <n>`. O capítulo já está gravado; o cache era só de trabalho.
+2. Exiba: número e título do capítulo, e o resultado do `validate.sh` (incluindo os AVISO, se houver). O resumo já está no arquivo; não o repita.
 
 ## Antes de gravar
 

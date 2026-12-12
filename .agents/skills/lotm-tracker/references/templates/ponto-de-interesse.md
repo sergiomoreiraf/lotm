@@ -1,7 +1,7 @@
 ---
 tags:
-  - {{local/estabelecimento/ensino | religioso | comercial | industrial | residencial | saude}}
-  - {{regiao/continente-norte | regiao/continente-sul}}
+  - {{local/estabelecimento/ensino | local/estabelecimento/religioso | local/estabelecimento/comercial | local/estabelecimento/industrial | local/estabelecimento/residencial | local/estabelecimento/saude}}
+  - {{regiao/continente-norte | regiao/continente-sul; omitir se sem base conhecida}}
 ---
 
 # {{nome}}

@@ -103,12 +103,12 @@ if [ "$TYPE" = "resumo" ]; then
   REL="$DIR/$CHAPTER - $TITLE.md"
 elif [ "$TYPE" = "personagem-subnota" ]; then
   PERSONAGEM="$ARG3"
-  if nome_invalido "$PERSONAGEM"; then
-    echo "nome de personagem inválido: $PERSONAGEM" >&2
-    exit 2
-  fi
   if [ -z "$PERSONAGEM" ]; then
     echo "personagem-subnota exige o personagem: new-note.sh personagem-subnota \"<Título>\" \"<Personagem>\" [handle]" >&2
+    exit 2
+  fi
+  if nome_invalido "$PERSONAGEM"; then
+    echo "nome de personagem inválido: $PERSONAGEM" >&2
     exit 2
   fi
   MOC_REL="personagens/$PERSONAGEM.md"
@@ -151,9 +151,13 @@ if ! CHECK_OUT="$("$SHARED/check-name.sh" "$BASE" --exclude "$REL" 2>&1)"; then
   exit 1
 fi
 
-mkdir -p "$(dirname "$TARGET")"
+mkdir -p "$(dirname "$TARGET")" || {
+  echo "não foi possível criar a pasta de $REL" >&2
+  exit 1
+}
 
-python3 - "$TEMPLATE" "$TARGET" "$NAME" "$TITLE" "$CHAPTER" "$HANDLE" <<'PY'
+if ! python3 - "$TEMPLATE" "$TARGET" "$NAME" "$TITLE" "$CHAPTER" "$HANDLE" <<'PY'
+import os
 import re
 import sys
 
@@ -184,11 +188,20 @@ while i < len(lines):
         continue
     out.append(line)
     i += 1
-open(target_path, "w", encoding="utf-8").write("\n".join(out))
+tmp = target_path + ".tmp"
+with open(tmp, "w", encoding="utf-8") as handle_out:
+    handle_out.write("\n".join(out))
+os.replace(tmp, target_path)
 PY
+then
+  echo "falha ao gravar a nota: $REL" >&2
+  rm -f "$TARGET" "$TARGET.tmp"
+  exit 1
+fi
 
 if [ -n "$MOC_REL" ]; then
-  python3 - "$VAULT/$MOC_REL" "$NAME" <<'PY'
+  if ! python3 - "$VAULT/$MOC_REL" "$NAME" <<'PY'
+import os
 import re
 import sys
 
@@ -203,8 +216,16 @@ else:
     resto = text[m.end():].lstrip("\n")
     sep = "\n\n" if bloco.strip() == "## Fases da Narrativa" else "\n"
     text = text[:m.start()] + bloco + sep + linha + "\n" + ("\n" + resto if resto else "")
-open(path, "w", encoding="utf-8").write(text)
+tmp = path + ".tmp"
+with open(tmp, "w", encoding="utf-8") as handle_out:
+    handle_out.write(text)
+os.replace(tmp, path)
 PY
+  then
+    echo "falha ao atualizar o MOC: $MOC_REL; removendo a subnota criada" >&2
+    rm -f "$TARGET" "$TARGET.tmp" "$VAULT/$MOC_REL.tmp"
+    exit 1
+  fi
   echo "MOC atualizado: $MOC_REL (substitua a mini-descrição {{ }})"
 fi
 

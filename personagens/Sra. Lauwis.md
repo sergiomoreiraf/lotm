@@ -1,8 +1,6 @@
 ---
 tags:
   - personagem
-aliases:
-  - Lauwis
 ---
 
 # Sra. Lauwis

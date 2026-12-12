@@ -43,6 +43,8 @@ BRIEF = sys.argv[2] == "1"
 
 SKIP_DIRS = {".git", ".obsidian", ".agents"}
 MAX_SUB = int(os.environ["LOTM_MAX_SUBNOTA"])
+MAX_UNICA = int(os.environ["LOTM_MAX_NOTA_UNICA"])
+MAX_PAL = int(os.environ["LOTM_MAX_PALAVRAS"])
 # Notas de controle cujo H1 difere legitimamente do nome do arquivo.
 H1_EXEMPT = {
     "resumos",
@@ -87,6 +89,14 @@ def parse_frontmatter(text):
         return ""
     end = text.find("\n---", 3)
     return text[3:end] if end != -1 else ""
+
+
+def is_moc(text):
+    return "personagem/moc" in parse_frontmatter(text)
+
+
+def has_h3(text):
+    return bool(re.search(r"^### ", text, re.M))
 
 
 def parse_aliases(front):
@@ -182,6 +192,20 @@ def rel(path):
     return os.path.relpath(path, VAULT)
 
 
+# Alias que repete o nome de outra nota: o Obsidian resolve [[alias]] pelo nome
+# do arquivo, então o alias fica sombreado e o link aponta para a nota errada.
+alias_name_collisions = []
+for path in files:
+    r = rel(path)
+    base = norm(os.path.splitext(os.path.basename(path))[0])
+    for alias in parse_aliases(parse_frontmatter(read(path))):
+        if alias == base:
+            continue
+        conflitos = [rel(p) for p, _ in by_name.get(alias, []) if rel(p) != r]
+        if conflitos:
+            alias_name_collisions.append((r, alias, conflitos))
+
+
 def exempt(path, names):
     parts = rel(path).split(os.sep)
     return parts[0] in names or parts[-1] in names
@@ -196,6 +220,7 @@ comments = []
 placeholders = []
 double_blanks = []
 missing_tags = []
+empty_sections = []
 
 for path in files:
     raw = read(path)
@@ -203,6 +228,24 @@ for path in files:
     body_start = raw.find("\n---", 3)
     body = raw[body_start + 4:] if body_start != -1 else raw
     front = parse_frontmatter(raw)
+
+    # Seção vazia: H2 sem texto próprio nem H3 preenchido, ou H3 sem texto.
+    corpo_secoes = strip_code(body)
+    for m2 in re.finditer(r"(?m)^## .+$", corpo_secoes):
+        start = m2.end()
+        prox = re.search(r"(?m)^## ", corpo_secoes[start:])
+        fim = start + prox.start() if prox else len(corpo_secoes)
+        bloco = corpo_secoes[start:fim]
+        sem_h3 = re.sub(r"(?m)^### .*$", "", bloco)
+        if not sem_h3.strip():
+            empty_sections.append((rel(path), m2.group(0).strip()))
+            continue
+        for m3 in re.finditer(r"(?m)^### .+$", bloco):
+            s3 = start + m3.end()
+            prox3 = re.search(r"(?m)^(?:##|###) ", corpo_secoes[s3:])
+            fim3 = s3 + prox3.start() if prox3 else len(corpo_secoes)
+            if not corpo_secoes[s3:fim3].strip():
+                empty_sections.append((rel(path), m3.group(0).strip()))
 
     if rel(path) not in TAG_EXEMPT:
         if not raw.startswith("---"):
@@ -330,18 +373,45 @@ def slugify(text):
 char_root = os.path.join(VAULT, "personagens")
 orphan_char_dirs = []
 subnotes_without_tag = []
+moc_orphans = []
+archived_orphans = []
+
+
+def fases_links(moc_path):
+    if not os.path.isfile(moc_path):
+        return set()
+    m = re.search(
+        r"^## Fases da Narrativa\s*$(.*?)(?=^## |\Z)",
+        read(moc_path),
+        re.S | re.M,
+    )
+    return set(re.findall(r"^- \[\[([^\]|#]+)", m.group(1), re.M)) if m else set()
+
+
+def archived_links(arq_path):
+    if not os.path.isfile(arq_path):
+        return set()
+    m = re.search(
+        r"^## Eventos Arquivados\s*$(.*?)(?=^## |\Z)",
+        read(arq_path),
+        re.S | re.M,
+    )
+    return set(re.findall(r"^- (?:\*\*)?\[\[([^\]|#]+)", m.group(1), re.M)) if m else set()
+
+
 if os.path.isdir(char_root):
-    moc_slugs = {
-        slugify(os.path.splitext(name)[0])
-        for name in os.listdir(char_root)
-        if name.endswith(".md")
-    }
+    moc_by_slug = {}
+    for name in os.listdir(char_root):
+        if name.endswith(".md"):
+            moc_by_slug[slugify(os.path.splitext(name)[0])] = os.path.join(char_root, name)
     for entry in sorted(os.listdir(char_root)):
         full = os.path.join(char_root, entry)
         if not os.path.isdir(full):
             continue
-        if slugify(entry) not in moc_slugs:
+        moc = moc_by_slug.get(slugify(entry))
+        if not moc:
             orphan_char_dirs.append(rel(full))
+        links = fases_links(moc) if moc else set()
         for name in sorted(os.listdir(full)):
             path = os.path.join(full, name)
             if not name.endswith(".md") or not os.path.isfile(path):
@@ -350,17 +420,34 @@ if os.path.isdir(char_root):
                 r"^\s+-\s+personagem/", parse_frontmatter(read(path)), re.M
             ):
                 subnotes_without_tag.append(rel(path))
+            if moc and os.path.splitext(name)[0] not in links:
+                moc_orphans.append(rel(path))
+        ad = os.path.join(full, "archived")
+        if os.path.isdir(ad):
+            arqm = next(
+                (f for f in os.listdir(ad) if f.endswith("(Arquivado).md")),
+                None,
+            )
+            links_arq = archived_links(os.path.join(ad, arqm)) if arqm else set()
+            for name in sorted(os.listdir(ad)):
+                if not name.endswith(".md") or name.endswith("(Arquivado).md"):
+                    continue
+                if os.path.splitext(name)[0] not in links_arq:
+                    archived_orphans.append(rel(os.path.join(ad, name)))
 
 # ---------------------------------------------------------------- relatório
 problems = 0
+warnings = 0
 
 
 def warn(title, rows, render):
     """Aviso informativo: aparece no relatório mas não reprova o vault."""
+    global warnings
     if not rows:
         if not BRIEF:
             print(f"  ok   {title}")
         return
+    warnings += len(rows)
     print(f"  AVISO {title}: {len(rows)} (não bloqueia)")
     for row in rows[:5]:
         print(f"         {render(row)}")
@@ -374,6 +461,51 @@ def evo_paragraphs(text):
         return 0
     corpo = [p.strip() for p in re.split(r"\n\s*\n", match.group(1)) if p.strip()]
     return len([p for p in corpo if not p.startswith("###")])
+
+
+# Teto de palavras: notas-mestras, MOCs e índices arquivados são isentos.
+EXEMPT_WORDS = {
+    "misterios.md",
+    "diario_de_roselle.md",
+    "linha_do_tempo.md",
+    "moc-geopolitica.md",
+    "progresso.md",
+    "README.md",
+}
+
+
+def isento_palavras(path, texto, partes):
+    if partes[-1] in EXEMPT_WORDS or "archived" in partes:
+        return True
+    if partes[0] == "personagens" and len(partes) == 2 and is_moc(texto):
+        return True
+    return False
+
+
+root_over = []
+long_notes = []
+for path in files:
+    texto = read(path)
+    r = rel(path)
+    partes = r.split(os.sep)
+    if not isento_palavras(path, texto, partes) and len(texto.split()) > MAX_PAL:
+        long_notes.append((len(texto.split()), r))
+    if len(partes) == 2 and partes[0] == "personagens" and not is_moc(texto):
+        n = evo_paragraphs(texto)
+        if n > MAX_UNICA and not has_h3(texto):
+            root_over.append((n, r))
+
+# Locais geopolíticos fora do MOC (o MOC hierárquico é obrigatório em local.md).
+geopolitics_missing = []
+geo_dir = os.path.join(VAULT, "locais", "geopolitica")
+geo_moc_path = os.path.join(VAULT, "locais", "moc-geopolitica.md")
+if os.path.isdir(geo_dir):
+    geo_text = read(geo_moc_path) if os.path.exists(geo_moc_path) else ""
+    geo_links = {norm(x) for x in re.findall(r"\[\[([^\]|#]+)", geo_text)}
+    for name in sorted(os.listdir(geo_dir)):
+        if name.endswith(".md") and not name.startswith("."):
+            if norm(os.path.splitext(name)[0]) not in geo_links:
+                geopolitics_missing.append(f"locais/geopolitica/{name}")
 
 
 def section(title, rows, render):
@@ -403,6 +535,11 @@ section(
     "Aliases repetidos em mais de uma nota",
     dup_aliases,
     lambda r: f"{r[0]}  ->  " + " | ".join(r[1]),
+)
+section(
+    "Aliases que colidem com nome de nota",
+    alias_name_collisions,
+    lambda r: f"[[{r[1]}]] em {r[0]}  ->  " + " | ".join(r[2]),
 )
 section(
     "Tags fora da taxonomia documentada",
@@ -435,6 +572,11 @@ section(
     placeholders,
     lambda r: f"{r[0]}:{r[1]}  {r[2]}",
 )
+warn(
+    "Seções H2/H3 vazias",
+    empty_sections,
+    lambda r: f"{r[1]}  em  {r[0]}",
+)
 section(
     "Linhas em branco consecutivas (\\n\\n\\n)",
     double_blanks,
@@ -448,6 +590,21 @@ section(
 section(
     "Pastas de personagem sem MOC correspondente (use o slug do título)",
     orphan_char_dirs,
+    lambda r: r,
+)
+section(
+    "Subnotas ativas fora de ## Fases da Narrativa",
+    moc_orphans,
+    lambda r: r,
+)
+warn(
+    "Subnotas arquivadas fora do MOC arquivado",
+    archived_orphans,
+    lambda r: r,
+)
+warn(
+    "Locais de locais/geopolitica/ fora do MOC geopolítico",
+    geopolitics_missing,
     lambda r: r,
 )
 timeline_path = os.path.join(VAULT, "historia", "linha_do_tempo.md")
@@ -483,6 +640,16 @@ warn(
     sorted(subnotes_over, reverse=True),
     lambda r: f"{r[0]:2} parágrafos  {r[1]}",
 )
+warn(
+    f"Notas de personagem acima de {MAX_UNICA} parágrafos sem H3 (estruturar em fases)",
+    sorted(root_over, reverse=True),
+    lambda r: f"{r[0]:2} parágrafos  {r[1]}",
+)
+warn(
+    f"Notas acima de {MAX_PAL} palavras (condensar/dividir)",
+    sorted(long_notes, reverse=True),
+    lambda r: f"{r[0]:4} palavras  {r[1]}",
+)
 section(
     "Nomes de arquivo/pasta com caracteres proibidos (\\ : * ? \" < > | # ^ [ ])",
     bad_names,
@@ -500,7 +667,10 @@ section(
 )
 print()
 if problems == 0:
-    print("RESULTADO: vault limpo.")
+    if warnings:
+        print(f"RESULTADO: vault limpo ({warnings} aviso(s); não bloqueiam).")
+    else:
+        print("RESULTADO: vault limpo.")
     sys.exit(0)
 print(f"RESULTADO: {problems} problema(s).")
 sys.exit(1)

@@ -3,8 +3,8 @@
 # cofre e devolve uma tabela compacta: entidades existentes, ambiguidades e
 # candidatas a notas novas. Substitui "listar entidades + find-note em lote".
 #
-# Lê o texto de ${LOTM_CACHE:-/tmp/lotm-cache}/capitulo-<n>.txt (gravado por
-# fetch-chapter.sh; baixa se faltar). Nada do texto volta ao contexto.
+# Lê o texto de ${LOTM_CACHE:-<vault>/.agents/tmp/cache}/capitulo-<n>.txt
+# (gravado por fetch-chapter.sh; baixa se faltar). Nada do texto volta ao contexto.
 #
 # Uso:    chapter-entities.sh <numero>
 # Saída:
@@ -15,6 +15,7 @@
 # Heurístico: confirme pelo critério "mudou de estado" da skill.
 # Código: 0 = ok, 1 = capítulo indisponível, 2 = uso.
 set -uo pipefail
+export PYTHONDONTWRITEBYTECODE=1
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 VAULT="${LOTM_VAULT:-$(cd "$SCRIPT_DIR/../.." && pwd)}"
 FETCH="$SCRIPT_DIR/../skills/lotm-tracker/scripts/fetch-chapter.sh"
@@ -22,7 +23,7 @@ FETCH="$SCRIPT_DIR/../skills/lotm-tracker/scripts/fetch-chapter.sh"
 N="${1:-}"
 [[ "$N" =~ ^[0-9]+$ ]] || { echo "uso: chapter-entities.sh <numero>" >&2; exit 2; }
 N=$((10#$N))
-CACHE="${LOTM_CACHE:-/tmp/lotm-cache}/capitulo-$N.txt"
+CACHE="${LOTM_CACHE:-$VAULT/.agents/tmp/cache}/capitulo-$N.txt"
 if [ ! -s "$CACHE" ]; then
   "$FETCH" "$N" >/dev/null || exit 1
 fi
@@ -37,7 +38,10 @@ from collections import Counter
 from _vault import front_of, iter_notes, norm, parse_list
 
 vault, cache = sys.argv[1:3]
-text = re.sub(r"[ \t\u00a0]+", " ", unicodedata.normalize("NFC", open(cache, encoding="utf-8").read()))
+raw = unicodedata.normalize("NFC", open(cache, encoding="utf-8").read())
+# O H1 é o título do capítulo; não é entidade e só gera candidata "Capítulo".
+raw = re.sub(r"(?m)^# .*$\n?", "", raw, count=1)
+text = re.sub(r"[ \t\u00a0]+", " ", raw)
 
 STOP = {"o", "a", "os", "as", "de", "da", "do", "dos", "das", "e", "em", "um", "uma",
         "mas", "se", "que", "com", "para", "por", "no", "na", "nos", "nas", "ao", "ou"}
