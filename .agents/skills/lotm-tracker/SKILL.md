@@ -57,6 +57,8 @@ Os trechos `{{ }}` gerados por `new-note.sh` são instruções: substitua todos.
    - **Só citada (ignorar):** menção passiva sem informação nova. Não ler nem atualizar.
 3. Nota existente: leia com `read-note.sh` e faça o merge. Alias: o link é `[[Nome Real|Alias]]`. `PARCIAIS` e `CANDIDATAS` são pistas, não decisões: sobrenome ou nome solto costuma ser entidade que já existe; confirme no texto.
 4. Personagem com tag `personagem/moc`: leia o MOC (`## Fases da Narrativa`) e as subnotas ativas; ignore tudo em `archived/`.
+5. Nota com tag `meta/moc` (índice temático, ex.: lore): leia o índice e siga o link da subnota correspondente. A subnota (`meta/subnota`) não é entidade independente; o `chapter-entities.sh` já a omite.
+6. Nota com link `Histórico completo` (tag `meta/historico`): não leia o histórico no capítulo; ele é cold storage. O `chapter-entities.sh` já o omite.
 
 ### 3. Regras de conteúdo (sob demanda)
 

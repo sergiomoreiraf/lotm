@@ -149,10 +149,12 @@ EXEMPT_WORDS = {
 
 
 def isento_palavras(texto, partes):
-    """Notas-mestras, MOCs e índices arquivados não entram no teto de palavras."""
+    """Notas-mestras, MOCs, históricos e índices arquivados não entram no teto."""
     if partes[-1] in EXEMPT_WORDS:
         return True
     if "archived" in partes:
+        return True
+    if "meta/historico" in front_tags(texto):
         return True
     if partes[0] == "personagens" and len(partes) == 2 and is_moc(texto):
         return True

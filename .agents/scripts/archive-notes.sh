@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
-# archive-notes.sh — Parte mecânica do arquivamento de subnotas de um MOC de personagem.
+# archive-notes.sh — Parte mecânica do arquivamento de subnotas de um MOC de
+# personagem e do histórico de qualquer nota com `## Evolução narrativa`.
 #
-# O modelo escreve só os resumos; mover arquivos e editar os dois MOCs é aqui.
+# O modelo escreve só os resumos do MOC; mover arquivos e editar os MOCs é aqui.
 # Usa mv/escrita de arquivos; nunca executa Git.
 #
 # Uso:
@@ -16,9 +17,13 @@
 #       stdin: uma linha por subnota arquivada, "Título<TAB>Resumo", na ordem do plan.
 #       Move para archived/, atualiza o MOC arquivado (cria se preciso) e o MOC principal.
 #       Use o mesmo --keep do plan.
+#   archive-notes.sh history "<Nota.md>" [--keep N]
+#       Move os parágrafos antigos de ## Evolução narrativa para
+#       "<Nome> (Histórico).md" (tag meta/historico) e mantém os N últimos
+#       (padrão 2) na nota principal, com o link do histórico.
 #
-# <MOC.md>: caminho relativo ao cofre (ex: personagens/Napoleão Bonaparte.md).
-# Código: 0 = ok, 1 = pré-condição falhou, 2 = erro de uso.
+# <MOC.md>/<Nota.md>: caminho relativo ao cofre.
+# Código: 0 = ok (ou nada a mover), 1 = pré-condição falhou, 2 = erro de uso.
 set -uo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 VAULT="${LOTM_VAULT:-$(cd "$SCRIPT_DIR/../.." && pwd)}"
@@ -26,8 +31,11 @@ VAULT="${LOTM_VAULT:-$(cd "$SCRIPT_DIR/../.." && pwd)}"
 MODE="${1:-}"; MOC="${2:-}"; KEEP=1
 if [ "$MODE" = "due" ]; then
   MOC="-"
+elif [ "$MODE" = "history" ]; then
+  KEEP=2
+  [ -n "$MOC" ] || { echo 'uso: archive-notes.sh history "<Nota.md>" [--keep N]' >&2; exit 2; }
 elif { [ "$MODE" != "plan" ] && [ "$MODE" != "apply" ]; } || [ -z "$MOC" ]; then
-  echo 'uso: archive-notes.sh due | plan|apply "<MOC.md>" [--keep N]  (apply lê "Título<TAB>Resumo" do stdin)' >&2
+  echo 'uso: archive-notes.sh due | plan|apply "<MOC.md>" [--keep N] | history "<Nota.md>" [--keep N]  (apply lê "Título<TAB>Resumo" do stdin)' >&2
   exit 2
 fi
 if [ "${3:-}" = "--keep" ]; then
@@ -64,9 +72,96 @@ def fail(msg, code=1):
     sys.exit(code)
 
 
+def read(path):
+    with open(path, encoding="utf-8") as handle:
+        return handle.read()
+
+
+def write_atomic(path, text):
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as handle:
+        handle.write(text)
+    os.replace(tmp, path)
+
+
+def front_of(text):
+    return text[3:text.find("\n---", 3)] if text.startswith("---") else ""
+
+
+def has_tag(front, tag):
+    return re.search(r"^\s+-\s+" + re.escape(tag) + r"\s*$", front, re.M) is not None
+
+
 def fases_de(texto):
     m = re.search(r"^## Fases da Narrativa\s*$(.*?)(?=^## |\Z)", texto, re.S | re.M)
     return m, (re.findall(r"^- \[\[([^\]|]+)(?:\|[^\]]*)?\]\]", m.group(1), re.M) if m else [])
+
+
+if MODE == "history":
+    if not os.path.isfile(os.path.join(VAULT, MOC)):
+        fail("nota não encontrada no caminho informado.")
+    if "archived" in MOC.split(os.sep):
+        fail("nota em archived/: o modo history não se aplica.")
+    caminho = os.path.join(VAULT, MOC)
+    texto = read(caminho)
+    front = front_of(texto)
+    if re.search(r"^\s+-\s+personagem(?:/|\s|$)", front, re.M):
+        fail("personagem: use o promoter/archiver de MOC, não o modo history.")
+    if any(has_tag(front, t) for t in ("meta/moc", "meta/subnota", "meta/historico")):
+        fail("nota de índice, subnota ou histórico: o modo history não se aplica.")
+    m = re.search(r"^## Evolução narrativa\s*$(.*?)(?=^## |\Z)", texto, re.S | re.M)
+    if not m:
+        fail("nota sem ## Evolução narrativa.")
+    blocos = [b.strip() for b in re.split(r"\n\s*\n", m.group(1)) if b.strip()]
+    blocos = [b for b in blocos if not b.startswith("> Histórico completo:")]
+    if any(b.startswith("### ") for b in blocos):
+        fail("Evolução com H3: reestruture ou use o fluxo de personagem.")
+    if len(blocos) <= KEEP:
+        print(f"nada a mover: {MOC} tem {len(blocos)} parágrafo(s) e mantém {KEEP}.")
+        sys.exit(0)
+
+    mover, manter = blocos[:-KEEP], blocos[-KEEP:]
+    nome = os.path.splitext(os.path.basename(MOC))[0]
+    hist_nome = f"{nome} (Histórico)"
+    pasta = os.path.dirname(MOC)
+    hist_rel = os.path.join(pasta, hist_nome + ".md") if pasta else hist_nome + ".md"
+    hist_path = os.path.join(VAULT, hist_rel)
+    check = subprocess.run(
+        [os.path.join(SCRIPTS, "check-name.sh"), hist_nome, "--exclude", hist_rel],
+        capture_output=True, text=True, env={**os.environ, "LOTM_VAULT": VAULT},
+    )
+    if check.returncode == 1:
+        fail("nome do histórico em conflito:\n" + (check.stdout + check.stderr).strip())
+
+    if os.path.isfile(hist_path):
+        hist = read(hist_path)
+        if not has_tag(front_of(hist), "meta/historico"):
+            fail(f"já existe nota sem tag meta/historico: {hist_rel}")
+        if "## Histórico" not in hist:
+            hist = hist.rstrip("\n") + "\n\n## Histórico\n"
+        novos = [b for b in mover if b not in hist]
+        if novos:
+            hist = hist.rstrip("\n") + "\n\n" + "\n\n".join(novos) + "\n"
+    else:
+        hist = (
+            "---\ntags:\n  - meta/historico\n---\n\n"
+            f"# {hist_nome}\n\n"
+            f"Histórico completo de [[{nome}]]; a nota principal mantém os eventos recentes.\n\n"
+            "## Histórico\n\n" + "\n\n".join(mover) + "\n"
+        )
+
+    link = f"> Histórico completo: [[{hist_nome}]]"
+    novo_corpo = "## Evolução narrativa\n\n" + link + "\n\n" + "\n\n".join(manter) + "\n"
+    resto = texto[m.end():].lstrip("\n")
+    if resto:
+        novo_corpo += "\n" + resto
+    write_atomic(hist_path, hist)
+    write_atomic(os.path.join(VAULT, MOC), texto[:m.start()] + novo_corpo)
+    print(
+        f"histórico: {MOC}: {len(mover)} parágrafo(s) movido(s); "
+        f"mantidos {len(manter)}; histórico em {hist_rel}"
+    )
+    sys.exit(0)
 
 
 if MODE == "due":

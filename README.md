@@ -36,7 +36,7 @@ O cache do capítulo fica em `.agents/tmp/` (ignorado pelo Git); o tracker o apa
 
 ## 🤖 Automações Assistidas (`.agents/`)
 
-A interação com o cofre é regida por [AGENTS.md](.agents/AGENTS.md) (filosofia, protocolo e uso de Git) e [formatting.md](.agents/formatting.md) (frontmatter, links, estilo), e executada por três skills. Como `.agents/` fica fora do índice do Obsidian, esses arquivos são referenciados por caminho relativo, não por link wiki.
+A interação com o cofre é regida por [AGENTS.md](.agents/AGENTS.md) (filosofia, protocolo e uso de Git) e [formatting.md](.agents/formatting.md) (frontmatter, links, estilo), e executada por quatro skills. Como `.agents/` fica fora do índice do Obsidian, esses arquivos são referenciados por caminho relativo, não por link wiki.
 
 A IA nunca escreve no repositório Git (sem commit, stash, reset e afins). Comandos de leitura, como `git status` e `git diff`, são permitidos. O commit é sempre seu.
 
@@ -44,5 +44,7 @@ A IA nunca escreve no repositório Git (sem commit, stash, reset e afins). Coman
     - _Comando:_ `"gere o resumo para o próximo capítulo"`
 2. **lotm-promoter:** promove uma nota única de personagem (tag `#personagem`) para MOC (tag `#personagem/moc`), segmentando o histórico em subnotas atômicas. Exige a nota no Git (a reversão é `git restore`, feita pelo humano) e aciona o arquivador ao final.
     - _Comando:_ `"promova o personagem <Nome>"`
-3. **lotm-archiver:** arquiva subnotas ativas de um MOC de personagem, movendo as mais antigas para `archived/` e condensando os resumos no MOC arquivado. A parte mecânica roda em `archive-notes.sh`.
-    - _Comando:_ `"arquive as subnotas de <Nome>"`
+3. **lotm-archiver:** arquiva subnotas ativas de um MOC de personagem, movendo as mais antigas para `archived/` e condensando os resumos no MOC arquivado. Também tem o modo `history` para qualquer nota com `## Evolução narrativa`: move os parágrafos antigos para `<Nome> (Histórico).md` e mantém os últimos na principal. A parte mecânica roda em `archive-notes.sh`.
+    - _Comando:_ `"arquive as subnotas de <Nome>"`; histórico: `archive-notes.sh history "<nota>"`
+4. **lotm-splitter:** divide uma nota temática (lore, artefato, organização, deus, local) com seções H2 em um índice (`meta/moc`) + subnotas (`meta/subnota`) na pasta `<tipo>/<slug>/`, movendo o conteúdo sem resumir. A validação cobre o par índice↔subnota.
+    - _Comando:_ `"divida a nota <Nome> em subnotas por seção"`

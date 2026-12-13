@@ -437,6 +437,80 @@ if os.path.isdir(char_root):
                 if os.path.splitext(name)[0] not in links_arq:
                     archived_orphans.append(rel(os.path.join(ad, name)))
 
+# Pastas de splitter: <tipo>/<slug>/ com índice <tipo>/<Título>.md (meta/moc).
+# A subnota leva meta/subnota e precisa estar linkada no índice.
+split_without_tag = []
+split_orphans = []
+split_dirs_without_index = []
+
+
+def tag_set(path):
+    return parse_tags(parse_frontmatter(read(path)))
+
+
+for tipo in (
+    "lore",
+    "artefatos",
+    "organizacoes",
+    "deuses",
+    "locais/geopolitica",
+    "beyonders/caminhos",
+    "beyonders/sequencias",
+    "beyonders/ingredientes",
+    "navios",
+):
+    base_dir = os.path.join(VAULT, tipo)
+    if not os.path.isdir(base_dir):
+        continue
+    indices = {}
+    for name in os.listdir(base_dir):
+        p = os.path.join(base_dir, name)
+        if name.endswith(".md") and os.path.isfile(p) and "meta/moc" in tag_set(p):
+            indices[slugify(os.path.splitext(name)[0])] = p
+    for entry in sorted(os.listdir(base_dir)):
+        full = os.path.join(base_dir, entry)
+        if not os.path.isdir(full):
+            continue
+        md_files = [
+            n for n in os.listdir(full)
+            if n.endswith(".md") and os.path.isfile(os.path.join(full, n))
+        ]
+        if not md_files:
+            continue
+        parent = indices.get(slugify(entry))
+        if not parent:
+            split_dirs_without_index.append(rel(full) + "/")
+            continue
+        parent_text = read(parent)
+        for name in md_files:
+            path = os.path.join(full, name)
+            if "meta/subnota" not in tag_set(path):
+                split_without_tag.append(rel(path))
+            base = os.path.splitext(name)[0]
+            if f"[[{base}]]" not in parent_text and f"[[{base}|" not in parent_text:
+                split_orphans.append(rel(path))
+
+# Histórico: <Nome> (Histórico).md com meta/historico, linkado na nota principal.
+history_bad_name = []
+history_without_main = []
+history_unlinked = []
+for path in files:
+    if "meta/historico" not in tag_set(path):
+        continue
+    base = os.path.splitext(os.path.basename(path))[0]
+    sufixo = " (Histórico)"
+    if not base.endswith(sufixo):
+        history_bad_name.append(rel(path))
+        continue
+    main_name = base[: -len(sufixo)]
+    mains = by_base.get(norm(main_name), [])
+    if not mains:
+        history_without_main.append(rel(path))
+        continue
+    main_text = read(os.path.join(VAULT, mains[0]))
+    if f"[[{base}]]" not in main_text and f"[[{base}|" not in main_text:
+        history_unlinked.append(rel(path))
+
 # ---------------------------------------------------------------- relatório
 problems = 0
 warnings = 0
@@ -465,7 +539,7 @@ def evo_paragraphs(text):
     return len([p for p in corpo if not p.startswith("###")])
 
 
-# Teto de palavras: notas-mestras, MOCs e índices arquivados são isentos.
+# Teto de palavras: notas-mestras, MOCs, históricos e índices arquivados são isentos.
 EXEMPT_WORDS = {
     "misterios.md",
     "diario_de_roselle.md",
@@ -485,6 +559,8 @@ def teto_palavras(texto):
 
 def isento_palavras(path, texto, partes):
     if partes[-1] in EXEMPT_WORDS or "archived" in partes:
+        return True
+    if "meta/historico" in parse_tags(parse_frontmatter(texto)):
         return True
     if partes[0] == "personagens" and len(partes) == 2 and is_moc(texto):
         return True
@@ -605,6 +681,36 @@ section(
 section(
     "Subnotas ativas fora de ## Fases da Narrativa",
     moc_orphans,
+    lambda r: r,
+)
+section(
+    "Pastas de splitter sem índice meta/moc",
+    split_dirs_without_index,
+    lambda r: r,
+)
+section(
+    "Subnotas de splitter sem tag meta/subnota",
+    split_without_tag,
+    lambda r: r,
+)
+section(
+    "Subnotas de splitter fora do índice",
+    split_orphans,
+    lambda r: r,
+)
+section(
+    "Notas de histórico fora do padrão '(Histórico)'",
+    history_bad_name,
+    lambda r: r,
+)
+section(
+    "Notas de histórico sem nota principal",
+    history_without_main,
+    lambda r: r,
+)
+section(
+    "Notas de histórico fora do link da principal",
+    history_unlinked,
     lambda r: r,
 )
 warn(

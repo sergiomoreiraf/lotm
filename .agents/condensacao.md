@@ -27,3 +27,8 @@ Documento de uso exclusivo da manutenção de notas. O `lotm-tracker` **não o l
 - Rode `validate.sh --brief` e `check-size.sh`.
 - Revise o `git diff`; o usuário valida a poda. O commit é do humano.
 - Se a nota continuar acima do teto, decida entre histórico, divisão por H2 ou exceção documentada.
+
+## Subnotas de índice
+
+- Uma subnota `meta/subnota` também pode ser condensada pelo `summarizer` se passar do teto do tipo; preserve a tag, o link no índice e os demais `[[links]]`.
+- Se a condensação não bastar, a manutenção pode dividir a subnota novamente ou criar uma nova subnota no índice. O splitter não é um passo automático da manutenção; ele é usado quando a nota tem seções temáticas naturais.

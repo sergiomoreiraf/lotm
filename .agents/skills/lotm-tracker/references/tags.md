@@ -39,6 +39,8 @@ Fonte única das tags do cofre. Consulta pontual: `.agents/scripts/tags.sh <pref
 | `#lore` | Conceitos gerais (costumes, religiões, idiomas, rituais, panteões) | |
 | `#lore/moeda` | Moedas e sistemas monetários | |
 | `#meta/moc` | Notas estruturais e mapas de conteúdo | |
+| `#meta/subnota` | Subnota temática de um índice (splitter), em `<tipo>/<slug-da-nota-pai>/`; não é entidade própria | **Sim**: só subnotas de índice |
+| `#meta/historico` | Histórico frio de uma nota com `## Evolução narrativa`; não é entidade própria | **Sim**: só notas `(Histórico)` |
 | `#meta/progresso` | Controle de progresso de leitura | **Sim**: só `progresso.md` |
 | `#misterio` | Mistérios ativos e pistas | |
 | `#navio` | Embarcações e navios | |

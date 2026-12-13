@@ -1,6 +1,6 @@
 ---
 name: lotm-archiver
-description: Arquiva em lote as subnotas ativas de um personagem MOC. Move as mais antigas para archived/, mantendo as mais recentes ativas, condensa cada uma em um resumo de 1 a 3 frases e atualiza o MOC principal e o MOC arquivado. Use quando o usuário pedir "arquive as subnotas de <Nome>"; também é chamado pelo lotm-tracker e pelo lotm-promoter.
+description: Arquiva em lote as subnotas ativas de um personagem MOC e o histórico de qualquer nota com a seção Evolução narrativa. No MOC, move as mais antigas para archived/, mantendo as recentes, condensa cada uma em 1 a 3 frases e atualiza o MOC principal e o arquivado. No modo history, move os parágrafos antigos para <Nome> (Histórico).md. Use quando o usuário pedir "arquive as subnotas de <Nome>"; também é chamado pelo lotm-tracker e pelo lotm-promoter.
 ---
 
 # lotm-archiver
@@ -36,3 +36,15 @@ Nenhum comando Git que escreva ou altere estado, e nunca commit (`.agents/AGENTS
    O script move os arquivos para `personagens/<slug>/archived/` sem renomear, cria ou atualiza `<Nome> (Arquivado).md` (tag `personagem/moc/arquivado`, seção `## Eventos Arquivados`), deixa só as subnotas ativas em `## Fases da Narrativa` e garante o link `[[<Nome> (Arquivado)|Ver Eventos Arquivados]]` ao final.
 
 4. **Verificar:** rode `.agents/scripts/validate.sh --brief` até sair "vault limpo" (quando chamado pelo tracker, a validação dele cobre). Links `[[Subnota]]` de outras notas continuam válidos, porque o Obsidian resolve pelo nome do arquivo.
+
+## Modo histórico (notas com a seção Evolução narrativa)
+
+Para organização, local, lore ou outra nota com histórico cronológico, sem MOC de personagem:
+
+```bash
+.agents/scripts/archive-notes.sh history "<caminho da nota>" [--keep 2]
+```
+
+O script valida (nota existe; tem `## Evolução narrativa`; não é personagem/índice/subnota/histórico; sem H3 na Evolução) e move os parágrafos antigos para `<Nome> (Histórico).md` (tag `meta/historico`), mantendo os **2 últimos** na principal e deixando `> Histórico completo: [[...]]`. Se não houver o que mover: `nada a mover`. O histórico é cold storage: não resumir e não ler no capítulo; o `validate` checa o par principal↔histórico.
+
+Para `organizacoes/Clube de Tarô.md` e `organizacoes/Falcões Noturnos.md`, use este modo; o `lotm-splitter` não se aplica a nota com Evolução.

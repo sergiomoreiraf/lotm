@@ -54,12 +54,14 @@ meta = {}
 from _vault import count_paragraphs
 for rel, base, body in iter_notes(vault):
     partes = rel.split(os.sep)
-    if partes[0] == "resumos" or (partes[0] == "personagens" and len(partes) > 2):
+    if partes[0] == "resumos" or (partes[0] == "personagens" and len(partes) > 2) or (partes[0] == "lore" and len(partes) > 2):
         continue
     if rel in {"misterios.md", "progresso.md", "README.md"}:
         continue
     fr = front_of(body)
     tags = parse_list(fr, "tags")
+    if "meta/subnota" in tags or "meta/historico" in tags:
+        continue
     meta[rel] = (tags, count_paragraphs(body), base)
     nomes = [(base, None)] + [(a, a) for a in parse_list(fr, "aliases")]
     for nome, alias in nomes:

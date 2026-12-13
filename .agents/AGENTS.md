@@ -11,7 +11,7 @@ Como uma IA interage com este cofre do **Obsidian**. Formatação de notas: `.ag
 
 ## 2. Protocolo de Interação
 
-*Skills com fluxo próprio* (`lotm-tracker`, `lotm-promoter`, `lotm-archiver`) executam o fluxo definido no respectivo `SKILL.md`, sem etapa prévia de aprovação.
+*Skills com fluxo próprio* (`lotm-tracker`, `lotm-promoter`, `lotm-archiver`, `lotm-splitter`) executam o fluxo definido no respectivo `SKILL.md`, sem etapa prévia de aprovação.
 
 Em alterações diretas ou manuais no cofre:
 
@@ -30,7 +30,7 @@ Em alterações diretas ou manuais no cofre:
 > Se um fluxo pedir commit, ignore a etapa e informe ao final que as alterações estão gravadas mas **não** commitadas, propondo o comando para o usuário rodar.
 
 - **Mover arquivos:** use `mv` do shell, nunca `git mv`.
-- **Remoção de informação:** não remova conteúdo existente sem propor e justificar antes. Exceção: a reescrita prevista por uma skill (o promoter remove `## Evolução narrativa` ao migrar para subnotas; o tracker faz merge nas notas e remove de `misterios.md` as perguntas respondidas; o archiver move subnotas para `archived/`).
+- **Remoção de informação:** não remova conteúdo existente sem propor e justificar antes. Exceção: a reescrita prevista por uma skill (o promoter remove `## Evolução narrativa` ao migrar para subnotas; o tracker faz merge nas notas e remove de `misterios.md` as perguntas respondidas; o archiver move subnotas para `archived/` e o histórico para `<Nome> (Histórico)`; o splitter move as seções H2 para subnotas).
 
 ## 4. Tom de Voz
 
