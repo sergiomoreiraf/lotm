@@ -2,7 +2,7 @@ workspace.json
 .prompt*.md
 .obsidian/workspace.json
 
-# Artefatos transitórios do tracker/promoter (cache do capítulo, backups)
+# Cache transitório do capítulo (o tracker apaga ao final)
 .agents/tmp/
 
 # Bytecode Python gerado pelos scripts que importam _vault.py

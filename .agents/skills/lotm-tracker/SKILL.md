@@ -84,12 +84,12 @@ Escreva cada nota **uma vez**, direto no destino:
 1. Notas novas: `new-note.sh`, depois preencha.
 2. Notas existentes: merge respeitando `entity-rules/`.
    - Personagem MOC: o conteúdo novo vai para a **última** subnota listada em `## Fases da Narrativa`. Antes de anexar, `check-size.sh "<subnota>"`; exit 1 obriga a criar a próxima com `new-note.sh personagem-subnota` e substituir a mini-descrição `{{ }}` da linha criada no MOC.
-   - Personagem de nota única: antes de anexar, `check-size.sh "<Nome>"`; exit 1 obriga a estruturar `## Evolução narrativa` em H3 por fases (não crie subnota). Se o `read-note` avisou que a nota passou do teto de palavras, condense a `## Evolução narrativa` no merge (fatos de estado, sem rotina) antes de anexar.
+   - Personagem de nota única: antes de anexar, `check-size.sh "<Nome>"`; exit 1 obriga a estruturar `## Evolução narrativa` em H3 por fases (não crie subnota). Se o `read-note` avisou que a nota passou do teto de palavras, **não condense durante o capítulo**: apenas registre o aviso para a manutenção.
 3. Se a nota existente não tem uma seção estrutural do tipo (ex: `## Estrutura e Hierarquia` em organização) e há dados aplicáveis, crie-a.
 4. `misterios.md`, conforme a etapa 4.
 5. `diario_de_roselle.md`, se houver páginas novas. Leia só as últimas ~15 linhas para seguir a ordem e o formato.
 6. `locais/moc-geopolitica.md` e `historia/linha_do_tempo.md`, quando houver localidade, era ou evento novo. Leia o arquivo e insira na posição correta, sem alterar nem duplicar entradas existentes.
-7. Resumo: `new-note.sh resumo <n>`, com sumário de 2-3 parágrafos e links `[[Nota]]`/`[[Nota|Alias]]` para tudo o que foi criado ou alterado.
+7. Resumo: `new-note.sh resumo <n>`, com sumário de 2-3 blocos narrativos (um momento por parágrafo) e links `[[Nota]]`/`[[Nota|Alias]]` para tudo o que foi criado ou alterado.
 8. `set-progress.sh <n>`.
 
 ### 6. Arquivamento

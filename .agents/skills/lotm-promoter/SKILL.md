@@ -24,7 +24,7 @@ Nenhum comando Git que escreva ou altere estado, e nunca commit (`.agents/AGENTS
 
 1. **Ler** a nota inteira (`read-note.sh "<Nome>" --full`), incluindo `## Evolução narrativa` e as subseções H3.
 2. **Dividir em fases.** Use os H3 existentes como fases. Sem H3, proponha fases lógicas pelos eventos; o usuário ajusta depois. Cada fase deve caber no teto de `limits.sh` (5 parágrafos); `check-size.sh` com exit 1 em 5 parágrafos significa "cheia" (só não anexe mais), não inválida. Divida apenas o que passar de 5.
-3. **Backup antes da reescrita (obrigatório):** `.agents/scripts/backup-note.sh "personagens/<Nome>.md"`. Guarde o caminho impresso; se algo falhar, restaure com `cp "<backup>" "personagens/<Nome>.md"`.
+3. **Git antes da reescrita:** confirme que a nota está no Git (`git status --short -- "personagens/<Nome>.md"` vazio; se houver alteração, peça ao usuário para commitar ou deixar staged). Não há backup manual: o histórico é o Git e a reversão é do humano (`git restore`).
 4. **Reescrever a nota principal como MOC** (mesmo nome de arquivo), antes de criar as subnotas:
    - Tag `personagem/moc` no lugar de `personagem`; preserve `aliases` e o parágrafo introdutório.
    - Remova `## Evolução narrativa` (o conteúdo migra para as subnotas; remoção prevista por esta skill), mas guarde o texto desta sessão.
@@ -49,4 +49,4 @@ Rode `.agents/scripts/validate.sh --brief` até sair "vault limpo" (cobre links 
 - A narrativa original foi distribuída sem perda relevante.
 - Os links do MOC não têm caminho de pasta e cada subnota existe fisicamente.
 - Aliases e descrição introdutória foram preservados.
-- Se algo falhou no meio, restaure o backup (`cp "<backup>" "personagens/<Nome>.md"`) antes de reportar. O backup fica em `.agents/tmp/backups/` (ignorado) e pode ser apagado quando não precisar mais.
+- Se algo falhou no meio, peça ao usuário para restaurar do Git (`git restore -- "personagens/<Nome>.md"`) antes de reportar; não execute Git de escrita.

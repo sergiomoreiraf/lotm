@@ -45,6 +45,8 @@ SKIP_DIRS = {".git", ".obsidian", ".agents"}
 MAX_SUB = int(os.environ["LOTM_MAX_SUBNOTA"])
 MAX_UNICA = int(os.environ["LOTM_MAX_NOTA_UNICA"])
 MAX_PAL = int(os.environ["LOTM_MAX_PALAVRAS"])
+MAX_PAL_REF = int(os.environ["LOTM_MAX_PALAVRAS_REFERENCIA"])
+TIPOS_REF = set(os.environ["LOTM_TIPOS_REFERENCIA"].split())
 # Notas de controle cujo H1 difere legitimamente do nome do arquivo.
 H1_EXEMPT = {
     "resumos",
@@ -474,6 +476,13 @@ EXEMPT_WORDS = {
 }
 
 
+def teto_palavras(texto):
+    for tag in parse_tags(parse_frontmatter(texto)):
+        if tag.split("/")[0] in TIPOS_REF:
+            return MAX_PAL_REF
+    return MAX_PAL
+
+
 def isento_palavras(path, texto, partes):
     if partes[-1] in EXEMPT_WORDS or "archived" in partes:
         return True
@@ -488,8 +497,9 @@ for path in files:
     texto = read(path)
     r = rel(path)
     partes = r.split(os.sep)
-    if not isento_palavras(path, texto, partes) and len(texto.split()) > MAX_PAL:
-        long_notes.append((len(texto.split()), r))
+    teto = teto_palavras(texto)
+    if not isento_palavras(path, texto, partes) and len(texto.split()) > teto:
+        long_notes.append((len(texto.split()), teto, r))
     if len(partes) == 2 and partes[0] == "personagens" and not is_moc(texto):
         n = evo_paragraphs(texto)
         if n > MAX_UNICA and not has_h3(texto):
@@ -646,9 +656,9 @@ warn(
     lambda r: f"{r[0]:2} parágrafos  {r[1]}",
 )
 warn(
-    f"Notas acima de {MAX_PAL} palavras (condensar/dividir)",
+    f"Notas acima do teto de palavras ({MAX_PAL} padrão / {MAX_PAL_REF} referência)",
     sorted(long_notes, reverse=True),
-    lambda r: f"{r[0]:4} palavras  {r[1]}",
+    lambda r: f"{r[0]:4} palavras (teto {r[1]})  {r[2]}",
 )
 section(
     "Nomes de arquivo/pasta com caracteres proibidos (\\ : * ? \" < > | # ^ [ ])",

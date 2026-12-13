@@ -9,8 +9,12 @@ export LOTM_MAX_SUBNOTA=5
 # Personagem de nota única: acima deste número de parágrafos, exige H3 por fase.
 export LOTM_MAX_NOTA_UNICA=4
 
-# Aviso de nota longa (palavras), exceto notas-mestras e MOCs.
+# Teto de palavras: 800 para nota padrão; 1.200 para nota de referência
+# (organizacao, lore, local, deus, caminho), que deve ter um índice/H2 curto.
+# Exceto notas-mestras, MOCs e índices arquivados.
 export LOTM_MAX_PALAVRAS=800
+export LOTM_MAX_PALAVRAS_REFERENCIA=1200
+export LOTM_TIPOS_REFERENCIA="organizacao lore local deus caminho"
 
 # Arquivamento automático: um MOC com mais subnotas ativas que o valor de
 # LOTM_ARQUIVAR_ACIMA é arquivado, mantendo as LOTM_MANTER_ATIVAS mais recentes.

@@ -40,6 +40,17 @@ def parse_list(front, key):
     return [i for i in items if i]
 
 
+def teto_palavras(text):
+    """Teto de palavras do tipo: 800 padrão; 1.200 para nota de referência."""
+    padrao = int(os.environ["LOTM_MAX_PALAVRAS"])
+    referencia = int(os.environ["LOTM_MAX_PALAVRAS_REFERENCIA"])
+    tipos = set(os.environ["LOTM_TIPOS_REFERENCIA"].split())
+    for tag in parse_list(front_of(text), "tags"):
+        if tag.split("/")[0] in tipos:
+            return referencia
+    return padrao
+
+
 def evo_blocks(text):
     """Retorna (início, fim, blocos) do corpo de `## Evolução narrativa`, ou None."""
     m = re.search(r"^## Evolução narrativa[ \t]*\n", text, re.M)

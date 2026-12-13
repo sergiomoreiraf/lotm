@@ -28,6 +28,7 @@ aliases:
 ## Texto
 
 - **Espaçamento:** uma linha em branco entre blocos (parágrafos, listas, tabelas, callouts, code blocks, imagens).
+- **Parágrafos:** um momento narrativo por parágrafo, separado por uma linha em branco. Evite blocos longos (guia: até ~4 frases ou ~80 palavras); se o parágrafo misturar dois eventos, decisões ou revelações distintas, separe. Vale para toda nota, inclusive resumos e condensações.
 - **Negrito:** só na primeira menção de um conceito-chave ou em rótulos de metadados (`- **Chave:** Valor`). Máximo de 3 por seção H2 (rótulos não contam). Proibido para ênfase em palavras comuns.
 - **Itálico:** ênfase metalinguística ou observações da revisão. Máximo de 2 por nota.
 - **Negrito+itálico juntos:** proibido.
@@ -38,6 +39,6 @@ aliases:
 ## Brevidade
 
 - H2 acima de ~300 palavras: subdividir (H3) ou extrair para notas filhas.
-- Nota acima do teto de palavras (`limits.sh`): o `validate.sh` emite AVISO (não bloqueia). Trate no merge: condense `## Evolução narrativa` (fatos de estado, sem rotina) e, se a nota não tiver Evolução, avalie dividir por H2 em notas filhas. O `read-note` avisa e corta a Evolução longa.
+- Teto de palavras: **800** para nota padrão; **1.200** para nota de referência (`organizacao`, `lore`, `local`, `deus`, `caminho`), que deve ter um índice/H2 curto. Acima do teto, o `validate.sh` emite AVISO (não bloqueia). O tracker **só registra**; a condensação é feita na manutenção, pelo protocolo em `.agents/condensacao.md`. O `read-note` avisa e corta a Evolução longa.
 - Isentas do teto de palavras: notas-mestras (`misterios.md`, `diario_de_roselle.md`, `historia/linha_do_tempo.md`), MOCs (`personagem/moc`, `moc-geopolitica.md`) e índices arquivados (`personagem/moc/arquivado`).
 - Limites de parágrafos de personagem: `entity-rules/personagem.md`. Se der para dizer em menos palavras, use menos.

@@ -37,12 +37,11 @@ PYTHONPATH="$SCRIPT_DIR" python3 - "$VAULT" "$TERM_" "$MODE" "$TAIL" <<'PY'
 import os
 import sys
 
-from _vault import count_paragraphs, evo_blocks, evo_words, is_heading, read, resolve
+from _vault import count_paragraphs, evo_blocks, evo_words, is_heading, read, resolve, teto_palavras
 
 vault, term, mode, tail = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4])
 LIMIAR = int(os.environ["LOTM_LEITURA_LIMIAR"])
 LIMIAR_PAL = int(os.environ["LOTM_LEITURA_PALAVRAS"])
-MAX_PAL = int(os.environ["LOTM_MAX_PALAVRAS"])
 
 hits = resolve(vault, term)
 if not hits:
@@ -59,11 +58,12 @@ text = read(os.path.join(vault, rel))
 n = count_paragraphs(text)
 palavras = evo_words(text)
 total = len(text.split())
+TETO = teto_palavras(text)
 print(f"<!-- {rel} -->")
-if total > MAX_PAL:
+if total > TETO:
     print(
-        f"[aviso: nota com {total} palavras (teto {MAX_PAL}, limits.sh); "
-        "condense ou divida no merge]"
+        f"[aviso: nota com {total} palavras (teto {TETO}, limits.sh); "
+        "registre para a manutenção (não condensar no capítulo)]"
     )
 if mode == "--full" or n is None:
     print(text.rstrip("\n"))

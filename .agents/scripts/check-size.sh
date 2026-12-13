@@ -10,7 +10,8 @@
 #
 # Na auditoria, o código de saída é 1 se houver violação estrutural (subnota
 # ativa acima do teto ou nota da raiz acima do limite sem H3). Notas acima do
-# teto de palavras (LOTM_MAX_PALAVRAS) são AVISO e não mudam o código de saída.
+# teto de palavras (LOTM_MAX_PALAVRAS padrão / LOTM_MAX_PALAVRAS_REFERENCIA para
+# os tipos de referência) são AVISO e não mudam o código de saída.
 # Na checagem de uma nota, o código é 1 quando a subnota já está no teto
 # (LOTM_MAX_SUBNOTA) ou quando a nota única passou de LOTM_MAX_NOTA_UNICA sem H3:
 # o próximo parágrafo vai para uma nota nova ou a nota precisa de H3.
@@ -34,6 +35,8 @@ SKIP_DIRS = {".git", ".obsidian", ".agents"}
 MAX_SUB = int(os.environ["LOTM_MAX_SUBNOTA"])
 MAX_UNICA = int(os.environ["LOTM_MAX_NOTA_UNICA"])
 MAX_PAL = int(os.environ["LOTM_MAX_PALAVRAS"])
+MAX_PAL_REF = int(os.environ["LOTM_MAX_PALAVRAS_REFERENCIA"])
+TIPOS_REF = set(os.environ["LOTM_TIPOS_REFERENCIA"].split())
 
 
 def norm(text):
@@ -64,6 +67,22 @@ def tem_h3(texto):
 def is_moc(texto):
     front = texto.split("---", 2)[1] if texto.startswith("---") else ""
     return "personagem/moc" in front
+
+
+def front_tags(texto):
+    front = texto.split("---", 2)[1] if texto.startswith("---") else ""
+    tags = re.findall(r"^\s+-\s+([^\s#]+)", front, re.M)
+    m = re.search(r"^tags:[ \t]*\[(.*?)\]", front, re.M)
+    if m:
+        tags += [x.strip().strip("\"'") for x in m.group(1).split(",")]
+    return tags
+
+
+def teto_palavras(texto):
+    for tag in front_tags(texto):
+        if tag.split("/")[0] in TIPOS_REF:
+            return MAX_PAL_REF
+    return MAX_PAL
 
 
 def arquivos():
@@ -148,8 +167,9 @@ for path in arquivos():
     r = rel(path)
     partes = r.split(os.sep)
     palavras = len(texto.split())
-    if not isento_palavras(texto, partes) and palavras > MAX_PAL:
-        longas.append((palavras, r))
+    teto = teto_palavras(texto)
+    if not isento_palavras(texto, partes) and palavras > teto:
+        longas.append((palavras, teto, r))
     n = paragrafos(texto)
     if n is None:
         continue
@@ -177,9 +197,12 @@ else:
     print("  ok   Notas da raiz dentro do limite estrutural")
 
 if longas:
-    print(f"  AVISO Notas acima de {MAX_PAL} palavras (condensar/dividir): {len(longas)}")
-    for n, r in sorted(longas, reverse=True):
-        print(f"         {n:4} palavras  {r}")
+    print(
+        f"  AVISO Notas acima do teto de palavras "
+        f"({MAX_PAL} padrão / {MAX_PAL_REF} referência): {len(longas)}"
+    )
+    for n, teto, r in sorted(longas, reverse=True):
+        print(f"         {n:4} palavras (teto {teto})  {r}")
 
 print()
 if subnotas or raizes:
@@ -187,7 +210,7 @@ if subnotas or raizes:
     sys.exit(1)
 if longas:
     print(
-        f"RESULTADO: estrutura ok; {len(longas)} nota(s) acima de {MAX_PAL} palavras "
+        f"RESULTADO: estrutura ok; {len(longas)} nota(s) acima do teto de palavras "
         "(aviso, não bloqueia)."
     )
     sys.exit(0)

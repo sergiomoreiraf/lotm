@@ -30,9 +30,9 @@ Toda alteração no cofre termina com a checagem determinística:
 bash .agents/scripts/validate.sh --brief
 ```
 
-O script é a fonte de verdade sobre links fantasmas, nomes duplicados, aliases repetidos ou que colidem com nome de nota, tags fora da taxonomia, placeholders `{{ }}` residuais, seções vazias, lacunas de resumo e avisos de tamanho. **ERRO bloqueia; AVISO não bloqueia** — tamanho de nota, seção vazia e órfão arquivado aparecem no relatório, mas o resultado continua `vault limpo`. Apoios em `.agents/scripts/`: `limits.sh` (limites de tamanho, fonte única), `check-name.sh`, `check-size.sh` (auditoria estrutural), `find-note.sh`, `read-note.sh` (leitura com corte e aviso de nota grande), `chapter-entities.sh` (cruza um capítulo com o cofre), `backup-note.sh` (backup do promoter), `slug.sh`, `tags.sh`, `mist-grep.sh`, `set-progress.sh` e `archive-notes.sh`.
+O script é a fonte de verdade sobre links fantasmas, nomes duplicados, aliases repetidos ou que colidem com nome de nota, tags fora da taxonomia, placeholders `{{ }}` residuais, seções vazias, lacunas de resumo e avisos de tamanho (800 palavras padrão; 1.200 para nota de referência). **ERRO bloqueia; AVISO não bloqueia** — tamanho de nota, seção vazia e órfão arquivado aparecem no relatório, mas o resultado continua `vault limpo`. A condensação de nota acima do teto é uma tarefa de manutenção (manual), nunca do processamento de capítulo. Apoios em `.agents/scripts/`: `limits.sh` (limites de tamanho, fonte única), `check-name.sh`, `check-size.sh` (auditoria estrutural), `find-note.sh`, `read-note.sh` (leitura com corte e aviso de nota grande), `chapter-entities.sh` (cruza um capítulo com o cofre), `slug.sh`, `tags.sh`, `mist-grep.sh`, `set-progress.sh` e `archive-notes.sh`.
 
-Cache do capítulo e backups ficam em `.agents/tmp/` (ignorado pelo Git). O tracker apaga o cache do capítulo ao final; os backups do promoter podem ser removidos quando não forem mais necessários.
+O cache do capítulo fica em `.agents/tmp/` (ignorado pelo Git); o tracker o apaga ao final. O histórico de alterações é o Git: para revisar ou reverter uma poda, use `git diff`/`git restore` — o commit é do humano. O protocolo de condensação (uso exclusivo da manutenção, nunca do capítulo) fica em `.agents/condensacao.md`.
 
 ## 🤖 Automações Assistidas (`.agents/`)
 
@@ -42,7 +42,7 @@ A IA nunca escreve no repositório Git (sem commit, stash, reset e afins). Coman
 
 1. **lotm-tracker:** processa um capítulo por vez, em sessão limpa, e atualiza a lore de forma incremental. A regra anti-spoiler (Tabula Rasa) vive na própria skill. Exemplos nas skills e referências usam fatos históricos reais, de propósito; novos exemplos devem seguir isso, nunca a obra. Ao fim, apaga o cache do capítulo (`.agents/tmp/cache`), aciona o archiver nos MOCs que acumulam subnotas ativas (limites em `.agents/scripts/limits.sh`) e valida o cofre. O texto do capítulo vem de `fetch-chapter.sh`, acoplado ao domínio centralnovel.com; se o site mudar, revise o script.
     - _Comando:_ `"gere o resumo para o próximo capítulo"`
-2. **lotm-promoter:** promove uma nota única de personagem (tag `#personagem`) para MOC (tag `#personagem/moc`), segmentando o histórico em subnotas atômicas. Faz backup da nota em `.agents/tmp/backups/` antes da reescrita e aciona o arquivador ao final.
+2. **lotm-promoter:** promove uma nota única de personagem (tag `#personagem`) para MOC (tag `#personagem/moc`), segmentando o histórico em subnotas atômicas. Exige a nota no Git (a reversão é `git restore`, feita pelo humano) e aciona o arquivador ao final.
     - _Comando:_ `"promova o personagem <Nome>"`
 3. **lotm-archiver:** arquiva subnotas ativas de um MOC de personagem, movendo as mais antigas para `archived/` e condensando os resumos no MOC arquivado. A parte mecânica roda em `archive-notes.sh`.
     - _Comando:_ `"arquive as subnotas de <Nome>"`
