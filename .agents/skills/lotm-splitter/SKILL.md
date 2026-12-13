@@ -30,7 +30,7 @@ Nenhum comando Git que escreva ou altere estado, e nunca commit (`.agents/AGENTS
 1. **Ler** a nota inteira (`read-note.sh "<Nome>" --full`).
 2. **Planejar**:
    - Uma subnota por H2. Título = H2; se for genérico (ex.: "Funcionamento"), prefixe com o assunto (ex.: "Funcionamento da <Nota>").
-   - Cada linha do índice descreve o **escopo/operação** da subnota (o que muda ali), com a primeira cláusula distinta; não repita o mesmo nome próprio nas linhas vizinhas.
+   - Cada linha do índice segue `formatting.md` §Índices temáticos: escopo/operação distinto, sem repetir nome próprio nas linhas vizinhas.
    - Pasta: `slug.sh "<Título da nota>"`; subnotas em `<tipo>/<slug>/`.
    - Verifique colisões de nome; sufixe com o assunto se necessário.
 3. **Criar a pasta e as subnotas**:
@@ -53,7 +53,6 @@ Nenhum comando Git que escreva ou altere estado, e nunca commit (`.agents/AGENTS
 
 - **Sem perda:** o splitter não resume; se o conteúdo precisa encurtar, é o `summarizer` (com autorização), depois.
 - **Parágrafos:** o splitter não reescreve; se um parágrafo longo já existia, ele fica. A manutenção/`summarizer` pode quebrá-lo depois.
-- **Título/escopo:** o primeiro bloco de cada linha do índice é o discriminador; a intro da subnota repete o escopo.
 - **Tags:** índice `tipo` + `meta/moc`; subnotas `tipo` + `meta/subnota`. `meta/subnota` é exclusiva.
 - **Navegação:** o tracker chega ao índice (`meta/moc`) e segue o link; a subnota não é entidade independente.
 - **Validação de pasta:** a pasta é `<tipo>/<slug>/`; o índice fica em `<tipo>/<Título>.md`. O `validate.sh` acusa pasta sem índice, subnota sem tag e subnota fora do índice.

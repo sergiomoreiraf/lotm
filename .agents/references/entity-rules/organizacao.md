@@ -4,5 +4,5 @@
 - **Matriz × divisão:** fatos da instituição-mãe (hierarquia do clero, política de poções, artefatos, caminhos) pertencem à matriz; a divisão registra só o que é próprio dela.
 - **Caminhos controlados:** bullet em `Funcionamento e Regras`, sem seção própria.
 - **Famílias e dinastias:** eixo de visibilidade (`organizacao/oficial` para casas públicas, `organizacao/secreta` para linhagens ocultas). Não há tag de família.
-- **Tag `regiao/...`:** conforme `tags.md`.
+- **Tag `regiao/...`:** conforme `.agents/references/tags.md`.
 - **Afiliação:** tags de organização só entram se o texto afirmou a afiliação.

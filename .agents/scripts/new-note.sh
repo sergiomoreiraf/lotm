@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # new-note.sh — Cria uma nota já no formato canônico (frontmatter + esqueleto),
-# a partir do template da skill, roteada para a pasta correta, e imprime o
+# a partir do template compartilhado, roteada para a pasta correta, e imprime o
 # esqueleto criado (o agente não precisa reler o arquivo nem ler templates).
 #
 # Trechos {{entre chaves duplas}} são instruções a substituir; validate.sh
@@ -24,10 +24,9 @@
 set -uo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-SKILL_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
-SHARED="$SCRIPT_DIR/../../../scripts"
-VAULT="${LOTM_VAULT:-$(cd "$SCRIPT_DIR/../../../.." && pwd)}"
-TEMPLATES="$SKILL_DIR/references/templates"
+SHARED="$SCRIPT_DIR"
+VAULT="${LOTM_VAULT:-$(cd "$SCRIPT_DIR/../.." && pwd)}"
+TEMPLATES="$SCRIPT_DIR/../references/templates"
 
 TYPE="${1:-}"
 NAME="${2:-}"

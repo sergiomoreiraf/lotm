@@ -1,11 +1,11 @@
 ---
 name: lotm-archiver
-description: Arquiva em lote as subnotas ativas de um personagem MOC e o histórico de qualquer nota com a seção Evolução narrativa. No MOC, move as mais antigas para archived/, mantendo as recentes, condensa cada uma em 1 a 3 frases e atualiza o MOC principal e o arquivado. No modo history, move os parágrafos antigos para <Nome> (Histórico).md. Use quando o usuário pedir "arquive as subnotas de <Nome>"; também é chamado pelo lotm-tracker e pelo lotm-promoter.
+description: Arquiva em lote as subnotas ativas de um personagem MOC e o histórico de qualquer nota com a seção Evolução narrativa. No MOC, move as mais antigas para archived/, mantendo as recentes, condensa cada uma em 1 a 3 frases e atualiza o MOC principal e o arquivado. No modo history, move os parágrafos antigos para <Nome> (Histórico).md. Use quando o usuário pedir "arquive as subnotas de <Nome>"; também é chamado pelo lotm-maintenance e pelo lotm-promoter.
 ---
 
 # lotm-archiver
 
-Arquiva as subnotas ativas de um personagem em formato MOC. As **últimas N** listadas em `## Fases da Narrativa` permanecem ativas (`--keep N`, padrão 1; o tracker usa 2); as anteriores vão para `archived/`, com resumo condensado no MOC arquivado. Acionamento: manual (o usuário informa o MOC, ex: `personagens/Napoleão Bonaparte.md`), pelo `lotm-tracker` (quando `archive-notes.sh due` aponta o MOC) ou pelo `lotm-promoter`.
+Arquiva as subnotas ativas de um personagem em formato MOC. As **últimas N** listadas em `## Fases da Narrativa` permanecem ativas (`--keep N`, padrão 1; use o `--keep` do plano/`due`); as anteriores vão para `archived/`, com resumo condensado no MOC arquivado. Acionamento: manual (o usuário informa o MOC, ex: `personagens/Napoleão Bonaparte.md`), pelo `lotm-maintenance` (quando `archive-notes due` aponta o MOC) ou pelo `lotm-promoter`.
 
 A parte mecânica é feita por `.agents/scripts/archive-notes.sh`. Seu trabalho é escrever os resumos.
 
@@ -35,7 +35,7 @@ Nenhum comando Git que escreva ou altere estado, e nunca commit (`.agents/AGENTS
 
    O script move os arquivos para `personagens/<slug>/archived/` sem renomear, cria ou atualiza `<Nome> (Arquivado).md` (tag `personagem/moc/arquivado`, seção `## Eventos Arquivados`), deixa só as subnotas ativas em `## Fases da Narrativa` e garante o link `[[<Nome> (Arquivado)|Ver Eventos Arquivados]]` ao final.
 
-4. **Verificar:** rode `.agents/scripts/validate.sh --brief` até sair "vault limpo" (quando chamado pelo tracker, a validação dele cobre). Links `[[Subnota]]` de outras notas continuam válidos, porque o Obsidian resolve pelo nome do arquivo.
+4. **Verificar:** rode `.agents/scripts/validate.sh --brief` até sair "vault limpo" (quando chamado pela manutenção/promoter, a validação delas cobre). Links `[[Subnota]]` de outras notas continuam válidos, porque o Obsidian resolve pelo nome do arquivo.
 
 ## Modo histórico (notas com a seção Evolução narrativa)
 

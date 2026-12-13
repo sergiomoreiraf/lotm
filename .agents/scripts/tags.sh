@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# tags.sh — Consulta pontual à taxonomia de tags (references/tags.md do tracker).
+# tags.sh — Consulta pontual à taxonomia de tags (references/tags.md).
 #
 # Uso:
 #   tags.sh              # lista só os nomes das tags
@@ -7,7 +7,7 @@
 # Código: 0 = ok, 1 = prefixo sem resultado, 2 = erro.
 set -uo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-DOC="$SCRIPT_DIR/../skills/lotm-tracker/references/tags.md"
+DOC="$SCRIPT_DIR/../references/tags.md"
 [ -f "$DOC" ] || { echo "tags.md ausente: $DOC" >&2; exit 2; }
 
 python3 - "$DOC" "${1:-}" <<'PY'

@@ -7,7 +7,7 @@ description: Promove manualmente um personagem de nota única (tag personagem) p
 
 Converte um personagem em **nota única** (`#personagem`, narrativa inteira em `## Evolução narrativa`) para o **formato MOC** (`#personagem/moc`, pasta própria, subnotas atômicas). Acionamento manual: o usuário informa a nota do personagem.
 
-Regras de formatação: `.agents/formatting.md` (leia antes de escrever). Regras de MOC (pasta, tags, limite de tamanho): `.agents/skills/lotm-tracker/references/entity-rules/personagem.md`, seção "Formato MOC".
+Regras de formatação: `.agents/formatting.md` (leia antes de escrever). Regras de MOC (pasta, tags, limite de tamanho): `.agents/references/entity-rules/personagem.md`, seção "Formato MOC".
 
 ## Git
 
@@ -32,7 +32,7 @@ Nenhum comando Git que escreva ou altere estado, e nunca commit (`.agents/AGENTS
 5. **Criar uma subnota por fase**, em ordem cronológica:
 
    ```bash
-   .agents/skills/lotm-tracker/scripts/new-note.sh personagem-subnota "<Título do arco>" "<Nome do personagem>" [handle]
+   .agents/scripts/new-note.sh personagem-subnota "<Título do arco>" "<Nome do personagem>" [handle]
    ```
 
    - O handle (ex: `napoleao`) só é obrigatório na primeira subnota; depois o script o infere. A tag é sempre `personagem/<handle>`.

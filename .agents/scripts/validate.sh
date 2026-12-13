@@ -181,7 +181,7 @@ for name, entries in by_name.items():
 alias_owner = {alias: (paths[0], alias) for alias, paths in alias_owners.items()}
 dup_aliases = sorted((alias, paths) for alias, paths in alias_owners.items() if len(paths) > 1)
 
-tags_doc_path = os.path.join(VAULT, ".agents", "skills", "lotm-tracker", "references", "tags.md")
+tags_doc_path = os.path.join(VAULT, ".agents", "references", "tags.md")
 doc_tags = set(re.findall(r"`#([^`]+)`", read(tags_doc_path))) if os.path.exists(tags_doc_path) else set()
 unknown_tags = []
 for tag, paths in used_tags.items():

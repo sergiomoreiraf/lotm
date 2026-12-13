@@ -40,6 +40,6 @@ aliases:
 ## Brevidade
 
 - H2 acima de ~300 palavras: subdividir (H3) ou extrair para notas filhas.
-- Teto de palavras: **800** para nota padrão; **1.200** para nota de referência (`organizacao`, `lore`, `local`, `deus`, `caminho`), que deve ter um índice/H2 curto. Acima do teto, o `validate.sh` emite AVISO (não bloqueia). O tracker **só registra**; a condensação é feita na manutenção, pelo protocolo em `.agents/condensacao.md`. O `read-note` avisa e corta a Evolução longa.
+- Teto de palavras: **800** para nota padrão; **1.200** para nota de referência (`organizacao`, `lore`, `local`, `deus`, `caminho`), que deve ter um índice/H2 curto. Acima do teto, o `validate.sh` emite AVISO (não bloqueia). O tracker **só registra**; a condensação é feita na manutenção, pelo protocolo em `.agents/skills/lotm-summarizer/references/condensacao.md`. O `read-note` avisa e corta a Evolução longa.
 - Isentas do teto de palavras: notas-mestras (`misterios.md`, `diario_de_roselle.md`, `historia/linha_do_tempo.md`), MOCs (`personagem/moc`, `moc-geopolitica.md`), índices arquivados (`personagem/moc/arquivado`) e notas de histórico (`meta/historico`).
 - Limites de parágrafos de personagem: `entity-rules/personagem.md`. Se der para dizer em menos palavras, use menos.

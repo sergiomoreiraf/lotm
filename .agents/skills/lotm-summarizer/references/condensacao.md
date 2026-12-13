@@ -1,6 +1,6 @@
 # Protocolo de Condensação (manutenção)
 
-Documento de uso exclusivo da manutenção de notas. O `lotm-tracker` **não o lê** e **não condensa** nota durante o processamento de capítulo; ele apenas registra o aviso de tamanho.
+Documento de uso da manutenção de notas. Executor: `lotm-summarizer` (manual ou chamado pela manutenção com autorização). O `lotm-tracker` **não o lê** e **não condensa** nota durante o processamento de capítulo; ele apenas registra o aviso de tamanho.
 
 ## Quando
 

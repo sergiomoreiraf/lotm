@@ -22,7 +22,7 @@ Nenhum comando Git que escreva ou altere estado, e nunca commit (`.agents/AGENTS
 
 ## Scripts
 
-Em `.agents/scripts/` (compartilhados) e `.agents/skills/lotm-tracker/scripts/`.
+Em `.agents/scripts/` (compartilhados; inclui `new-note.sh`) e `.agents/skills/lotm-tracker/scripts/` (só `fetch-chapter.sh`).
 
 | Script | Uso |
 |---|---|
@@ -36,7 +36,6 @@ Em `.agents/scripts/` (compartilhados) e `.agents/skills/lotm-tracker/scripts/`.
 | `check-name.sh "<Nome>"` | Exit 1 se o nome já existe. |
 | `tags.sh [prefixo]` | Consulta à taxonomia de tags. |
 | `set-progress.sh <n>` | Atualiza `progresso.md` (recusa pular capítulo; título vem do capítulo). |
-| `archive-notes.sh due` | Lista MOCs com subnotas ativas demais. |
 | `validate.sh --brief` | Verificação final. ERRO bloqueia; AVISO (tamanho, seção vazia, órfão arquivado) não bloqueia. |
 
 Os trechos `{{ }}` gerados por `new-note.sh` são instruções: substitua todos. `validate.sh` acusa resíduos.
@@ -62,12 +61,12 @@ Os trechos `{{ }}` gerados por `new-note.sh` são instruções: substitua todos.
 
 ### 3. Regras de conteúdo (sob demanda)
 
-Depois de saber os tipos presentes, leia em `references/entity-rules/`:
+Depois de saber os tipos presentes, leia em `.agents/references/entity-rules/`:
 
 - `comum.md`: **sempre**.
 - `personagem.md`, `local.md`, `organizacao.md`, `divindade.md`, `beyonder.md`: só dos tipos que o capítulo toca.
 
-`references/tags.md` só com dúvida de tag (use `tags.sh`). Não leia `references/templates/`: o esqueleto vem de `new-note.sh`.
+`.agents/references/tags.md` só com dúvida de tag (use `tags.sh`). Não leia `.agents/references/templates/`: o esqueleto vem de `new-note.sh`.
 
 ### 4. Mistérios
 
@@ -84,7 +83,7 @@ Depois de saber os tipos presentes, leia em `references/entity-rules/`:
 Escreva cada nota **uma vez**, direto no destino:
 
 1. Notas novas: `new-note.sh`, depois preencha.
-2. Notas existentes: merge respeitando `entity-rules/`.
+2. Notas existentes: merge respeitando `.agents/references/entity-rules/`.
    - Personagem MOC: o conteúdo novo vai para a **última** subnota listada em `## Fases da Narrativa`. Antes de anexar, `check-size.sh "<subnota>"`; exit 1 obriga a criar a próxima com `new-note.sh personagem-subnota` e substituir a mini-descrição `{{ }}` da linha criada no MOC.
    - Personagem de nota única: antes de anexar, `check-size.sh "<Nome>"`; exit 1 obriga a estruturar `## Evolução narrativa` em H3 por fases (não crie subnota). Se o `read-note` avisou que a nota passou do teto de palavras, **não condense durante o capítulo**: apenas registre o aviso para a manutenção.
 3. Se a nota existente não tem uma seção estrutural do tipo (ex: `## Estrutura e Hierarquia` em organização) e há dados aplicáveis, crie-a.
@@ -94,15 +93,11 @@ Escreva cada nota **uma vez**, direto no destino:
 7. Resumo: `new-note.sh resumo <n>`, com sumário de 2-3 blocos narrativos (um momento por parágrafo) e links `[[Nota]]`/`[[Nota|Alias]]` para tudo o que foi criado ou alterado.
 8. `set-progress.sh <n>`.
 
-### 6. Arquivamento
-
-Rode `archive-notes.sh due`. Para cada MOC listado, execute o fluxo de `.agents/skills/lotm-archiver/SKILL.md` com o `--keep` impresso, reaproveitando o que já leu nesta sessão. MOC marcado `LOTE GRANDE`: não arquive; avise ao final para o usuário rodar o archiver à parte.
-
-### 7. Validação
+### 6. Validação
 
 Rode `validate.sh --brief` e corrija os ERRO até sair `RESULTADO: vault limpo` (com ou sem avisos). Os AVISO — tamanho de nota, seção vazia, órfão arquivado — não bloqueiam, mas registre os principais na resposta. Não confie em releitura mental.
 
-### 8. Limpeza e resposta
+### 7. Limpeza e resposta
 
 1. Apague o cache do capítulo: `.agents/skills/lotm-tracker/scripts/fetch-chapter.sh --clean <n>`. O capítulo já está gravado; o cache era só de trabalho.
 2. Exiba: número e título do capítulo, e o resultado do `validate.sh` (incluindo os AVISO, se houver). O resumo já está no arquivo; não o repita.
