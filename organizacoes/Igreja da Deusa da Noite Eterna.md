@@ -22,6 +22,8 @@ Após a morte de [[Kenley]] em serviço, concede à família dele uma indenizaç
 
 A cúpula conhece a [[Lei da Indestrutibilidade das Características Beyonder]], mantém o assunto em segredo e recolhe os restos de Beyonders mortos normalmente. Diante do relato de [[Dunn Smith]], a [[Catedral da Serenidade|Santa Catedral]] ofereceu a ele a escolha entre fingir ignorância ou receber um ritual para consumir temporariamente características de mesmo caminho, deixando a responsabilidade pelo segredo a quem o expusesse.
 
+Por anos, impulsionou ativamente leis matrimoniais mais rígidas no [[Reino Loen]], impondo punição financeira e desvantagem na divisão de bens ao cônjuge que cometer adultério.
+
 ## Estrutura e Hierarquia
 
 - [[Falcões Noturnos]] — Divisão interna de execução e segurança composta por Beyonders.

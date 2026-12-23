@@ -32,3 +32,5 @@ Acompanha [[Audrey Hall]], [[Fors Wall]] e [[Xio Derecha]] na [[Reunião Secreta
 Assiste no escritório de sua residência ao pagamento de 800 libras feito por [[Audrey Hall]] a [[Xio Derecha]] e [[Fors Wall]] e sente inveja da naturalidade com que a amiga distribui dinheiro, embora o valor não lhe pese.
 
 Promete pagamento substancial a quem conseguir a fórmula de [[Seq 9 - Boticário|Boticário]] e empresta aos convidados os livros de sua biblioteca que escolhem, entre eles *História da Aristocracia do Reino de Loen*.
+
+Ao final do baile na casa do conde Wolf, é procurado por [[Audrey Hall]], que lhe pede ajuda para entrar em contato com [[Xio Derecha|Xio]] e [[Fors Wall|Fors]].

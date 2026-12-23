@@ -112,7 +112,6 @@ tags:
 - Que mensagem [[Ian]] levou ao escritório de telégrafo da Rua Bacardi?
 - Que item de grande importância envolve [[Ian]], a ponto de [[Bakerland Jean Madan|o embaixador da República Intis]] em [[Backlund]] exigir que o rapaz seja trazido vivo?
 - Quem matou [[Zreal Viktor Lee]] e lidou com seu espírito, impedindo a canalização de sua causa de morte?
-- O [[Bakerland Jean Madan|embaixador da República Intis]] é ele próprio um Beyonder, ou apenas comanda a rede de Beyonders da inteligência intis que o cerca?
 - De quem são os olhos que aparecem no reflexo do espelho do banheiro ao lado de [[Klein Moretti]]?
 - Qual Beyonder — possivelmente do [[Caminho do Vidente]] — a serviço do [[Bakerland Jean Madan|embaixador da República Intis]] manipula o verme preto como ferro que entra no quarto de [[Klein Moretti]]?
 - Quem são os demais mascarados de ferro reunidos na casa próxima ao [[Bar dos Corajosos]], além do [[Olho da Sabedoria]] e de [[Cobra Negra]]?
@@ -121,3 +120,5 @@ tags:
 - Quem é o [[Homem de Máscara Dourada]] que recruta [[Xio Derecha]] na [[Reunião Secreta de Backlund]] e a que grupo ele pertence?
 - Que relação exata tem o [[Maric|Homem de Colete Preto]] com os [[Zumbis]] que jogam pôquer na sala dos fundos do [[Bar dos Corajosos]], e por que eles se voltaram friamente contra ele após perder uma partida?
 - A longevidade de [[Nast|Nast Solomon]], com quase 160 anos, decorre de uma extensão de vida própria dos Beyonders de alta sequência?
+- Por que [[Bakerland Jean Madan]] será substituído muito em breve como embaixador da [[Império Intis|República Intis]] no [[Reino Loen]]?
+- Quem é o assistente nas sombras de [[Bakerland Jean Madan]], possivelmente de Sequência 5?

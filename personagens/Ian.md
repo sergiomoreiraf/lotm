@@ -26,3 +26,5 @@ Reconhece o cadáver mutilado de [[Zreal Viktor Lee]] no esgoto e, encerrada a m
 É acusado por [[Meursault]] de ter roubado um item importante dele, que o carrasco procura recuperar. O [[Bakerland Jean Madan|Embaixador da República Intis]], mandante de Meursault em [[Backlund]], ordena que o rapaz seja encontrado vivo e afirma que ele pode estar envolvido em um item de grande importância.
 
 A adivinhação por sonho de [[Klein Moretti|Sherlock Moriarty]] o mostra agachado diante do cadáver mutilado de [[Zreal Viktor Lee]] no esgoto, de onde arranca um dos dentes, e depois entrando num escritório de telégrafo de uma rua movimentada, na diagonal de uma entrada do [[Metrô de Backlund]]; o dente e o telegrama levam o detetive a concluir que ele e o antigo empregador tinham uma organização por trás, e não apenas uma dupla de investigadores em apuros.
+
+Após ler sobre um tiroteio violento no Beco de Tijolos Vermelhos, no Burgo Leste de [[Backlund]], próximo à Rua Bacardi, Klein suspeita que o rapaz estava escondido ali e que o confronto ocorreu entre o departamento especial militar e a equipe de inteligência da [[Império Intis|República Intis]].

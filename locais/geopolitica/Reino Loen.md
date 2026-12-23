@@ -17,3 +17,5 @@ O Reino Loen é uma nação localizada no [[Continente Norte]].
 O rei e o primeiro-ministro chegam a um acordo para suspender temporariamente os planos de retaliação militar contra o [[Feysac|Império Feysac]] na costa leste do [[Império Balam]], priorizando a aprovação da reforma do funcionalismo público por concurso nas Câmaras antes de outubro.
 
 A seleção aberta de funcionários do governo por meio de exames conquista o apoio do rei e do primeiro-ministro, devendo ser aprovada pela Câmara dos Lordes e pela Câmara dos Comuns e implementada no início do ano seguinte.
+
+Devido à atuação prolongada da [[Igreja da Deusa da Noite Eterna]], possui leis matrimoniais mais radicais que [[Feysac]], [[Império Intis|Intis]] e [[Lenburg]], determinando que quem cometer adultério pague um preço financeiro e fique em absoluta desvantagem na divisão de bens.
