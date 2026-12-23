@@ -20,6 +20,7 @@ Zhou Mingrui transmigrou para o corpo de Klein Moretti, um cidadão do [[Reino L
 
 - [[A Primeira Missão e a Imagem Divina]] — Assenta a fachada de potência divina restrita e emite a primeira missão formal do clube, o assassinato do embaixador da República Intis.
 - [[O Encontro de Máscaras de Ferro]] — Teoriza sobre o Beyonder do verme e é levado por Kaspars a uma reunião de mascarados.
+- [[A Orelha do Ouvinte e a Língua Impura]] — Conclui a troca pela orelha de um Ouvinte, enfrenta a voz do Verdadeiro Criador acima da Névoa Cinza e forja o amuleto Língua Impura.
 
 ## Eventos Arquivados
 

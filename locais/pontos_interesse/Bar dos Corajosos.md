@@ -23,6 +23,7 @@ Estabelecimento situado na Rua Portão de Ferro, no distrito da Ponte de Backlun
 - A sala de pôquer é ocupada por jogadores de aura negra, identificados como [[Zumbis]], que param em silêncio quando o detetive entra no recinto.
 - [[Maric]] recebe o detetive na sala de pôquer, considera a missão de guarda-costas sem preço ao saber que o alvo tem um país por trás e o dispensa sem acordo.
 - [[Klein Moretti|Sherlock Moriarty]] encontra [[Kaspars Kalinin]] na sala de jogos, onde ele joga *Fighting Evil* e aposta em um boxeador, e paga duas libras para ser conduzido a um encontro de mascarados em uma casa próxima.
+- [[Maric]] perde uma partida de cartas para os [[Zumbis]] na sala de jogos, sai cambaleando ferido enquanto sua comitiva desaba lá dentro e ordena a [[Kaspars Kalinin]] que não deixe ninguém entrar antes do amanhecer.
 
 ## Proprietários e Frequentadores
 

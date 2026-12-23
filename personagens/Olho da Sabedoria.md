@@ -14,3 +14,5 @@ Dá testemunho do acordo em que o [[Boticário Suspeito]] contrata [[Cobra Negra
 Fecha a compra da característica Beyonder trazida por [[Klein Moretti|Sherlock Moriarty]] por 400 libras, afirmando ter ideia aproximada do que ela é e do que faz, mas cobrando pelo conhecimento.
 
 Recusa-se a apoiar o pedido do detetive por um guarda-costas contra um Beyonder de Sequência 6 ou 5, afirma que ninguém do círculo correria esse risco e recomenda que ele se desculpe com o inimigo, oferecendo as 400 libras como possível reparação.
+
+Recebe a cigarreira de ferro com a característica Beyonder de [[Seq 9 - Caçador|Caçador]] e paga 400 libras em dinheiro a [[Cobra Negra]]. Sugere em tom de brincadeira que o [[Boticário Suspeito]] faça um cruzeiro à [[Ilha Sonia]] para obter cristais de medula da [[Fonte dos Elfos]] e encerra a reunião determinando a saída individual em intervalos de três minutos.

@@ -13,6 +13,8 @@ Queixa-se de que animais selvagens roem suas ervas nos esgotos e contrata a limp
 
 Zomba do pedido de [[Klein Moretti|Sherlock Moriarty]] por um guarda-costas capaz de enfrentar um Beyonder de Sequência 6 ou 5.
 
+Diante da insistência do detetive em apostar no item de [[Cobra Negra]], pede um endereço para recolher algo de seu cadáver e recorda amigos com a mesma atitude cujos túmulos hoje visita — o que Klein interpreta como uma tentativa velada de persuadi-lo a desistir. Mais tarde, tenta sem sucesso comprar cristais de medula da [[Fonte dos Elfos]].
+
 ## Poderes e Recursos
 
 - **Remédios de cicatrização:** dois dos frascos estancam sangramentos e estimulam a cura de feridas, com resultado superior ao de uma sutura em clínica, e permanecem eficazes por seis meses.

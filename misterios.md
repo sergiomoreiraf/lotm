@@ -116,8 +116,8 @@ tags:
 - De quem são os olhos que aparecem no reflexo do espelho do banheiro ao lado de [[Klein Moretti]]?
 - Qual Beyonder — possivelmente do [[Caminho do Vidente]] — a serviço do [[Bakerland Jean Madan|embaixador da República Intis]] manipula o verme preto como ferro que entra no quarto de [[Klein Moretti]]?
 - Quem são os demais mascarados de ferro reunidos na casa próxima ao [[Bar dos Corajosos]], além do [[Olho da Sabedoria]] e de [[Cobra Negra]]?
-- O [[Cobra Negra]] é de fato membro da [[Ordem Aurora]], e o item místico que vendeu a [[Klein Moretti]] foi deixado por um [[Seq 8 - Ouvinte|Ouvinte]] que perdeu o controle?
+- O [[Cobra Negra]] é de fato membro da [[Ordem Aurora]]?
 - Quem o [[Bakerland Jean Madan|embaixador da República Intis]] enviará a [[Backlund]] ao confirmar a morte de [[Meursault]]?
 - Quem é o [[Homem de Máscara Dourada]] que recruta [[Xio Derecha]] na [[Reunião Secreta de Backlund]] e a que grupo ele pertence?
-- Que relação tem o [[Maric|Homem de Colete Preto]] com os [[Zumbis]] que jogam pôquer na sala dos fundos do [[Bar dos Corajosos]]?
+- Que relação exata tem o [[Maric|Homem de Colete Preto]] com os [[Zumbis]] que jogam pôquer na sala dos fundos do [[Bar dos Corajosos]], e por que eles se voltaram friamente contra ele após perder uma partida?
 - A longevidade de [[Nast|Nast Solomon]], com quase 160 anos, decorre de uma extensão de vida própria dos Beyonders de alta sequência?

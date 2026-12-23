@@ -12,6 +12,8 @@ Círculo informal de Beyonders que se reúne em uma casa escura a que se chega p
 
 Na noite em que [[Klein Moretti|Sherlock Moriarty]] é levado por [[Kaspars Kalinin]], o círculo negocia a limpeza dos ratos dos esgotos, uma espada de aço inscrita da [[Igreja do Eterno Sol Ardente]], um Cutelo Serrato, um Acessório da Fortuna e a característica Beyonder trazida pelo detetive.
 
+Após a conclusão da troca entre [[Klein Moretti|Sherlock Moriarty]], [[Olho da Sabedoria]] e [[Cobra Negra]] — e a busca frustrada do [[Boticário Suspeito]] por cristais de medula da [[Fonte dos Elfos]] —, a reunião se encerra com a saída escalonada dos participantes.
+
 ## Funcionamento e Regras
 
 - **Acesso:** por intermédio de um contato — o detetive chega conduzido por [[Kaspars Kalinin]], que cobra duas libras pela apresentação e lhe entrega uma máscara de ferro que cobre metade do rosto.
@@ -19,6 +21,7 @@ Na noite em que [[Klein Moretti|Sherlock Moriarty]] é levado por [[Kaspars Kali
 - **Testemunho:** os acordos são fechados diante do [[Olho da Sabedoria]], que dá testemunho, e o adiantamento é exigido na hora.
 - **Pagamento:** em libras ou em poções — a mulher encapuzada aceita 500 libras ou a poção de Sequência 8: Bárbaro pela espada que vende.
 - **Limite de força:** o círculo reúne Beyonders de baixa sequência, e pedidos que envolvem Sequência 6 ou 5 não encontram quem os aceite.
+- **Saída escalonada:** por convenção, os membros saem um a um, com intervalos de três minutos, para evitar que sejam seguidos ou roubados.
 
 ## Estrutura e Hierarquia
 

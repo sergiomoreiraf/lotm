@@ -27,4 +27,5 @@ A divindade primordial do [[Mito da Criação]], do qual toda a existência e as
 - [[Klein Moretti|O Tolo]] afirma no [[Clube de Tarô]] que prefere denominar a entidade venerada pelas seitas secretas como Criador Caído em vez de Verdadeiro Criador.
 - [[Alger Wilson|O Enforcado]] questiona no [[Clube de Tarô]] se a Residência Sagrada defendida pela [[Ordem Aurora]] corresponde à [[Terra Esquecida pelos Deuses|Terra Abandonada dos Deuses]].
 - A tradição da [[Cidade de Prata]] atribui ao seu despertar a queda do [[Ankewelt|Dragão da Imaginação]], do [[Alzuhod|Dragão do Pesadelo]] e de outros dragões famosos, seguida de 49 dias sem sol, de erupções e de marés que afogaram tudo, e a destruição posterior do [[Rei Gigante]].
+- Quando [[Klein Moretti]] realiza acima da [[Névoa Cinza]] uma adivinhação sobre a origem da orelha de um [[Seq 8 - Ouvinte|Ouvinte]], uma voz maligna, penetrante e ativa ecoa em sua mente, estoura seus vasos sanguíneos em tentáculos sinistros e faz a névoa oscilar; Klein avalia que o Verdadeiro Criador parece um pouco mais forte que o [[Eterno Sol Ardente]].
 
