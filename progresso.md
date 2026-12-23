@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of Mysteries
 
-- **Último Capítulo Processado:** Capítulo 242 - Bakerland
+- **Último Capítulo Processado:** Capítulo 243 - Capturando o Ato de Adultério

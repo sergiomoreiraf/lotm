@@ -8,7 +8,7 @@ aliases:
 
 # Luke Sammer
 
-Marido de [[Stelyn Sammer]] e morador do nº 17 da Rua Minsk, no Burgo Cherwood de [[Backlund]]. Homem corpulento de bigodes elegantes, atua como gerente na Companhia Coim, é entusiasta de máquinas e integra a [[Associação de Redução de Fuligem do Reino de Loen]].
+Marido de [[Stelyn Sammer]] e morador do nº 17 da Rua Minsk, no Burgo Cherwood de [[Backlund]]. Homem corpulento de bigodes elegantes, atua como gerente na Companhia Coim — subordinado a [[Doragu Gale]] —, é entusiasta de máquinas e integra a [[Associação de Redução de Fuligem do Reino de Loen]].
 
 ## Evolução narrativa
 

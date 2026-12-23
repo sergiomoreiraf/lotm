@@ -13,3 +13,5 @@ Acionista da Companhia Coim e amiga de [[Stelyn Sammer]], residente em [[Backlun
 ## Evolução narrativa
 
 Vai à residência de [[Klein Moretti|Sherlock Moriarty]] acompanhada por [[Stelyn Sammer]] para contratá-lo a fim de seguir seu marido e confirmar se ele possui uma amante. Promete emprestar uma câmera portátil e pagar 10 libras caso ele obtenha evidências materiais do adultério, ou 3 libras apenas pela confirmação, concordando em fornecer informações detalhadas sobre o marido e sua rotina.
+
+Informa a Klein que seu marido, [[Doragu Gale]], é o primeiro gerente da Companhia Coim e superior de [[Luke Sammer]], embora suas ações na empresa tenham vindo do pai dela e sido herdadas por Mary. Suspeita que ele tenha uma amante porque um funcionário relatou que ele deixa o escritório sozinho nas manhãs de quarta e sexta e só volta à tarde, além de sair cedo dois dias por semana e nunca voltar para casa antes das sete.

@@ -24,6 +24,7 @@ tags:
 - Qual a origem dos sussurros "Hornacis... Flegrea..." escutados por [[Klein Moretti]] ao consumir poções de [[Seq 9 - Vidente|Vidente]] e [[Seq 8 - Palhaço|Palhaço]]?
 - Por que a carta invertida d'[[Klein Moretti|O Tolo]] reaparece sistematicamente em adivinhações ligadas ao destino do [[Caderno da Família Antigonus]]?
 - Como abrir a [[Porta da Invocação]] sem materiais infundidos com espiritualidade?
+- A [[Névoa Cinza]] contém algo ligado ao [[Caminho do Vidente]], já que permitiu uma adivinhação por pêndulo que deveria ter falhado por falta de condições?
 
 ## As Coincidências e os Incidentes em Tingen
 
@@ -113,7 +114,7 @@ tags:
 - Que item de grande importância envolve [[Ian]], a ponto de [[Bakerland Jean Madan|o embaixador da República Intis]] em [[Backlund]] exigir que o rapaz seja trazido vivo?
 - Quem matou [[Zreal Viktor Lee]] e lidou com seu espírito, impedindo a canalização de sua causa de morte?
 - De quem são os olhos que aparecem no reflexo do espelho do banheiro ao lado de [[Klein Moretti]]?
-- Qual Beyonder — possivelmente do [[Caminho do Vidente]] — a serviço do [[Bakerland Jean Madan|embaixador da República Intis]] manipula o verme preto como ferro que entra no quarto de [[Klein Moretti]]?
+- Qual Beyonder do [[Caminho do Vidente]] — de Sequência Média e a serviço do [[Bakerland Jean Madan|embaixador da República Intis]] — manipula o verme preto como ferro que entra no quarto de [[Klein Moretti]]?
 - Quem são os demais mascarados de ferro reunidos na casa próxima ao [[Bar dos Corajosos]], além do [[Olho da Sabedoria]] e de [[Cobra Negra]]?
 - O [[Cobra Negra]] é de fato membro da [[Ordem Aurora]]?
 - Quem o [[Bakerland Jean Madan|embaixador da República Intis]] enviará a [[Backlund]] ao confirmar a morte de [[Meursault]]?

@@ -34,3 +34,5 @@ Assiste no escritório de sua residência ao pagamento de 800 libras feito por [
 Promete pagamento substancial a quem conseguir a fórmula de [[Seq 9 - Boticário|Boticário]] e empresta aos convidados os livros de sua biblioteca que escolhem, entre eles *História da Aristocracia do Reino de Loen*.
 
 Ao final do baile na casa do conde Wolf, é procurado por [[Audrey Hall]], que lhe pede ajuda para entrar em contato com [[Xio Derecha|Xio]] e [[Fors Wall|Fors]].
+
+Vigia a porta de seu escritório enquanto [[Audrey Hall]] se reúne com [[Xio Derecha|Xio]] e [[Fors Wall|Fors]] para lhes passar uma missão.
