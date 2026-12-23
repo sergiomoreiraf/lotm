@@ -26,3 +26,5 @@ Reage sem surpresa à recusa de [[Maric]], supondo primeiro que o preço pedido 
 Na noite combinada, cobra duas libras, entrega-lhe uma máscara de ferro que cobre metade do rosto, conduz o detetive pela cozinha e pelo beco até uma casa escura e bate à porta ritmicamente.
 
 Demonstra alívio quando [[Klein Moretti|Sherlock Moriarty]] retorna da reunião, diz não saber quando haverá outra (talvez em alguns dias) e avisa que insistir com [[Maric]] apenas o irritará. Mais tarde, vê Maric sair cambaleando da sala de jogos e ouve sua ordem rouca para não deixar ninguém entrar antes do amanhecer.
+
+Em nova visita de [[Klein Moretti|Sherlock Moriarty]] ao [[Bar dos Corajosos]], avisa o detetive de que [[Maric]] está procurando por ele.

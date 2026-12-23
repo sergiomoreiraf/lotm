@@ -123,3 +123,4 @@ tags:
 - A longevidade de [[Nast|Nast Solomon]], com quase 160 anos, decorre de uma extensão de vida própria dos Beyonders de alta sequência?
 - Por que [[Bakerland Jean Madan]] será substituído muito em breve como embaixador da [[Império Intis|República Intis]] no [[Reino Loen]]?
 - Quem é o assistente nas sombras de [[Bakerland Jean Madan]], possivelmente de Sequência 5?
+- Por que a amiga Beyonder de [[Maric]] só aceitou a comissão de proteção de [[Klein Moretti]] depois que ele forjou o amuleto [[Língua Impura]]?
