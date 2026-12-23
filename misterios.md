@@ -86,6 +86,7 @@ tags:
 - Qual a verdadeira natureza do líquido dourado purificador extraído do [[Artefato Selado 3-0782|Emblema Sagrado do Sol Mutante]]?
 - Quem era o homem de túnica branca tombado em sacrifício diante do altar?
 - Qual dos caminhos candidatos — [[Caminho do Árbitro|Árbitro]], [[Caminho do Imperador das Trevas|Imperador das Trevas]], [[Caminho do Caçador|Caçador]], [[Caminho do Criminoso|Criminoso]] ou [[Caminho do Prisioneiro|Prisioneiro]] — é o caminho correlato ao da [[Seita Demoníaca]]?
+- Os caminhos de [[Seq 4 - Sem Sombra|Sem Sombra]], [[Sepultador Cataclísmico]], [[Profeta]] e [[Manipulador]] são todos [[Sequência Semelhante|intercambiáveis]] com o [[Caminho do Suplicante de Segredos]] em Alta Sequência, e a qual caminho pertence [[Manipulador]]?
 
 ## Itens e Artefatos
 

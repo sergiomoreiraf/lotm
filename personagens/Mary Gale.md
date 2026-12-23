@@ -17,3 +17,5 @@ Vai à residência de [[Klein Moretti|Sherlock Moriarty]] acompanhada por [[Stel
 Informa a Klein que seu marido, [[Doragu Gale]], é o primeiro gerente da Companhia Coim e superior de [[Luke Sammer]], embora suas ações na empresa tenham vindo do pai dela e sido herdadas por Mary. Suspeita que ele tenha uma amante porque um funcionário relatou que ele deixa o escritório sozinho nas manhãs de quarta e sexta e só volta à tarde, além de sair cedo dois dias por semana e nunca voltar para casa antes das sete.
 
 Em novo encontro na casa de [[Stelyn Sammer]], recebe de [[Klein Moretti|Sherlock Moriarty]] a fotografia de [[Erica Taylor]] deixando o [[Clube Quelaag]] meia hora após o marido. Exige provas materiais de intimidade e se oferece para conseguir duas indicações de membros e pagar as taxas iniciais de associação de Klein no clube, pedindo que ele se cadastre como detetive famoso.
+
+Na tarde de quinta-feira, leva [[Klein Moretti|Sherlock Moriarty]] até o [[Clube Quelaag]], apresenta-o aos membros [[Aaron Ceres]] e [[Talim Dumont]] e relata a origem nobre empobrecida de Talim.

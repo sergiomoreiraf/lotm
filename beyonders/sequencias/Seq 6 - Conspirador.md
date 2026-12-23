@@ -3,6 +3,7 @@ tags:
   - caminho/sequencia
 aliases:
   - Conspirador
+  - Conspiracionista
 ---
 
 # Seq 6 - Conspirador

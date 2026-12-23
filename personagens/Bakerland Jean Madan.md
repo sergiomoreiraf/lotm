@@ -36,3 +36,5 @@ Ainda segundo Kance, Bakerland é habilidoso em intrigas e cometeu inúmeras atr
 Uma adivinhação por pêndulo dos espíritos feita por [[Klein Moretti]] acima da [[Névoa Cinza]] confirma que o verme preto como ferro enviado ao quarto do detetive era controlado por um Beyonder do [[Caminho do Vidente]], que Klein identifica como o Beyonder de Sequência Média ao lado do embaixador. Paralelamente, no escritório do [[Visconde Glaint]], [[Audrey Hall]] contrata [[Xio Derecha|Xio]] e [[Fors Wall|Fors]] para assassiná-lo.
 
 Ao ser consultado pela dupla, [[Sr. A]] adverte que Bakerland possui auxiliares poderosos e objetos místicos, exigindo 10.000 libras de ouro ou uma fórmula de Alta Sequência para assumir o assassinato; [[Audrey Hall]] aceita a opção em ouro.
+
+Uma adivinhação indireta feita por [[Klein Moretti]] acima da [[Névoa Cinza]] aponta que a vida de Bakerland será ameaçada por [[Sr. A]], indicando que o assassino tentará cumprir a missão com boa chance de sucesso.

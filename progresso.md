@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of Mysteries
 
-- **Último Capítulo Processado:** Capítulo 244 - Escolhidos para o Trabalho
+- **Último Capítulo Processado:** Capítulo 245 - Confirmação

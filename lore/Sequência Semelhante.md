@@ -23,3 +23,4 @@ Segundo a explicação de [[Klein Moretti|O Tolo]] no [[Clube de Tarô]], design
 ## Observações
 
 - Quais caminhos são intercambiáveis com o [[Caminho do Espectador]] permanece sem resposta.
+- Ao saber que [[Sr. A]] pediu fórmulas parciais de [[Seq 4 - Sem Sombra|Sem Sombra]], [[Sepultador Cataclísmico]], [[Profeta]] e [[Manipulador]], [[Klein Moretti]] cogita se os caminhos correspondentes a essas quatro prováveis Sequências 4 — ligados ao [[Eterno Sol Ardente]], ao [[Senhor das Tempestades]], ao [[Deus do Conhecimento e da Sabedoria]] e a uma entidade desconhecida — seriam todos intercambiáveis com o [[Caminho do Suplicante de Segredos]] nas Altas Sequências.

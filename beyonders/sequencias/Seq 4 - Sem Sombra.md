@@ -17,3 +17,4 @@ A Sequência 4 do [[Caminho do Sol]] e a primeira fórmula de Alta Sequência ob
 ## Observações
 
 - [[Klein Moretti]] não sabe como preencher as lacunas da fórmula, cujo maior vazio é a lista de ingredientes suplementares.
+- Recusa-se a entregá-la (mesmo parcialmente) a [[Sr. A]] como pagamento pelo assassinato de [[Bakerland Jean Madan]], por temer fortalecer lunáticos da [[Ordem Aurora]]; suspeita que seja intercambiável em Alta Sequência com o [[Caminho do Suplicante de Segredos]].

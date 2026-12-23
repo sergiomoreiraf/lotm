@@ -22,6 +22,7 @@ Zhou Mingrui transmigrou para o corpo de Klein Moretti, um cidadão do [[Reino L
 - [[O Encontro de Máscaras de Ferro]] — Teoriza sobre o Beyonder do verme e é levado por Kaspars a uma reunião de mascarados.
 - [[A Orelha do Ouvinte e a Língua Impura]] — Conclui a troca pela orelha de um Ouvinte, enfrenta a voz do Verdadeiro Criador acima da Névoa Cinza e forja o amuleto Língua Impura.
 - [[O Tiroteio e o Caso Mary Gale]] — Acompanha o tiroteio da gangue Zmanger no Burgo Leste e aceita investigar o marido de Mary Gale.
+- [[A Confirmação do Sr. A e o Clube Quelaag]] — Confirma via adivinhação a contratação de Sr. A e a confiabilidade da amiga de Maric, recebe o pagamento de Justiça e ingressa no Clube Quelaag.
 
 ## Eventos Arquivados
 

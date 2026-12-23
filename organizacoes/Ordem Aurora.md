@@ -25,6 +25,8 @@ Teve a localização de sua Residência Sagrada do [[O Criador|Verdadeiro Criado
 
 [[Derrick Berg|O Sol]] descreve ao [[Clube de Tarô]] os poderes do [[Seq 5 - Pastor|Pastor]] — a Sequência 5 do caminho controlado pela Ordem —, revelando que a classe engole almas em seu corpo e as controla para empregar as habilidades delas, o que explica a extensão dos poderes exibidos por [[Qilangos]] por meio do item [[Fome Rastejante]].
 
+[[Klein Moretti]] avalia que o [[Caminho do Suplicante de Segredos]] exercido pela ordem é a rota direta para o [[O Criador|Verdadeiro Criador]], tornando seus Beyonders quase sem exceção lunáticos (ostensivos ou dissimulados). Considera provável que [[Sr. A]] seja um dos 22 Oráculos baseados em [[Backlund]], abaixo apenas dos cinco Cavaleiros, e evita entregar-lhe até mesmo parte da fórmula de [[Seq 4 - Sem Sombra|Sem Sombra]].
+
 ## Estrutura e Hierarquia
 
 - **Cavaleiros:** Cinco integrantes de elite da organização.
