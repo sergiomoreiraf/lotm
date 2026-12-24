@@ -108,17 +108,17 @@ tags:
 - Quem é o [[Senhor Z|Sr. Z]], destinatário das cartas de Sirius Arapis a quem foi prometido o massacre ritualístico dos habitantes de Tingen?
 - O líder da Reunião Secreta de Backlund, [[Sr. A]], é de fato um Oráculo da [[Ordem Aurora]]?
 - Qual a extensão das atividades e da rede de membros infiltrados dos [[Alquimistas da Psicologia]] em Backlund e Tingen?
-- Quem é o traidor junto ao superior de [[Zreal Viktor Lee]] que desertou para os serviços de inteligência da [[Império Intis|República Intis]], causando a exposição de Zreal e a emboscada contra [[Ian]]?
+- Quem é o espião duplo infiltrado na equipe de inteligência do [[Feysac|Império Feysac]] em [[Backlund]] a serviço de [[Bakerland Jean Madan]], responsável pela exposição de [[Zreal Viktor Lee]] e pela emboscada contra [[Ian]]?
 - Para onde desapareceu [[Turani von Helmosuin]] enquanto pesquisava a máquina diferencial de terceira geração, e o que exatamente contém seu manuscrito disputado por [[Feysac|Império Feysac]], [[Império Intis|República Intis]] e [[MI9]]?
 - De quem são os olhos que aparecem no reflexo do espelho do banheiro ao lado de [[Klein Moretti]], e têm relação com a [[Mulher de Vestido Preto]] que surgiu no mesmo espelho como sua guarda-costas?
 - Qual Beyonder do [[Caminho do Vidente]] — de Sequência Média e a serviço do [[Bakerland Jean Madan|embaixador da República Intis]] — manipula o verme preto como ferro que entra no quarto de [[Klein Moretti]]?
 - Quem são os demais mascarados de ferro reunidos na casa próxima ao [[Bar dos Corajosos]], além do [[Olho da Sabedoria]] e de [[Cobra Negra]]?
 - O [[Cobra Negra]] é de fato membro da [[Ordem Aurora]]?
-- Quem o [[Bakerland Jean Madan|embaixador da República Intis]] enviará a [[Backlund]] ao confirmar a morte de [[Meursault]]?
 - Quem é o [[Homem de Máscara Dourada]] que recruta [[Xio Derecha]] na [[Reunião Secreta de Backlund]] e a que grupo ele pertence?
 - Que relação exata tem o [[Maric|Homem de Colete Preto]] com os [[Zumbis]] que jogam pôquer na sala dos fundos do [[Bar dos Corajosos]], e por que eles se voltaram friamente contra ele após perder uma partida?
 - A longevidade de [[Nast|Nast Solomon]], com quase 160 anos, decorre de uma extensão de vida própria dos Beyonders de alta sequência?
-- Por que [[Bakerland Jean Madan]] será substituído muito em breve como embaixador da [[Império Intis|República Intis]] no [[Reino Loen]]?
 - Quem é o assistente nas sombras de [[Bakerland Jean Madan]], possivelmente de Sequência 5?
 - Por que a amiga Beyonder de [[Maric]] só aceitou a comissão de proteção de [[Klein Moretti]] depois que ele forjou o amuleto [[Língua Impura]]?
 - Por que a premonição de perigo de [[Klein Moretti]] foi acionada sem que houvesse ninguém perto dele no [[Clube Quelaag]], contrariando o comportamento habitual das habilidades de [[Seq 8 - Palhaço|Palhaço]] e [[Seq 9 - Vidente|Vidente]]?
+- Quem é o possível espião dentro das fileiras da [[Império Intis|República Intis]] que [[Bakerland Jean Madan]] suspeita ter vazado a operação do manuscrito de [[Turani von Helmosuin]] ao [[MI9]]?
+- Quem enviou [[Eileen]] para atacar [[Bakerland Jean Madan]] na embaixada, e qual a natureza dos pés de aranha pretos que brotam de suas unhas e veias?

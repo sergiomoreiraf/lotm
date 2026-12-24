@@ -38,3 +38,9 @@ Uma adivinhação por pêndulo dos espíritos feita por [[Klein Moretti]] acima 
 Ao ser consultado pela dupla, [[Sr. A]] adverte que Bakerland possui auxiliares poderosos e objetos místicos, exigindo 10.000 libras de ouro ou uma fórmula de Alta Sequência para assumir o assassinato; [[Audrey Hall]] aceita a opção em ouro.
 
 Uma adivinhação indireta feita por [[Klein Moretti]] acima da [[Névoa Cinza]] aponta que a vida de Bakerland será ameaçada por [[Sr. A]], indicando que o assassino tentará cumprir a missão com boa chance de sucesso.
+
+Realiza um baile na embaixada da [[Império Intis|República Intis]] no Burgo Oeste de [[Backlund]] para manter álibi enquanto conduz a operação pelo manuscrito de [[Turani von Helmosuin]]. Revela-se que usou um espião duplo infiltrado na equipe de inteligência do [[Feysac|Império Feysac]] em Backlund para obter o horário e local da reunião de [[Ian]] e encarregou [[Rosago]] de recuperar o manuscrito, entregá-lo a outro agente para extração pela Sombra, distrair o [[MI9]] e matar [[Klein Moretti|Sherlock Moriarty]].
+
+Ao saber que o [[MI9]] compareceu mesmo após sua manobra de despiste, suspeita haver um espião dentro das fileiras de [[Império Intis|Intis]], já que confia que os poderes de [[Rosago]] impedem adivinhação fácil. Lamenta ainda ter recebido ordem de transferir os assuntos de inteligência ao militar de mais alto escalão da embaixada e aguardar substituição após a operação, culpando o detetive pela exposição de seu envolvimento com a gangue [[Zmanger]].
+
+No baile, seduz [[Eileen]] e a leva para seu quarto, mas reage com frieza quando pés de aranha pretos brotam das unhas e veias da jovem ao agarrá-lo. Ele a golpeia no abdômen para imobilizá-la e exige saber quem a enviou, declarando ser muito bom em usar o fogo.
