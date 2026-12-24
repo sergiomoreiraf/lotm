@@ -20,6 +20,8 @@ A polícia de [[Backlund]] é informada de que [[Meursault]] era o carrasco da g
 
 O jornal *Notícias de Tussock* noticia um violento tiroteio às duas da manhã no Beco de Tijolos Vermelhos, no Burgo Leste de [[Backlund]], atribuído pela polícia a um possível confronto entre duas gangues, sendo uma delas a Zmanger.
 
+Segundo [[Ian]], o [[MI9]] esclareceu que a ação contra ele na verdade partiu de oficiais de inteligência da [[Império Intis|República Intis]].
+
 ## Funcionamento e Regras
 
 - Ninguém além do chefe da gangue pode dar ordens a [[Meursault]].

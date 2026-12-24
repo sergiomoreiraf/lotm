@@ -108,12 +108,8 @@ tags:
 - Quem é o [[Senhor Z|Sr. Z]], destinatário das cartas de Sirius Arapis a quem foi prometido o massacre ritualístico dos habitantes de Tingen?
 - O líder da Reunião Secreta de Backlund, [[Sr. A]], é de fato um Oráculo da [[Ordem Aurora]]?
 - Qual a extensão das atividades e da rede de membros infiltrados dos [[Alquimistas da Psicologia]] em Backlund e Tingen?
-- O que [[Ian]] esconde sobre as investigações que [[Zreal Viktor Lee]] conduzia antes de morrer?
-- Por que [[Ian]] removeu um dos dentes da boca do cadáver de [[Zreal Viktor Lee]]?
-- Que organização está por trás de [[Ian]] e de [[Zreal Viktor Lee]]?
-- Que mensagem [[Ian]] levou ao escritório de telégrafo da Rua Bacardi?
-- Que item de grande importância envolve [[Ian]], a ponto de [[Bakerland Jean Madan|o embaixador da República Intis]] em [[Backlund]] exigir que o rapaz seja trazido vivo?
-- Quem matou [[Zreal Viktor Lee]] e lidou com seu espírito, impedindo a canalização de sua causa de morte?
+- Quem é o traidor junto ao superior de [[Zreal Viktor Lee]] que desertou para os serviços de inteligência da [[Império Intis|República Intis]], causando a exposição de Zreal e a emboscada contra [[Ian]]?
+- Para onde desapareceu [[Turani von Helmosuin]] enquanto pesquisava a máquina diferencial de terceira geração, e o que exatamente contém seu manuscrito disputado por [[Feysac|Império Feysac]], [[Império Intis|República Intis]] e [[MI9]]?
 - De quem são os olhos que aparecem no reflexo do espelho do banheiro ao lado de [[Klein Moretti]], e têm relação com a [[Mulher de Vestido Preto]] que surgiu no mesmo espelho como sua guarda-costas?
 - Qual Beyonder do [[Caminho do Vidente]] — de Sequência Média e a serviço do [[Bakerland Jean Madan|embaixador da República Intis]] — manipula o verme preto como ferro que entra no quarto de [[Klein Moretti]]?
 - Quem são os demais mascarados de ferro reunidos na casa próxima ao [[Bar dos Corajosos]], além do [[Olho da Sabedoria]] e de [[Cobra Negra]]?

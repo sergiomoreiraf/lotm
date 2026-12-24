@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of Mysteries
 
-- **Último Capítulo Processado:** Capítulo 246 - Presságio Estranho
+- **Último Capítulo Processado:** Capítulo 247 - A História Completa

@@ -28,6 +28,7 @@ Um apito antigo e intrincado feito de cobre, portado originalmente pelo professo
 - É usado por [[Klein Moretti]] para enviar a [[Azik]] a carta sobre o sangue na boca de [[Dunn Smith]]; o mensageiro recolhe a missiva, e horas depois uma mão de osso branco devolve a resposta do professor, jogando-a sobre a cama.
 - Tem a frieza sentida por [[Klein Moretti]] suprimida diante de [[Megose]], como se um poder invisível a abafasse, e volta a ser perceptível pouco depois. É soprado no cruzamento do subsolo da companhia para convocar o mensageiro com o aviso a [[Azik]] de que o responsável pela desarmonia do destino de Klein e pelo roubo do crânio de seu filho reapareceu ao instalar Megose no nº 36 da Rua Zouteland, provavelmente abrigando o filho de um deus maligno.
 - Após ser enterrado junto ao corpo de [[Klein Moretti]] por [[Melissa Moretti]], é percebido pela espiritualidade de Klein ao despertar e tapar a própria cova; ele o desenterra e limpa, mas opta por não convocar o mensageiro de imediato.
+- Ao ser tocado por [[Klein Moretti]] diante da presença oculta da [[Mulher de Vestido Preto]], permanece frio e sem reação anormal; Klein nota que tampouco reanima cadáveres próximos ao ser enterrado no cemitério — possivelmente pela purificação realizada por padres e bispos — e planeja testar os limites exatos do efeito do apito.
 
 ## Portadores Conhecidos
 
