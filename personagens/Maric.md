@@ -16,3 +16,5 @@ Levanta-se quando Kaspars conduz [[Klein Moretti|Sherlock Moriarty]] à sala de 
 Na sala de jogos, aposta tudo com três Reis e um par de Noves, mas perde para um dos [[Zumbis]] que revela quatro Seis e sente todo o grupo encará-lo friamente. Minutos depois, sai cambaleando enquanto sua comitiva habitual cai no chão, limpa do canto da boca um sangue azul-escuro avermelhado, ordena a [[Kaspars Kalinin]] que não deixe ninguém entrar antes do amanhecer e bebe um barril de cerveja Southville.
 
 Mais tarde, reaparece no [[Bar dos Corajosos]] sem a companhia de [[Zumbis]] e procura [[Klein Moretti|Sherlock Moriarty]] na sala de jogos. Informa que uma amiga sua — mais forte do que ele e com pouco dinheiro — está disposta a protegê-lo por três dias em troca de 1.000 libras.
+
+Encontra novamente [[Klein Moretti|Sherlock Moriarty]] na sala de jogos do [[Bar dos Corajosos]], sem os [[Zumbis]], e recebe 100 libras adiantadas pelo acordo de proteção (mais 300 por dia adicional). Após olhar para um ponto vazio atrás do detetive, confirma que a [[Mulher de Vestido Preto|amiga]] aceitou e começou a protegê-lo de forma oculta.

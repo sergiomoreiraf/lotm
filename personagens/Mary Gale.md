@@ -19,3 +19,5 @@ Informa a Klein que seu marido, [[Doragu Gale]], é o primeiro gerente da Compan
 Em novo encontro na casa de [[Stelyn Sammer]], recebe de [[Klein Moretti|Sherlock Moriarty]] a fotografia de [[Erica Taylor]] deixando o [[Clube Quelaag]] meia hora após o marido. Exige provas materiais de intimidade e se oferece para conseguir duas indicações de membros e pagar as taxas iniciais de associação de Klein no clube, pedindo que ele se cadastre como detetive famoso.
 
 Na tarde de quinta-feira, leva [[Klein Moretti|Sherlock Moriarty]] até o [[Clube Quelaag]], apresenta-o aos membros [[Aaron Ceres]] e [[Talim Dumont]] e relata a origem nobre empobrecida de Talim.
+
+Seu pai foi co-fundador da Companhia Coim e detinha 20% das ações, hoje avaliadas perto de 20.000 libras de ouro após a empresa se tornar uma das dez maiores do setor de carvão e antracito em [[Backlund]]. Como o pai transferiu a participação como dote por doação de presentes, sem proteção de doação de bens, um divórcio sem prova do adultério de [[Doragu Gale]] dividiria as ações igualmente; satisfeita com a rapidez do detetive na obtenção da foto da amante, entrega-lhe 57 libras como primeiro pagamento.

@@ -28,3 +28,5 @@ Reconhece o cadáver mutilado de [[Zreal Viktor Lee]] no esgoto e, encerrada a m
 A adivinhação por sonho de [[Klein Moretti|Sherlock Moriarty]] o mostra agachado diante do cadáver mutilado de [[Zreal Viktor Lee]] no esgoto, de onde arranca um dos dentes, e depois entrando num escritório de telégrafo de uma rua movimentada, na diagonal de uma entrada do [[Metrô de Backlund]]; o dente e o telegrama levam o detetive a concluir que ele e o antigo empregador tinham uma organização por trás, e não apenas uma dupla de investigadores em apuros.
 
 Após ler sobre um tiroteio violento no Beco de Tijolos Vermelhos, no Burgo Leste de [[Backlund]], próximo à Rua Bacardi, Klein suspeita que o rapaz estava escondido ali e que o confronto ocorreu entre o departamento especial militar e a equipe de inteligência da [[Império Intis|República Intis]].
+
+Aparece em uma adivinhação por sonho feita por [[Klein Moretti]] acima da [[Névoa Cinza]], vestido com seu casaco velho e parado em uma rua iluminada por lâmpadas de gás com a lua carmesim embaçada ao fundo, cena interpretada pelo detetive como o prelúdio do grave perigo que se aproxima.

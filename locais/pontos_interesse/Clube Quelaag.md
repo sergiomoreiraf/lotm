@@ -12,7 +12,11 @@ Clube privado e sofisticado situado em uma casa de rua com jardins e gramados no
 
 - A entrada é flanqueada por estátuas de mármore e vigiada por dois seguranças em uniformes xadrez preto e branco semelhantes aos da polícia, sendo um deles de pele morena com sangue do [[Continente Sul]].
 - O acesso é restrito a associados (que podem levar apenas um convidado por vez), e o ingresso exige recomendação de dois membros.
-- Trata-se de um clube de luxo com taxa de iniciação de pelo menos 50 libras e anuidade em torno de 15 libras.
+- Trata-se de um clube de luxo com taxa de entrada de 50 libras e anuidade de 4 libras por ano.
+- Foi fundado no início de novembro, mês correspondente à constelação de Geada, cujo símbolo figura no distintivo entregue aos associados.
+- Conta com 192 membros, admitidos exclusivamente mediante recomendação.
+- No primeiro andar há cafeteria com bufê, bar, biblioteca, sala de natação, sala de conferências e sala de jogos (com uso, comida e vinho gratuitos); no segundo andar, 16 salas de estar e duas pequenas salas de conferências; nos fundos, duas quadras de tênis no gramado; no subsolo, dois estandes de tiro (com pagamento apenas pelo aluguel do equipamento).
+- Oferece também pedidos à la carte preparados por chef exclusivo (cobrando apenas os ingredientes) e quartos decorados no estilo do [[Império Intis|Intis]].
 - Por se tratar de um estabelecimento sofisticado, [[Klein Moretti]] suspeita haver Beyonders poderosos em seu interior, evitando fazer adivinhações por sonho nas imediações do local.
 
 ## Eventos no Local
@@ -21,10 +25,12 @@ Clube privado e sofisticado situado em uma casa de rua com jardins e gramados no
 - A partir de um hotel próximo, Klein realiza uma adivinhação por sonho acima da [[Névoa Cinza]] e confirma que Doragu encontra uma amante jovem e loira no interior do clube.
 - Cerca de meia hora após [[Doragu Gale]] deixar o local, [[Erica Taylor]] é a única jovem a sair e é fotografada por Klein; em seguida, [[Mary Gale]] se oferece para conseguir duas indicações e custear a taxa inicial de associação do detetive.
 - [[Mary Gale]] leva [[Klein Moretti|Sherlock Moriarty]] ao clube, onde o apresenta ao cirurgião [[Aaron Ceres]] e ao professor de hipismo [[Talim Dumont]]; Klein acompanha Talim até o salão principal.
+- Com as indicações de Aaron e Talim, [[Klein Moretti|Sherlock Moriarty]] paga a taxa de entrada e a anuidade proporcional, recebe o comprovante de associação e o distintivo número 192 e, em um quarto do clube, sente um presságio de perigo que o leva a adivinhar acima da [[Névoa Cinza]].
 
 ## Proprietários e Frequentadores
 
 - [[Doragu Gale]] (frequentador)
 - [[Aaron Ceres]] (membro)
 - [[Talim Dumont]] (membro)
+- [[Klein Moretti|Sherlock Moriarty]] (membro nº 192)
 - Jovem loira de cerca de vinte e poucos anos, não identificada (amante de [[Doragu Gale]])

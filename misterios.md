@@ -114,7 +114,7 @@ tags:
 - Que mensagem [[Ian]] levou ao escritório de telégrafo da Rua Bacardi?
 - Que item de grande importância envolve [[Ian]], a ponto de [[Bakerland Jean Madan|o embaixador da República Intis]] em [[Backlund]] exigir que o rapaz seja trazido vivo?
 - Quem matou [[Zreal Viktor Lee]] e lidou com seu espírito, impedindo a canalização de sua causa de morte?
-- De quem são os olhos que aparecem no reflexo do espelho do banheiro ao lado de [[Klein Moretti]]?
+- De quem são os olhos que aparecem no reflexo do espelho do banheiro ao lado de [[Klein Moretti]], e têm relação com a [[Mulher de Vestido Preto]] que surgiu no mesmo espelho como sua guarda-costas?
 - Qual Beyonder do [[Caminho do Vidente]] — de Sequência Média e a serviço do [[Bakerland Jean Madan|embaixador da República Intis]] — manipula o verme preto como ferro que entra no quarto de [[Klein Moretti]]?
 - Quem são os demais mascarados de ferro reunidos na casa próxima ao [[Bar dos Corajosos]], além do [[Olho da Sabedoria]] e de [[Cobra Negra]]?
 - O [[Cobra Negra]] é de fato membro da [[Ordem Aurora]]?
@@ -125,3 +125,4 @@ tags:
 - Por que [[Bakerland Jean Madan]] será substituído muito em breve como embaixador da [[Império Intis|República Intis]] no [[Reino Loen]]?
 - Quem é o assistente nas sombras de [[Bakerland Jean Madan]], possivelmente de Sequência 5?
 - Por que a amiga Beyonder de [[Maric]] só aceitou a comissão de proteção de [[Klein Moretti]] depois que ele forjou o amuleto [[Língua Impura]]?
+- Por que a premonição de perigo de [[Klein Moretti]] foi acionada sem que houvesse ninguém perto dele no [[Clube Quelaag]], contrariando o comportamento habitual das habilidades de [[Seq 8 - Palhaço|Palhaço]] e [[Seq 9 - Vidente|Vidente]]?
