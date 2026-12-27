@@ -18,3 +18,7 @@ A Sequência 5 do [[Caminho do Suplicante de Segredos]], cuja Sequência 9 é o 
 - **Escolha das Habilidades:** Decide quais três habilidades cada alma fornecerá, em vez de depender da sorte na hora de usá-las.
 - **Sete Almas:** Sustenta até sete almas ao mesmo tempo, embora controle apenas uma por vez, e não pode desfazer a substituição de uma alma por outra.
 - Sua característica de absorver almas é apontada como explicação para o repertório de poderes que [[Qilangos]] exibe por meio do item mágico [[Fome Rastejante]].
+
+## Observações
+
+- Um Pastor que assassinou [[Bakerland Jean Madan]] na embaixada da [[Império Intis|República Intis]] exibiu habilidades de [[Seq 6 - Bispo Vermelho|Bispo Vermelho]] (ocultar-se no corpo de [[Eileen]]), [[Seq 6 - Barão da Corrupção|Barão da Corrupção]] (distorcer regras para isolar a sala), uma forma demoníaca com chifres e asas de enxofre ("poder do Diabo"), uma doença severa atribuída a um presente de [[Santo Tenebrous]] (comparada a uma [[Demônia da Aflição]]) e um livro translúcido capaz de registrar e reproduzir uma habilidade ("Eu vim, eu vi, eu registro"), assumindo a forma de um cavaleiro das trevas que partiu o embaixador ao meio.

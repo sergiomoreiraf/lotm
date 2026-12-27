@@ -121,4 +121,4 @@ tags:
 - Por que a amiga Beyonder de [[Maric]] só aceitou a comissão de proteção de [[Klein Moretti]] depois que ele forjou o amuleto [[Língua Impura]]?
 - Por que a premonição de perigo de [[Klein Moretti]] foi acionada sem que houvesse ninguém perto dele no [[Clube Quelaag]], contrariando o comportamento habitual das habilidades de [[Seq 8 - Palhaço|Palhaço]] e [[Seq 9 - Vidente|Vidente]]?
 - Quem é o possível espião dentro das fileiras da [[Império Intis|República Intis]] que [[Bakerland Jean Madan]] suspeita ter vazado a operação do manuscrito de [[Turani von Helmosuin]] ao [[MI9]]?
-- Quem enviou [[Eileen]] para atacar [[Bakerland Jean Madan]] na embaixada, e qual a natureza dos pés de aranha pretos que brotam de suas unhas e veias?
+- Quem era o [[Seq 5 - Pastor|Pastor]] que se escondeu no corpo de [[Eileen]] para assassinar [[Bakerland Jean Madan]], e quem é [[Santo Tenebrous]], de quem ele recebeu o livro de registro e a doença letal?

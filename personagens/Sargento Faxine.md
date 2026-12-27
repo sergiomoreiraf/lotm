@@ -10,3 +10,5 @@ Sargento da polícia de [[Backlund]] com barba curta e castanha, que veste unifo
 ## Evolução narrativa
 
 Toca a campainha da residência de [[Klein Moretti|Sherlock Moriarty]] à noite, aparentemente impaciente, por motivo ainda não esclarecido.
+
+Avisa [[Klein Moretti|Sherlock Moriarty]], a mando de seus superiores, para ter cuidado naquela noite e no dia seguinte, especialmente com estranhos.
