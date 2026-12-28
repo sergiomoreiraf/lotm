@@ -12,3 +12,5 @@ Sargento da polícia de [[Backlund]] com barba curta e castanha, que veste unifo
 Toca a campainha da residência de [[Klein Moretti|Sherlock Moriarty]] à noite, aparentemente impaciente, por motivo ainda não esclarecido.
 
 Avisa [[Klein Moretti|Sherlock Moriarty]], a mando de seus superiores, para ter cuidado naquela noite e no dia seguinte, especialmente com estranhos.
+
+Ao entrar na sala de estar da [[Residência de Sherlock Moriarty]] e oferecer opções de refúgio como a [[Catedral do Vento Sagrado]], sua aparência se contorce e revela tratar-se na verdade de [[Rosago]] assumindo seu disfarce ou o controlando.

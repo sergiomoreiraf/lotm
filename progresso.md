@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of Mysteries
 
-- **Último Capítulo Processado:** Capítulo 249 - O Assassinato
+- **Último Capítulo Processado:** Capítulo 250 - Rica Experiência em Cortejar a Morte

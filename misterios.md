@@ -25,6 +25,7 @@ tags:
 - Por que a carta invertida d'[[Klein Moretti|O Tolo]] reaparece sistematicamente em adivinhações ligadas ao destino do [[Caderno da Família Antigonus]]?
 - Como abrir a [[Porta da Invocação]] sem materiais infundidos com espiritualidade?
 - A [[Névoa Cinza]] contém algo ligado ao [[Caminho do Vidente]], já que permitiu uma adivinhação por pêndulo que deveria ter falhado por falta de condições?
+- Que poder especial da [[Névoa Cinza]] permite a [[Klein Moretti]] realizar rituais mediúnicos diretamente sem rezar a nenhuma entidade?
 
 ## As Coincidências e os Incidentes em Tingen
 
@@ -111,7 +112,7 @@ tags:
 - Quem é o espião duplo infiltrado na equipe de inteligência do [[Feysac|Império Feysac]] em [[Backlund]] a serviço de [[Bakerland Jean Madan]], responsável pela exposição de [[Zreal Viktor Lee]] e pela emboscada contra [[Ian]]?
 - Para onde desapareceu [[Turani von Helmosuin]] enquanto pesquisava a máquina diferencial de terceira geração, e o que exatamente contém seu manuscrito disputado por [[Feysac|Império Feysac]], [[Império Intis|República Intis]] e [[MI9]]?
 - De quem são os olhos que aparecem no reflexo do espelho do banheiro ao lado de [[Klein Moretti]], e têm relação com a [[Mulher de Vestido Preto]] que surgiu no mesmo espelho como sua guarda-costas?
-- Qual Beyonder do [[Caminho do Vidente]] — de Sequência Média e a serviço do [[Bakerland Jean Madan|embaixador da República Intis]] — manipula o verme preto como ferro que entra no quarto de [[Klein Moretti]]?
+- Por que a condição física da [[Mulher de Vestido Preto]], quando observada por [[Klein Moretti]] em forma de espírito, é semelhante à dele, mas apresenta grandes diferenças?
 - Quem são os demais mascarados de ferro reunidos na casa próxima ao [[Bar dos Corajosos]], além do [[Olho da Sabedoria]] e de [[Cobra Negra]]?
 - O [[Cobra Negra]] é de fato membro da [[Ordem Aurora]]?
 - Quem é o [[Homem de Máscara Dourada]] que recruta [[Xio Derecha]] na [[Reunião Secreta de Backlund]] e a que grupo ele pertence?
