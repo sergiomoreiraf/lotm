@@ -24,7 +24,7 @@ Zhou Mingrui transmigrou para o corpo de Klein Moretti, um cidadão do [[Reino L
 - [[O Tiroteio e o Caso Mary Gale]] — Acompanha o tiroteio da gangue Zmanger no Burgo Leste e aceita investigar o marido de Mary Gale.
 - [[A Confirmação do Sr. A e o Clube Quelaag]] — Confirma via adivinhação a contratação de Sr. A e a confiabilidade da amiga de Maric, recebe o pagamento de Justiça e ingressa no Clube Quelaag.
 - [[A Confissão de Ian e o Plano de Disfarce]] — Ouve de Ian a conspiração em torno do manuscrito de Helmosuin, deduz a existência de um traidor no lado de Feysac e decide adotar disfarce contínuo após avaliar seus erros.
-- [[A Morte de Rosago]] — Enfrenta Rosago disfarçado de Sargento Faxine com ajuda da guarda-costas e do amuleto Língua Impura, mata o agressor e inicia um ritual mediúnico acima da Névoa Cinza.
+- [[A Morte de Rosago]] — Mata Rosago com ajuda da guarda-costas e do amuleto Língua Impura, extrai de sua espiritualidade as fórmulas até Mestre das Marionetes e divide os espólios com a Srta. Guarda-Costas.
 
 ## Eventos Arquivados
 

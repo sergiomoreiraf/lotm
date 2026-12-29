@@ -17,5 +17,7 @@ Segundo [[Zaratul]], o destino é apenas uma das partes deste caminho e nem mesm
 
 - [[Seq 9 - Vidente]] — Sequência inicial do caminho Beyonder.
 - [[Seq 8 - Palhaço]] — Sequência 8 do caminho Beyonder, confirmada por adivinhação mística.
+- [[Seq 7 - Mágico]] — Sequência 7 do caminho; fórmula obtida das memórias de [[Rosago]], associada a feitiços rápidos.
+- [[Seq 6 - Sem Rosto]] — Sequência 6 do caminho; concede disfarce físico completo.
+- [[Seq 5 - Mestre das Marionetes]] — Sequência 5 do caminho; primeiro degrau conhecido a exigir ritual de avanço.
 - [[Seq 2 - Invocador de Milagres]] — Sequência 2 do caminho, revelada por [[Zaratul]].
-- (Sequência 7) — Nome da poção desconhecido. O Beyonder é bom em muitos feitiços rápidos, misturando habilidade física e poderes sobrenaturais.

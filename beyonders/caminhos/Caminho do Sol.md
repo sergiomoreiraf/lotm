@@ -16,6 +16,7 @@ O caminho Beyonder detido pela [[Igreja do Eterno Sol Ardente]], cujo nome é So
 - [[Seq 7 - Sumo Sacerdote do Sol]] — aprimora consideravelmente os feitiços e rituais dentro de seu domínio.
 - [[Seq 4 - Sem Sombra]] — primeira Sequência Alta conhecida do caminho; fórmula ainda incompleta.
 - [[Sacerdote da Luz]] — classe de nível não identificado, possivelmente o antigo nome do Sumo Sacerdote do Sol.
+- [[Notário]] — classe de nível ainda não confirmado; [[Klein Moretti]] suspeita tratar-se da Sequência 6 ou 5 do caminho.
 
 ## Observações
 

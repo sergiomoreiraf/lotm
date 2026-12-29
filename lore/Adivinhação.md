@@ -16,6 +16,7 @@ Método de misticismo dividido em três categorias com base na fonte da revelaç
 ## Limitações
 
 - A adivinhação não é onipotente: fornece apenas sinais simbólicos, muito fáceis de interpretar mal ou que podem ignorar algo relevante.
+- **Resultado, não Processo:** segundo a advertência ouvida por [[Rosago]] nas memórias acessadas por [[Klein Moretti]], a adivinhação revela apenas o resultado final e não o processo (uma ação ferroviária que dará lucro em trinta anos pode cair mais do que subir antes disso). Confiar completamente nela sem cuidado, cautela e autocontrole é fatal.
 - As revelações permanecem sujeitas a interferências e contramedidas místicas. Suprimir essas interferências — como no espaço da [[Névoa Cinza]] — não melhora o padrão nem o alcance da adivinhação.
 - **Inversão por Interferência:** a mesma afirmação pode retornar negativa no mundo real e positiva quando repetida acima da [[Névoa Cinza]], como ocorreu com a morte de [[John Maynard]]; a repetição livre de contramedidas revela que o primeiro resultado foi influenciado ou interrompido.
 - Uma visão onírica pode retratar um evento futuro sem indicar quando ele ocorrerá, levando o adivinho a confundi-lo com o presente.

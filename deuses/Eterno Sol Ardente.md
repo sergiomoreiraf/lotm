@@ -16,7 +16,7 @@ Uma das sete divindades ortodoxas do [[Continente Norte]].
 
 ## Títulos e Invocações
 
-- Entre seus títulos honrosos estão Luz Inextinguível, Personificação da Ordem, Deus dos Feitos e Guardião dos Negócios.
+- Entre seus títulos honrosos estão Luz Inextinguível, Personificação da Ordem, Deus dos Feitos, Deus dos Atos e Contratos e Guardião dos Negócios.
 - Rituais que se dirigem a Ele podem ser precedidos pelo prefixo "sangue do Eterno Sol Ardente", que dispensa a resposta direta da divindade e permite que a prece contorne seu domínio e atinja um objeto sagrado seu, como o [[Artefato Selado 3-0782|Emblema Sagrado do Sol Mutante]].
 - Sem esse prefixo, o ritual exige a resposta do deus, com risco de que Ele reconheça o praticante que haja olhado diretamente para sua forma.
 
