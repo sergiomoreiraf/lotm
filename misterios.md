@@ -118,8 +118,7 @@ tags:
 - Quem é o [[Homem de Máscara Dourada]] que recruta [[Xio Derecha]] na [[Reunião Secreta de Backlund]] e a que grupo ele pertence?
 - Que relação exata tem o [[Maric|Homem de Colete Preto]] com os [[Zumbis]] que jogam pôquer na sala dos fundos do [[Bar dos Corajosos]], e por que eles se voltaram friamente contra ele após perder uma partida?
 - A longevidade de [[Nast|Nast Solomon]], com quase 160 anos, decorre de uma extensão de vida própria dos Beyonders de alta sequência?
-- Quem é o assistente nas sombras de [[Bakerland Jean Madan]], possivelmente de Sequência 5?
 - Por que a amiga Beyonder de [[Maric]] só aceitou a comissão de proteção de [[Klein Moretti]] depois que ele forjou o amuleto [[Língua Impura]]?
 - Por que a premonição de perigo de [[Klein Moretti]] foi acionada sem que houvesse ninguém perto dele no [[Clube Quelaag]], contrariando o comportamento habitual das habilidades de [[Seq 8 - Palhaço|Palhaço]] e [[Seq 9 - Vidente|Vidente]]?
 - Quem é o possível espião dentro das fileiras da [[Império Intis|República Intis]] que [[Bakerland Jean Madan]] suspeita ter vazado a operação do manuscrito de [[Turani von Helmosuin]] ao [[MI9]]?
-- Quem era o [[Seq 5 - Pastor|Pastor]] que se escondeu no corpo de [[Eileen]] para assassinar [[Bakerland Jean Madan]], e quem é [[Santo Tenebrous]], de quem ele recebeu o livro de registro e a doença letal?
+- Quem era o [[Seq 5 - Pastor|Pastor]] (ou possível [[Escriba]]) que se escondeu no corpo de [[Eileen]] para assassinar [[Bakerland Jean Madan]], e quem é [[Santo Tenebrous]], de quem ele recebeu o livro de registro e a doença letal?

@@ -4,6 +4,7 @@ tags:
 aliases:
   - Guarda-costas de Maric
   - Amiga de Maric
+  - Srta. Guarda-Costas
 ---
 
 # Mulher de Vestido Preto
@@ -11,6 +12,8 @@ aliases:
 Mulher de cabelos louros claros, olhos azuis, feições delicadas e rosto anormalmente pálido, que veste um vestido real preto e um pequeno gorro preto. É amiga Beyonder de [[Maric]], descrita por ele como mais forte do que o próprio e com pouco dinheiro, que aceitou proteger [[Klein Moretti|Sherlock Moriarty]] por três dias em troca de 1.000 libras.
 
 ## Evolução narrativa
+
+### Contratação e vigilância
 
 No [[Bar dos Corajosos]], aceita a comissão de proteção de [[Klein Moretti|Sherlock Moriarty]] após o pagamento de 100 libras adiantadas a [[Maric]], comprometendo-se a acompanhá-lo de forma oculta por mais 300 libras a cada dia adicional. Durante o trajeto de volta, permanece completamente invisível até à [[Visão Espiritual]] do detetive.
 
@@ -20,6 +23,14 @@ Permanece indetectável à [[Visão Espiritual]] de [[Klein Moretti]] e não pro
 
 Após ouvir [[Klein Moretti]] planejar esperar um ataque em casa, surge como um rosto pálido de cabelos dourados claros refletido na tampa de vidro da lâmpada a gás da sala de estar. Quando o detetive afirma ser também um Beyonder e ter se beneficiado de um item comprado de [[Kaspars Kalinin|Kaspars]], assente levemente e desaparece sem reagir além disso.
 
+### A emboscada de Rosago
+
 Durante a emboscada de [[Rosago]] na [[Residência de Sherlock Moriarty]], emerge rigidamente da janela oriel como uma boneca e ataca o inimigo pelas costas como uma presença invisível, cuja sombra transparente ele incendeia. Trava com Rosago uma luta no reino místico, aparecendo refletida nos olhos dele enquanto resiste ao controle. Atingida pela voz do [[O Criador|Verdadeiro Criador]] quando [[Klein Moretti]] ativa o amuleto [[Língua Impura]], fica com a pele bem mais translúcida e enfraquecida após a morte do agressor, sendo adormecida por dois Amuletos do Sono; em forma de espírito, Klein observa que a condição física dela é estranhamente semelhante à sua, mas com grandes diferenças.
 
 Ao despertar após o ritual de [[Klein Moretti]], aparenta ter o rosto e os cabelos levemente reduzidos e menos corpóreos. Questiona-o sobre o primeiro amuleto e, ao ouvir o relato da orelha preta comprada na reunião, recomenda friamente que ele procure um psiquiatra. Identifica o [[Documento do Notário]] e explica seu efeito, classifica o olho roxo deixado por [[Rosago]] como sem valor por estar contaminado por um deus maligno e escolhe o documento como sua parte dos espólios.
+
+### Limpeza da cena e contrato
+
+Funde-se ao cadáver sem cabeça de [[Rosago]] e reconstitui a cabeça em fragmentos rachados para absorver sangue e vestígios, limpando completamente a cena. Ao ser instruída por [[Klein Moretti]] a recuperar as roupas antigas de Rosago, responde "Eu sei" com voz enferrujada — levando Klein a deduzir que seu estado entre corpo físico e espiritual lhe permite adivinhar por instinto.
+
+Retorna cerca de vinte minutos depois pela janela oriel confirmando a conclusão da tarefa. Exige receber as 900 libras restantes pessoalmente em vez de por intermédio de [[Maric]], reafirma que cumprirá a proteção pelos três dias contratados (até domingo à tarde) e recusa-se a dizer como deve ser chamada.

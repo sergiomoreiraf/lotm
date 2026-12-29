@@ -27,6 +27,8 @@ Teve a localização de sua Residência Sagrada do [[O Criador|Verdadeiro Criado
 
 [[Klein Moretti]] avalia que o [[Caminho do Suplicante de Segredos]] exercido pela ordem é a rota direta para o [[O Criador|Verdadeiro Criador]], tornando seus Beyonders quase sem exceção lunáticos (ostensivos ou dissimulados). Considera provável que [[Sr. A]] seja um dos 22 Oráculos baseados em [[Backlund]], abaixo apenas dos cinco Cavaleiros, e evita entregar-lhe até mesmo parte da fórmula de [[Seq 4 - Sem Sombra|Sem Sombra]].
 
+É apontada por oficiais militares da embaixada da [[Império Intis|República Intis]] como principal suspeita pelo assassinato de [[Bakerland Jean Madan]], diante dos vestígios atribuídos a um [[Seq 5 - Pastor|Pastor]] e da reputação de seus membros como lunáticos.
+
 ## Estrutura e Hierarquia
 
 - **Cavaleiros:** Cinco integrantes de elite da organização.
