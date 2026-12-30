@@ -14,3 +14,5 @@ Torna-se alvo de uma investigação conjugal encomendada por [[Mary Gale]] a [[K
 Na manhã de quarta-feira, deixa a Companhia Coim de carruagem alugada sem perceber que [[Klein Moretti|Sherlock Moriarty]] plantou um botão reserva em seu casaco, dirigindo-se ao [[Clube Quelaag]], no Burgo Hillston.
 
 Por meio de uma adivinhação por sonho realizada acima da [[Névoa Cinza]], Klein confirma que Doragu mantém um caso amoroso no interior do clube com uma jovem loira de cerca de vinte e poucos anos.
+
+Chega de carruagem ao [[Clube Quelaag]] para encontrar sua amante [[Erica Taylor]], que o aguarda no local.

@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of Mysteries
 
-- **Último Capítulo Processado:** Capítulo 253 - Pensamentos Noturnos
+- **Último Capítulo Processado:** Capítulo 254 - Várias Partes

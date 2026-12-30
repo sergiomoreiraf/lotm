@@ -36,3 +36,5 @@ Funde-se ao cadáver sem cabeça de [[Rosago]] e reconstitui a cabeça em fragme
 Retorna cerca de vinte minutos depois pela janela oriel confirmando a conclusão da tarefa. Exige receber as 900 libras restantes pessoalmente em vez de por intermédio de [[Maric]], reafirma que cumprirá a proteção pelos três dias contratados (até domingo à tarde) e recusa-se a dizer como deve ser chamada.
 
 Pelo fato de ter sustentado uma luta equilibrada contra [[Rosago]], [[Klein Moretti]] estima que ela seja provavelmente uma Beyonder de Sequência 5. Na manhã seguinte, surge no espelho de corpo inteiro da residência e avisa que alguém do [[MI9]] esteve no local durante a noite anterior sem encontrar nada; em seguida, desvanece no vidro sem poder ser detectada pela [[Visão Espiritual]] e emite um frio penetrante como advertência quando Klein tenta abrir a cigarreira de ferro.
+
+No quarto alugado por [[Klein Moretti]] no [[Clube Quelaag]], aparece em um espelho de prata e, ao ser consultada sobre como ocultar o flash da câmera portátil, emerge da superfície espelhada como um fantasma e se funde lentamente à lente do aparelho, restringindo a luz do disparo às imediações da câmera.

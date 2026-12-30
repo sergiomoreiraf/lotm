@@ -16,3 +16,5 @@ Aceita receber missões avulsas — pagas com as recompensas correspondentes e r
 Reúne-se com [[Audrey Hall]] e [[Fors Wall|Fors]] no escritório do [[Visconde Glaint]], onde ouve com evidente interesse pela recompensa a proposta de assassinar [[Bakerland Jean Madan]], embaixador da [[Império Intis|República Intis]] no [[Reino Loen]].
 
 Negocia com [[Sr. A]] em nome de [[Audrey Hall]], apresentando a oferta inicial de 4.000 libras junto às informações de que Bakerland é um [[Seq 6 - Conspirador|Conspiracionista]] de Sequência 6 do [[Caminho do Caçador]] com a luxúria como fraqueza. Após o encontro, explica a [[Fors Wall|Fors]] que [[Sr. A]] precisa de ouro para manter subordinados, obter inteligência e subornar nobres, e repassa a contraproposta à contratante.
+
+Ao ler no jornal que a [[Ordem Aurora]] assassinou [[Bakerland Jean Madan]], suspeita que [[Sr. A]] tenha cumprido a encomenda e celebra as 500 libras pela intermediação. Enquanto pondera com [[Fors Wall|Fors]] o risco de entregar as 8.000 libras restantes, recebe mensagem privada de [[Sr. A]] instruindo o depósito em contas anônimas separadas em bancos diferentes, o que alivia ambas.

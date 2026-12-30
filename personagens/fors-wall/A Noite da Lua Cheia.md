@@ -16,3 +16,5 @@ Tenta se separar da [[Pulseira Mística de Fors|pulseira]] que permite o teletra
 No escritório do [[Visconde Glaint]], reúne-se com [[Audrey Hall]] e [[Xio Derecha|Xio]] e recebe a missão de assassinar [[Bakerland Jean Madan]], embaixador da [[Império Intis|República Intis]] no [[Reino Loen]].
 
 Chocada com a encomenda, questiona internamente se o pedido indica conflito entre nobres, tentativa de provocar uma guerra ou manobra do [[Conde Hall]]. Acompanha [[Xio Derecha|Xio]] na negociação com [[Sr. A]], estranha a exigência de dinheiro além das fórmulas de Alta Sequência e entrega a contraproposta a [[Audrey Hall]] por meio da golden retriever.
+
+Após ler no jornal sobre o assassinato de [[Bakerland Jean Madan]] pela [[Ordem Aurora]], defende a [[Xio Derecha|Xio]] que devem quitar as 8.000 libras restantes mesmo sem prova definitiva de que [[Sr. A]] executou o crime, para se manterem no círculo. Por sentir perigo, propõe pagar sozinha contando com a [[Pulseira Mística de Fors|pulseira]] de fuga, mas é aliviada por uma mensagem privada de [[Sr. A]] ordenando depósitos em contas anônimas em bancos diferentes.

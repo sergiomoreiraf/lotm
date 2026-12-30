@@ -108,7 +108,8 @@ tags:
 - Quem encomendou a [[Qilangos]] o assassinato do [[Duque Negan]] e por que a paga seria uma carta?
 - Para onde fugiu a Instigadora [[Trissy]] (transformada em mulher) após saltar do trem a caminho de Backlund, agora que seu contato em Tingen, [[Madame Sharon]], foi eliminada?
 - Quem é o [[Senhor Z|Sr. Z]], destinatário das cartas de Sirius Arapis a quem foi prometido o massacre ritualístico dos habitantes de Tingen?
-- O líder da Reunião Secreta de Backlund, [[Sr. A]], é de fato um Oráculo da [[Ordem Aurora]]?
+- O líder da Reunião Secreta de Backlund, [[Sr. A]] — que ora diante da estátua do homem pendurado e comanda a divulgação do assassinato —, é de fato um Oráculo da [[Ordem Aurora]]?
+- O que são os fragmentos cor de sangue que se contorcem vivos expelidos e lambidos de volta por [[Sr. A]] durante seu ataque de tosse?
 - Qual a extensão das atividades e da rede de membros infiltrados dos [[Alquimistas da Psicologia]] em Backlund e Tingen?
 - Quem é o espião duplo infiltrado na equipe de inteligência do [[Feysac|Império Feysac]] em [[Backlund]] a serviço de [[Bakerland Jean Madan]], responsável pela exposição de [[Zreal Viktor Lee]] e pela emboscada contra [[Ian]]?
 - Para onde desapareceu [[Turani von Helmosuin]] enquanto pesquisava a máquina diferencial de terceira geração, e o que exatamente contém seu manuscrito disputado por [[Feysac|Império Feysac]], [[Império Intis|República Intis]] e [[MI9]]?

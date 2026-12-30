@@ -31,6 +31,8 @@ Teve a localização de sua Residência Sagrada do [[O Criador|Verdadeiro Criado
 
 Reivindica formalmente a responsabilidade pelo assassinato de [[Bakerland Jean Madan]] por meio de uma carta deixada deliberadamente na cena do crime. A manchete do jornal Notícias de Tussock lista parte de seus crimes ilegais e amplia repentinamente sua fama entre as organizações secretas; [[Klein Moretti]] deduz que a exposição busca construir estatura e atrair novos recrutas em complemento às pregações secretas.
 
+Segundo o [[Conde Hall]], as evidências óbvias deixadas pela seita no assassinato do embaixador descartam a intenção de provocar uma guerra imediata entre o [[Reino Loen]] e o [[Império Intis|Intis]]. Em paralelo, no porão amplo onde [[Sr. A]] ora diante da estátua de três metros do homem pendurado — pernas acorrentadas, olho único vertical de gigante e braços em cruz —, é reafirmado o objetivo de espalhar caos pelo continente para atrair atenção e preparar o retorno de seu Senhor.
+
 ## Estrutura e Hierarquia
 
 - **Cavaleiros:** Cinco integrantes de elite da organização.

@@ -26,6 +26,7 @@ Zhou Mingrui transmigrou para o corpo de Klein Moretti, um cidadão do [[Reino L
 - [[A Confissão de Ian e o Plano de Disfarce]] — Ouve de Ian a conspiração em torno do manuscrito de Helmosuin, deduz a existência de um traidor no lado de Feysac e decide adotar disfarce contínuo após avaliar seus erros.
 - [[A Morte de Rosago]] — Mata Rosago com ajuda da guarda-costas e do amuleto Língua Impura, extrai de sua espiritualidade as fórmulas até Mestre das Marionetes e divide os espólios com a Srta. Guarda-Costas.
 - [[O Epílogo de Rosago e Bakerland]] — Testa a característica de Mestre das Marionetes, limpa a cena com a guarda-costas e confirma a morte de Bakerland.
+- [[A Tocaia no Clube Quelaag]] — Segue Erica Taylor ao Clube Quelaag, funde a guarda-costas à câmera para conter o flash e esconde-se no salão à espera de Doragu Gale.
 
 ## Eventos Arquivados
 

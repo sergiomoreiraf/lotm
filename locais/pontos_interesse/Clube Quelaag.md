@@ -26,6 +26,7 @@ Clube privado e sofisticado situado em uma casa de rua com jardins e gramados no
 - Cerca de meia hora após [[Doragu Gale]] deixar o local, [[Erica Taylor]] é a única jovem a sair e é fotografada por Klein; em seguida, [[Mary Gale]] se oferece para conseguir duas indicações e custear a taxa inicial de associação do detetive.
 - [[Mary Gale]] leva [[Klein Moretti|Sherlock Moriarty]] ao clube, onde o apresenta ao cirurgião [[Aaron Ceres]] e ao professor de hipismo [[Talim Dumont]]; Klein acompanha Talim até o salão principal.
 - Com as indicações de Aaron e Talim, [[Klein Moretti|Sherlock Moriarty]] paga a taxa de entrada e a anuidade proporcional, recebe o comprovante de associação e o distintivo número 192 e, em um quarto do clube, sente um presságio de perigo que o leva a adivinhar acima da [[Névoa Cinza]].
+- [[Erica Taylor]] vai ao clube e ocupa um salão no segundo andar voltado para a rua; [[Klein Moretti]] a segue usando o distintivo de Geada, aluga um quarto próximo, tem a [[Mulher de Vestido Preto|Srta. Guarda-Costas]] fundida à câmera portátil para conter o flash e entra no salão dela quando [[Doragu Gale]] chega de carruagem.
 
 ## Proprietários e Frequentadores
 
