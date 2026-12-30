@@ -38,3 +38,5 @@ Retorna cerca de vinte minutos depois pela janela oriel confirmando a conclusão
 Pelo fato de ter sustentado uma luta equilibrada contra [[Rosago]], [[Klein Moretti]] estima que ela seja provavelmente uma Beyonder de Sequência 5. Na manhã seguinte, surge no espelho de corpo inteiro da residência e avisa que alguém do [[MI9]] esteve no local durante a noite anterior sem encontrar nada; em seguida, desvanece no vidro sem poder ser detectada pela [[Visão Espiritual]] e emite um frio penetrante como advertência quando Klein tenta abrir a cigarreira de ferro.
 
 No quarto alugado por [[Klein Moretti]] no [[Clube Quelaag]], aparece em um espelho de prata e, ao ser consultada sobre como ocultar o flash da câmera portátil, emerge da superfície espelhada como um fantasma e se funde lentamente à lente do aparelho, restringindo a luz do disparo às imediações da câmera.
+
+Concluídas as fotos de [[Doragu Gale]] e [[Erica Taylor]], emerge novamente da lente da câmera no cômodo de [[Klein Moretti]]. Recusa o convite para o refeitório afirmando poder ficar sem comer por duas semanas, desaparece no espelho e, mais tarde, recebe dele 300 libras em dinheiro.

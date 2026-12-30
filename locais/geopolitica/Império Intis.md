@@ -18,3 +18,5 @@ Sob o comando de [[Roselle Gustav]], expandiu significativamente seu poder milit
 Na turbulência de 1173, o antigo Reino Intis foi transformado em República após a repressão à rebelião, com [[Roselle Gustav]] atuando como cônsul por dezenove anos, convertendo [[Lenburg]], [[Masin]] e [[Segar]] em protetorados e subjugando [[Feysac]], [[Reino Loen]] e [[Feynapotter]] antes de proclamar o Império no final de 1192.
 
 Após o assassinato do imperador [[Roselle Gustav]], atravessou vários grandes choques, mas conseguiu manter um sistema republicano estável.
+
+O assassinato de seu embaixador ganha os jornais do [[Reino Loen]] depois que a [[Ordem Aurora]] assume publicamente a autoria do crime.

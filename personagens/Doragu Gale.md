@@ -16,3 +16,5 @@ Na manhã de quarta-feira, deixa a Companhia Coim de carruagem alugada sem perce
 Por meio de uma adivinhação por sonho realizada acima da [[Névoa Cinza]], Klein confirma que Doragu mantém um caso amoroso no interior do clube com uma jovem loira de cerca de vinte e poucos anos.
 
 Chega de carruagem ao [[Clube Quelaag]] para encontrar sua amante [[Erica Taylor]], que o aguarda no local.
+
+No quarto do [[Clube Quelaag]], presenteia [[Erica Taylor]] com cinco pares de meias de seda (comprados na Phillip por 30 solis cada, mais gorjeta de 5 solis) e mantém relações íntimas com ela, sendo fotografado secretamente por [[Klein Moretti|Sherlock Moriarty]].
