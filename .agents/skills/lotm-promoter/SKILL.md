@@ -23,7 +23,7 @@ Nenhum comando Git que escreva ou altere estado, e nunca commit (`.agents/AGENTS
 ## Fluxo
 
 1. **Ler** a nota inteira (`read-note.sh "<Nome>" --full`), incluindo `## Evolução narrativa` e as subseções H3.
-2. **Dividir em fases.** Use os H3 existentes como fases. Sem H3, proponha fases lógicas pelos eventos; o usuário ajusta depois. Cada fase deve caber no teto de `limits.sh` (5 parágrafos); `check-size.sh` com exit 1 em 5 parágrafos significa "cheia" (só não anexe mais), não inválida. Divida apenas o que passar de 5.
+2. **Dividir em fases.** Use os H3 existentes como fases. Sem H3, proponha fases lógicas pelos eventos; o usuário ajusta depois. Cada fase deve caber no teto de `limits.sh` (7 parágrafos); `check-size.sh` com exit 1 em 7 parágrafos significa "cheia" (só não anexe mais), não inválida. Divida apenas o que passar de 7.
 3. **Git antes da reescrita:** confirme que a nota está no Git (`git status --short -- "personagens/<Nome>.md"` vazio; se houver alteração, peça ao usuário para commitar ou deixar staged). Não há backup manual: o histórico é o Git e a reversão é do humano (`git restore`).
 4. **Reescrever a nota principal como MOC** (mesmo nome de arquivo), antes de criar as subnotas:
    - Tag `personagem/moc` no lugar de `personagem`; preserve `aliases` e o parágrafo introdutório.

@@ -9,11 +9,15 @@ Homem de rosto gordo e bochechas trêmulas que usa uma máscara de ferro preto c
 
 ## Evolução narrativa
 
+### A contratação de Cobra Negra
+
 Queixa-se de que animais selvagens roem suas ervas nos esgotos e contrata a limpeza da área ao redor da Ponte de Backlund, oferecendo quatro vidros de remédio e, diante do silêncio da sala, mais 30 libras, com adiantamento de dois frascos.
 
 Zomba do pedido de [[Klein Moretti|Sherlock Moriarty]] por um guarda-costas capaz de enfrentar um Beyonder de Sequência 6 ou 5.
 
 Diante da insistência do detetive em apostar no item de [[Cobra Negra]], pede um endereço para recolher algo de seu cadáver e recorda amigos com a mesma atitude cujos túmulos hoje visita — o que Klein interpreta como uma tentativa velada de persuadi-lo a desistir. Mais tarde, tenta sem sucesso comprar cristais de medula da [[Fonte dos Elfos]].
+
+### Morte de Cobra Negra e conversa sobre sorte
 
 Na reunião seguinte, informa que [[Cobra Negra]] aparentemente morreu nos esgotos e que as feras seguem desenfreadas; hesita em abandonar as ervas prestes a amadurecer, mas cede ao alerta de [[Klein Moretti]] sobre uma possível investigação da organização de apoio do morto.
 

@@ -2,9 +2,10 @@
 # limits.sh — Fonte única dos limites de tamanho. Lido (source) por
 # check-size.sh, validate.sh e archive-notes.sh. Não executa nada.
 
-# Subnota ativa de MOC: máximo de parágrafos em `## Evolução narrativa`.
+# Subnota ativa de MOC: máximo de parágrafos em `## Evolução narrativa`
+# (exceção de até 7 parágrafos sem warn/erro).
 # Com este número já atingido, o parágrafo seguinte vai para uma nota nova.
-export LOTM_MAX_SUBNOTA=5
+export LOTM_MAX_SUBNOTA=7
 
 # Personagem de nota única: acima deste número de parágrafos, exige H3 por fase.
 export LOTM_MAX_NOTA_UNICA=4
