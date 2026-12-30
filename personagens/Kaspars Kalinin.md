@@ -28,3 +28,5 @@ Na noite combinada, cobra duas libras, entrega-lhe uma máscara de ferro que cob
 Demonstra alívio quando [[Klein Moretti|Sherlock Moriarty]] retorna da reunião, diz não saber quando haverá outra (talvez em alguns dias) e avisa que insistir com [[Maric]] apenas o irritará. Mais tarde, vê Maric sair cambaleando da sala de jogos e ouve sua ordem rouca para não deixar ninguém entrar antes do amanhecer.
 
 Em nova visita de [[Klein Moretti|Sherlock Moriarty]] ao [[Bar dos Corajosos]], avisa o detetive de que [[Maric]] está procurando por ele.
+
+Mais tarde, na sala de jogos 3 do [[Bar dos Corajosos]], joga pôquer Texas Hold'em com notas e moedas reais por não gostar de fichas; aceita intermediar a entrada de [[Klein Moretti|Sherlock Moriarty]] na reunião daquela noite por 1 libra e o conduz até a casa escura.

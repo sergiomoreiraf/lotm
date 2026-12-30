@@ -15,6 +15,10 @@ Zomba do pedido de [[Klein Moretti|Sherlock Moriarty]] por um guarda-costas capa
 
 Diante da insistência do detetive em apostar no item de [[Cobra Negra]], pede um endereço para recolher algo de seu cadáver e recorda amigos com a mesma atitude cujos túmulos hoje visita — o que Klein interpreta como uma tentativa velada de persuadi-lo a desistir. Mais tarde, tenta sem sucesso comprar cristais de medula da [[Fonte dos Elfos]].
 
+Na reunião seguinte, informa que [[Cobra Negra]] aparentemente morreu nos esgotos e que as feras seguem desenfreadas; hesita em abandonar as ervas prestes a amadurecer, mas cede ao alerta de [[Klein Moretti]] sobre uma possível investigação da organização de apoio do morto.
+
+Entre os últimos a sair, pergunta a Klein se ele possui um amuleto místico de sorte, pois já o considerava morto. Revela ter ignorado o conselho de seu professor para escolher um caminho ligado à sorte — reforçando para Klein a suspeita de vínculo com a [[Escola de Pensamento da Vida]] — e justifica sua escolha pelo caminho de preparador de poções por desejar inventar remédios para aumentar sua habilidade nesse campo.
+
 ## Poderes e Recursos
 
 - **Remédios de cicatrização:** dois dos frascos estancam sangramentos e estimulam a cura de feridas, com resultado superior ao de uma sutura em clínica, e permanecem eficazes por seis meses.

@@ -14,14 +14,16 @@ Na noite em que [[Klein Moretti|Sherlock Moriarty]] é levado por [[Kaspars Kali
 
 Após a conclusão da troca entre [[Klein Moretti|Sherlock Moriarty]], [[Olho da Sabedoria]] e [[Cobra Negra]] — e a busca frustrada do [[Boticário Suspeito]] por cristais de medula da [[Fonte dos Elfos]] —, a reunião se encerra com a saída escalonada dos participantes.
 
+Em novo encontro, o [[Boticário Suspeito]] relata a aparente morte de [[Cobra Negra]] nos esgotos; [[Klein Moretti|Sherlock Moriarty]] sugere denunciar anonimamente as feras à polícia para deixar as autoridades lidarem com o perigo, ideia elogiada por [[Olho da Sabedoria]].
+
 ## Funcionamento e Regras
 
-- **Acesso:** por intermédio de um contato — o detetive chega conduzido por [[Kaspars Kalinin]], que cobra duas libras pela apresentação e lhe entrega uma máscara de ferro que cobre metade do rosto.
+- **Acesso:** por intermédio de um contato — o detetive chega conduzido por [[Kaspars Kalinin]], que cobra duas libras na primeira apresentação (e uma libra na seguinte) e lhe entrega uma máscara de ferro que cobre metade do rosto; o ritmo das batidas na porta muda a cada encontro.
 - **Anonimato:** os participantes escondem o rosto sob capuzes e máscaras de ferro, e quem oferece algo disfarça a voz.
 - **Testemunho:** os acordos são fechados diante do [[Olho da Sabedoria]], que dá testemunho, e o adiantamento é exigido na hora.
 - **Pagamento:** em libras ou em poções — a mulher encapuzada aceita 500 libras ou a poção de Sequência 8: Bárbaro pela espada que vende.
 - **Limite de força:** o círculo reúne Beyonders de baixa sequência, e pedidos que envolvem Sequência 6 ou 5 não encontram quem os aceite.
-- **Saída escalonada:** por convenção, os membros saem um a um, com intervalos de três minutos, para evitar que sejam seguidos ou roubados.
+- **Saída escalonada:** por convenção, os membros saem um a um, com intervalos de três minutos; a casa dispõe de pelo menos cinco saídas, com atendentes do [[Olho da Sabedoria]] conduzindo os participantes por passagens distintas para evitar que sejam seguidos ou roubados.
 
 ## Estrutura e Hierarquia
 

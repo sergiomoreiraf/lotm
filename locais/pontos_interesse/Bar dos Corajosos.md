@@ -25,6 +25,7 @@ Estabelecimento situado na Rua Portão de Ferro, no distrito da Ponte de Backlun
 - [[Klein Moretti|Sherlock Moriarty]] encontra [[Kaspars Kalinin]] na sala de jogos, onde ele joga *Fighting Evil* e aposta em um boxeador, e paga duas libras para ser conduzido a um encontro de mascarados em uma casa próxima.
 - [[Maric]] perde uma partida de cartas para os [[Zumbis]] na sala de jogos, sai cambaleando ferido enquanto sua comitiva desaba lá dentro e ordena a [[Kaspars Kalinin]] que não deixe ninguém entrar antes do amanhecer.
 - [[Klein Moretti|Sherlock Moriarty]] reencontra [[Maric]] na sala de jogos, sem a companhia dos [[Zumbis]], e paga 100 libras adiantadas para iniciar a proteção oculta da [[Mulher de Vestido Preto|amiga Beyonder]] de Maric.
+- [[Klein Moretti|Sherlock Moriarty]] paga 1 libra a [[Kaspars Kalinin]] na sala de jogos 3 para comparecer à [[Reunião dos Mascarados de Ferro]] daquela noite e bebe cerveja Southville enquanto observa as lutas de boxe.
 
 ## Proprietários e Frequentadores
 

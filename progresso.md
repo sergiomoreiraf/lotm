@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of Mysteries
 
-- **Último Capítulo Processado:** Capítulo 255 - Especialista em Fotografia
+- **Último Capítulo Processado:** Capítulo 256 - Encontrando o Boticário Novamente

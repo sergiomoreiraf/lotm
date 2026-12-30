@@ -116,7 +116,8 @@ tags:
 - De quem são os olhos que aparecem no reflexo do espelho do banheiro ao lado de [[Klein Moretti]], e têm relação com a [[Mulher de Vestido Preto]] que surgiu no mesmo espelho como sua guarda-costas?
 - Por que a condição física da [[Mulher de Vestido Preto]], quando observada por [[Klein Moretti]] em forma de espírito, é semelhante à dele, mas apresenta grandes diferenças?
 - Quem são os demais mascarados de ferro reunidos na casa próxima ao [[Bar dos Corajosos]], além do [[Olho da Sabedoria]] e de [[Cobra Negra]]?
-- O [[Cobra Negra]] é de fato membro da [[Ordem Aurora]]?
+- O [[Cobra Negra]] — tido como morto nos esgotos — era de fato membro da [[Ordem Aurora]]?
+- Há ligação entre as feras que o mataram nos esgotos da Ponte de Backlund e as bestas que devoraram o cadáver de [[Zreal Viktor Lee]] na Rua Carbono e Ferro?
 - Quem é o [[Homem de Máscara Dourada]] que recruta [[Xio Derecha]] na [[Reunião Secreta de Backlund]] e a que grupo ele pertence?
 - Que relação exata tem o [[Maric|Homem de Colete Preto]] com os [[Zumbis]] que jogam pôquer na sala dos fundos do [[Bar dos Corajosos]], e por que eles se voltaram friamente contra ele após perder uma partida?
 - A longevidade de [[Nast|Nast Solomon]], com quase 160 anos, decorre de uma extensão de vida própria dos Beyonders de alta sequência?

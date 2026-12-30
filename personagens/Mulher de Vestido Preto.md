@@ -40,3 +40,5 @@ Pelo fato de ter sustentado uma luta equilibrada contra [[Rosago]], [[Klein More
 No quarto alugado por [[Klein Moretti]] no [[Clube Quelaag]], aparece em um espelho de prata e, ao ser consultada sobre como ocultar o flash da câmera portátil, emerge da superfície espelhada como um fantasma e se funde lentamente à lente do aparelho, restringindo a luz do disparo às imediações da câmera.
 
 Concluídas as fotos de [[Doragu Gale]] e [[Erica Taylor]], emerge novamente da lente da câmera no cômodo de [[Klein Moretti]]. Recusa o convite para o refeitório afirmando poder ficar sem comer por duas semanas, desaparece no espelho e, mais tarde, recebe dele 300 libras em dinheiro.
+
+Confirma com voz etérea, sem se mostrar, que ninguém está monitorando [[Klein Moretti]] antes de ele sair de casa. Acompanha-o em sigilo à [[Reunião dos Mascarados de Ferro]], denunciada apenas por um vento frio em sua nuca.

@@ -16,6 +16,8 @@ Identificado por [[Klein Moretti]] como o departamento especial dos militares do
 
 Envia um agente à [[Residência de Sherlock Moriarty]] na noite do assassinato de [[Bakerland Jean Madan]], mas a vistoria não encontra nada comprometedor.
 
+Após confirmar que [[Rosago]] não procurou [[Klein Moretti|Sherlock Moriarty]], deixa de monitorá-lo e o retira do foco de suspeitas, segundo dedução do próprio detetive.
+
 ## Estrutura e Hierarquia
 
 - [[Kance Leerhsen]] — Membro da organização.

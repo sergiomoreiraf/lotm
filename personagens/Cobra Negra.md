@@ -14,3 +14,5 @@ Aceita a comissão do [[Boticário Suspeito]] para limpar os ratos recém-aparec
 Oferece a [[Klein Moretti|Sherlock Moriarty]], por 400 libras, um item místico que permite ouvir a voz de um grande ser, advertindo que apenas cerca de 10% dos casos rendem informação útil e que o fracasso pode ferir ou matar, e fecha o negócio depois de apresentá-lo como uma aposta.
 
 Admira a postura do detetive, recebe as 400 libras do [[Olho da Sabedoria]] sem recontar e desliza pelo chão até Klein uma caixa de madeira contendo uma orelha escura e apodrecida, instruindo-o a segurá-la sem luvas e testá-la sozinho em casa.
+
+Segundo relato do [[Boticário Suspeito]] na [[Reunião dos Mascarados de Ferro]], morreu aparentemente nos esgotos enquanto executava a limpeza das feras desenfreadas. Diante dos restos mortais de um [[Seq 8 - Ouvinte|Ouvinte]] e da referência ao [[O Criador|Verdadeiro Criador]] como um grande ser, [[Klein Moretti]] considera confirmada sua ligação com a [[Ordem Aurora]].
