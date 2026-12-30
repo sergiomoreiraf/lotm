@@ -14,6 +14,8 @@ Organização pertencente à comunidade de inteligência do [[Reino Loen]].
 
 Identificado por [[Klein Moretti]] como o departamento especial dos militares do [[Reino Loen]]. Confronta oficiais de inteligência da [[Império Intis|República Intis]] ao interceptar [[Ian]] após o telegrama da Rua Bacardi, volta a salvá-lo em uma segunda emboscada quando o jovem encontra o superior de [[Zreal Viktor Lee]] e, após extrair dele o paradeiro do manuscrito de [[Turani von Helmosuin]], mobiliza seus agentes para disputá-lo sem deixar vigilância sobre Ian.
 
+Envia um agente à [[Residência de Sherlock Moriarty]] na noite do assassinato de [[Bakerland Jean Madan]], mas a vistoria não encontra nada comprometedor.
+
 ## Estrutura e Hierarquia
 
 - [[Kance Leerhsen]] — Membro da organização.

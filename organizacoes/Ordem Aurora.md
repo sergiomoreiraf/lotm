@@ -29,6 +29,8 @@ Teve a localização de sua Residência Sagrada do [[O Criador|Verdadeiro Criado
 
 É apontada por oficiais militares da embaixada da [[Império Intis|República Intis]] como principal suspeita pelo assassinato de [[Bakerland Jean Madan]], diante dos vestígios atribuídos a um [[Seq 5 - Pastor|Pastor]] e da reputação de seus membros como lunáticos.
 
+Reivindica formalmente a responsabilidade pelo assassinato de [[Bakerland Jean Madan]] por meio de uma carta deixada deliberadamente na cena do crime. A manchete do jornal Notícias de Tussock lista parte de seus crimes ilegais e amplia repentinamente sua fama entre as organizações secretas; [[Klein Moretti]] deduz que a exposição busca construir estatura e atrair novos recrutas em complemento às pregações secretas.
+
 ## Estrutura e Hierarquia
 
 - **Cavaleiros:** Cinco integrantes de elite da organização.

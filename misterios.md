@@ -25,6 +25,7 @@ tags:
 - Por que a carta invertida d'[[Klein Moretti|O Tolo]] reaparece sistematicamente em adivinhações ligadas ao destino do [[Caderno da Família Antigonus]]?
 - Como abrir a [[Porta da Invocação]] sem materiais infundidos com espiritualidade?
 - A [[Névoa Cinza]] contém algo ligado ao [[Caminho do Vidente]], já que permitiu uma adivinhação por pêndulo que deveria ter falhado por falta de condições?
+- Qual característica própria de [[Klein Moretti]] — ou da [[Névoa Cinza]] — explica a atração mútua passiva entre ele e itens, pessoas ou eventos do [[Caminho do Vidente]]?
 - Que poder especial da [[Névoa Cinza]] permite a [[Klein Moretti]] realizar rituais mediúnicos diretamente sem rezar a nenhuma entidade?
 
 ## As Coincidências e os Incidentes em Tingen
