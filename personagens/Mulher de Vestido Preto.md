@@ -42,3 +42,7 @@ No quarto alugado por [[Klein Moretti]] no [[Clube Quelaag]], aparece em um espe
 Concluídas as fotos de [[Doragu Gale]] e [[Erica Taylor]], emerge novamente da lente da câmera no cômodo de [[Klein Moretti]]. Recusa o convite para o refeitório afirmando poder ficar sem comer por duas semanas, desaparece no espelho e, mais tarde, recebe dele 300 libras em dinheiro.
 
 Confirma com voz etérea, sem se mostrar, que ninguém está monitorando [[Klein Moretti]] antes de ele sair de casa. Acompanha-o em sigilo à [[Reunião dos Mascarados de Ferro]], denunciada apenas por um vento frio em sua nuca.
+
+Na carruagem de volta para casa, informa [[Klein Moretti]] de que [[Olho da Sabedoria]] sentiu sua presença durante o encontro. Ao notar um forte cheiro de sangue vindo de um beco de [[Backlund]], observa o corpo de uma mulher eviscerada e sussurra que o crime parece obra da [[Seita Santificadora de Sangue]] antes de desaparecer.
+
+Na manhã seguinte, recebe as 600 libras restantes da dívida de [[Klein Moretti]]. Consultada no espelho do banheiro sobre a comissão de [[Millet Carter]], responde que sua intuição indica certo perigo, mas não grande.

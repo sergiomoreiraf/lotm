@@ -5,4 +5,4 @@ tags:
 
 # Progresso de Leitura: Lord of Mysteries
 
-- **Último Capítulo Processado:** Capítulo 257 - 2-081
+- **Último Capítulo Processado:** Capítulo 258 - Caso de Homicídio
