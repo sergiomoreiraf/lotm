@@ -66,6 +66,7 @@ tags:
 ## Cosmologia, Seitas e Sistema Beyonder
 
 - Qual a verdadeira natureza dos [[Sete Deuses|Sete Deuses Ortodoxos]] e por que não atuam diretamente no mundo desde a [[Quinta Época]], manifestando-se apenas por oráculos?
+- Por que as sete igrejas ortodoxas concordaram, supostamente entre o fim da [[Quarta Época]] e o início da [[Quinta Época]], em trocar informações sobre seus [[Artefatos Selados]] de Grau 0 e Grau 1, revelando parte de seus trunfos umas às outras?
 - Quais são as algemas que as [[Sete Deuses|sete divindades]] impuseram ao [[O Criador|Verdadeiro Criador]] e por que Ele busca rompê-las?
 - Por que o [[Eterno Sol Ardente]] demonstra extrema hostilidade ao [[Senhor das Tempestades]] e ao [[Deus do Conhecimento e da Sabedoria]]?
 - A lenda de que o [[Sábio Oculto]] era uma lei de numerologia espiritual que ganhou vida e se corrompeu em deus maligno é verdadeira?

@@ -23,6 +23,10 @@ Na reunião seguinte, informa que [[Cobra Negra]] aparentemente morreu nos esgot
 
 Entre os últimos a sair, pergunta a Klein se ele possui um amuleto místico de sorte, pois já o considerava morto. Revela ter ignorado o conselho de seu professor para escolher um caminho ligado à sorte — reforçando para Klein a suspeita de vínculo com a [[Escola de Pensamento da Vida]] — e justifica sua escolha pelo caminho de preparador de poções por desejar inventar remédios para aumentar sua habilidade nesse campo.
 
+Acrescenta que aprecia [[Backlund]] pelas prostitutas nas ruas, teatros e até no [[Burgo Oeste]], e diz que seu professor o expulsou após ensinar o conhecimento sobre ervas, sem indicar onde obter os próximos ingredientes. Pede a [[Klein Moretti]] que lhe avise se achar cristais de medula da [[Fonte dos Elfos]] e recusa-se a ceder diretamente a fórmula de [[Seq 9 - Boticário|Boticário]] por só poder ensiná-la a alunos — o que faz Klein cogitar um juramento ligado à [[Escola de Pensamento da Vida]] —, mas promete indicar onde obtê-la em Backlund.
+
+Concorda em trazer quatro sedativos com materiais espirituais (10 solis cada) na próxima reunião e adverte [[Olho da Sabedoria]] de que exibir sua coleção pode levá-lo a ser roubado e morto.
+
 ## Poderes e Recursos
 
 - **Remédios de cicatrização:** dois dos frascos estancam sangramentos e estimulam a cura de feridas, com resultado superior ao de uma sutura em clínica, e permanecem eficazes por seis meses.

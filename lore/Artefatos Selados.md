@@ -23,3 +23,9 @@ Na [[Cidade Tingen]], a maior parte do acervo atrás do [[Portão Chanis]] é de
 ## Convenção de Nomenclatura
 
 Os artefatos são identificados por códigos contendo o grau de periculosidade seguido de um número sequencial (ex: `2-125` refere-se ao Artefato Selado de Grau 2 número 125).
+
+Segundo [[Olho da Sabedoria]], as sete igrejas ortodoxas firmaram um acordo — supostamente no fim da [[Quarta Época]] ou início da [[Quinta Época]] — pelo qual trocam informações sobre seus Artefatos Selados de Grau 0 e Grau 1, garantindo que esses códigos não se repitam entre igrejas distintas. Os itens de Grau 2 e Grau 3 são organizados separadamente por cada instituição, podendo compartilhar o mesmo código (caso do [[Artefato Selado 2-081]], da [[Igreja do Deus do Conhecimento e da Sabedoria]]).
+
+## Valor no Mercado Clandestino
+
+Segundo [[Olho da Sabedoria]], um Artefato Selado de Grau 2 pode custar entre 4.000 e 20.000 libras, conforme seus efeitos e desvantagens, embora raramente possa ser adquirido apenas com dinheiro.

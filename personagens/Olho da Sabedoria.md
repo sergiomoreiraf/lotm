@@ -22,3 +22,7 @@ Recebe a cigarreira de ferro com a característica Beyonder de [[Seq 9 - Caçado
 ### Nova reunião e advertência a Klein
 
 Em nova reunião, aplaude a sugestão de [[Klein Moretti]] de denunciar anonimamente as feras dos esgotos à polícia para utilizar Beyonders oficiais sem correr riscos. Ao final, reconhece Klein como o comprador do item de [[Cobra Negra]] e o aconselha a não apostar sempre na própria sorte.
+
+Convida [[Klein Moretti]] para as próximas reuniões, revelando o sinal pelo anúncio da Firma Ernst na quinta página do jornal Manchete da Manhã de Backlund. Lamenta as dificuldades dos Beyonders independentes frente aos oficiais, à perda de controle e à escassez de ingredientes, e ri do aviso do boticário sobre o risco de exibir sua coleção, evocando a "lei de aprisionamento" de [[Roselle Gustav]].
+
+Apresenta o [[Artefato Selado 2-081]] — comprado por 6.800 libras e originário da [[Igreja do Deus do Conhecimento e da Sabedoria]] — e explica o acordo entre as sete igrejas sobre códigos de Grau 0 e 1, o que leva Klein a reconsiderar a suspeita de que o ancião seja um [[Seq 7 - Avaliador|Avaliador]]. Recusa-se a vender o artefato e recomenda dois itens de 1.500 a 3.500 libras: um broche que afasta espíritos e usa feitiços do [[Caminho do Sol|Sol]] (mas impede sentir frescor) e um chapéu que muda de forma, permite mover-se sob a água por meia hora e usar feitiços de Água ou Vento (mas gera sede e enfraquecimento em terra).

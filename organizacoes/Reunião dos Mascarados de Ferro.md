@@ -18,7 +18,7 @@ Em novo encontro, o [[Boticário Suspeito]] relata a aparente morte de [[Cobra N
 
 ## Funcionamento e Regras
 
-- **Acesso:** por intermédio de um contato — o detetive chega conduzido por [[Kaspars Kalinin]], que cobra duas libras na primeira apresentação (e uma libra na seguinte) e lhe entrega uma máscara de ferro que cobre metade do rosto; o ritmo das batidas na porta muda a cada encontro.
+- **Acesso:** por intermédio de um contato — o detetive chega conduzido por [[Kaspars Kalinin]], que cobra duas libras na primeira apresentação (e uma libra na seguinte) e lhe entrega uma máscara de ferro que cobre metade do rosto. Para quem já é aceito, o aviso ocorre via anúncio de compra de mercadorias pela Firma Ernst na quinta página do jornal Manchete da Manhã de Backlund, marcando encontro para as 20h do dia seguinte; os quatro primeiros números dos preços listados definem, nessa ordem, batidas pesadas, batidas leves, pausas longas e pausas curtas na porta.
 - **Anonimato:** os participantes escondem o rosto sob capuzes e máscaras de ferro, e quem oferece algo disfarça a voz.
 - **Testemunho:** os acordos são fechados diante do [[Olho da Sabedoria]], que dá testemunho, e o adiantamento é exigido na hora.
 - **Pagamento:** em libras ou em poções — a mulher encapuzada aceita 500 libras ou a poção de Sequência 8: Bárbaro pela espada que vende.

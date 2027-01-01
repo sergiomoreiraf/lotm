@@ -20,3 +20,7 @@ Ao ouvir do [[Boticário Suspeito]] que [[Cobra Negra]] aparentemente morreu nos
 Aconselha o boticário a abandonar as ervas e denunciar o caso anonimamente à polícia, estratégia elogiada por [[Olho da Sabedoria]], e evita anunciar os ingredientes de que precisa para continuar observando o círculo.
 
 Ao final, constata que o local possui pelo menos cinco saídas e é reconhecido por [[Olho da Sabedoria]] como o comprador do item de [[Cobra Negra]]; em seguida, ouve o boticário mencionar seu professor e o conselho por um caminho de sorte, o que reforça sua suspeita de ligação com a [[Escola de Pensamento da Vida]].
+
+Combina com o [[Boticário Suspeito]] de avisá-lo caso encontre cristais de medula da [[Fonte dos Elfos]] e tenta negociar a fórmula de [[Seq 9 - Boticário|Boticário]]; o boticário recusa vendê-la diretamente por só ensinar alunos, mas promete indicar onde obtê-la em [[Backlund]] e trazer quatro sedativos a 10 solis cada na próxima reunião, encomendados por Klein para manter o disfarce de instabilidade mental diante da [[Mulher de Vestido Preto|Srta. Guarda-costas]].
+
+Recebe de [[Olho da Sabedoria]] a permissão e o código para futuras reuniões — um anúncio da Firma Ernst na quinta página do jornal Manchete da Manhã de Backlund. Ao perguntar por itens místicos, conhece o [[Artefato Selado 2-081]] (não à venda) e ouve sobre o acordo das sete igrejas para troca de códigos de Grau 0 e 1; cogita dois itens oferecidos (um broche do domínio do Sol e um chapéu que muda de forma), mas adia a decisão por não dispor de dinheiro suficiente.
