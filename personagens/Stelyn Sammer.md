@@ -17,4 +17,4 @@ Pergunta ao vizinho quanto um detetive particular recebe e detalha o padrão de 
 
 Visita [[Klein Moretti|Sherlock Moriarty]] acompanhada de sua amiga [[Mary Gale]], acionista da Companhia Coim, para contratá-lo em um caso confidencial de possível adultério envolvendo o marido de Mary.
 
-Sedia a reunião de chá em que [[Klein Moretti|Sherlock Moriarty]] apresenta suas descobertas a [[Mary Gale]] e zomba do fato de [[Erica Taylor]] morar no Burgo Hillston estando desempregada.
+Sedia a reunião de chá em que [[Klein Moretti|Sherlock Moriarty]] apresenta suas descobertas a [[Mary Gale]] e zomba do fato de [[Erica Taylor]] morar no Burgo Hillston estando desempregada. Mais tarde, acompanha Mary em silêncio até a casa do detetive para buscar a fotografia final e a ampara quando ela tropeça ao sair.

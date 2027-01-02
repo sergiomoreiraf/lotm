@@ -62,6 +62,7 @@ tags:
 - Por que [[Zaratul]], líder da [[Ordem Secreta]], visitou [[Roselle Gustav]] repentinamente na véspera da rebelião de 1173 em [[Império Intis|Intis]], e o que o imperador descobriu ao mandar investigar a organização?
 - [[Zaratul]] é de fato um [[Seq 2 - Invocador de Milagres|Invocador de Milagres]], ou essa era apenas sua posição anterior?
 - Qual é a verdadeira história da queda dos dragões e do [[Rei Gigante]] na [[Segunda Época]], já que o relato da [[Cidade de Prata]] diverge do das igrejas?
+- Qual a origem e a finalidade da estrutura subterrânea sob a casa adquirida por [[Millet Carter]] na Rua Williams, com oito colunas, candelabro de cabeça para baixo aparentemente da [[Quarta Época]] e um vasto ninho de cobras?
 
 ## Cosmologia, Seitas e Sistema Beyonder
 

@@ -46,3 +46,5 @@ Confirma com voz etérea, sem se mostrar, que ninguém está monitorando [[Klein
 Na carruagem de volta para casa, informa [[Klein Moretti]] de que [[Olho da Sabedoria]] sentiu sua presença durante o encontro. Ao notar um forte cheiro de sangue vindo de um beco de [[Backlund]], observa o corpo de uma mulher eviscerada e sussurra que o crime parece obra da [[Seita Santificadora de Sangue]] antes de desaparecer.
 
 Na manhã seguinte, recebe as 600 libras restantes da dívida de [[Klein Moretti]]. Consultada no espelho do banheiro sobre a comissão de [[Millet Carter]], responde que sua intuição indica certo perigo, mas não grande.
+
+Na estrutura subterrânea sob a casa de [[Millet Carter]], surge em silêncio quando [[Klein Moretti]] se depara com um vasto ninho de cobras. Sem falar, flutua e convoca um vento congelante que cobre o salão e o corredor com uma fina camada de gelo e afugenta todos os répteis em busca de calor, cessando e desaparecendo assim que Klein pede.
